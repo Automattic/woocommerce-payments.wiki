@@ -1,3 +1,7 @@
+**Instructions**
+
+* [Onboard via WooCommerce setup wizard](#)
+
 ## Onboard via WooCommerce setup wizard
 
 _Note: this flow downloads and installs the latest plugin version from WordPress.org._
