@@ -1,6 +1,6 @@
 **Instructions**
 
-* [Onboard via WooCommerce setup wizard](#)
+* [Onboard via WooCommerce setup wizard](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard)
 
 ## Onboard via WooCommerce setup wizard
 
