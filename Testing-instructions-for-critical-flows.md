@@ -10,9 +10,9 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 3. After KYC flow completion you should be redirected to the setup payment methods task screen.
 
-![](https://cloudup.com/i4KNdYE548u)
+![](https://cldup.com/CQMqPFtxmZ.png)
 
 4. Go to Payments > Settings page to confirm the account is created and its status displayed.
 
-![](https://cloudup.com/c86Jd9z6hpR)
+![](https://cldup.com/ZtRkIpO95d.png)
 
