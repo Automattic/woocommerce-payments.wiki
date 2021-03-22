@@ -1,6 +1,9 @@
 **Instructions**
 
 * [Onboard via WooCommerce setup wizard](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard)
+* [Onboard via WooCommerce Task List](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows/_edit#onboard-via-woocommerce-task-list)
+* [Manual plugin installation and setup](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows/_edit#manual-plugin-installation-and-setup)
+
 
 ## Onboard via WooCommerce setup wizard
 
