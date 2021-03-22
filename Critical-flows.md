@@ -27,6 +27,8 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Merchant  | Admin           | Filter transactions                     |
 | Merchant  | Admin           | View transaction details                |
 | Merchant  | Admin           | View Deposits                           |
+| Merchant  | Admin           | View Deposit details                    |
+| Merchant  | Admin           | View Disputes                           |
 | Shopper   | Payment methods | Add new payment method                  |
 | Shopper   | Payment methods | Delete payment method                   |
 | Shopper   | Subscriptions   | Purchase subscription product           |
