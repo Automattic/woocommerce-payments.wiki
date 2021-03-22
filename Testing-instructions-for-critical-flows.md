@@ -4,7 +4,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 1. Create a new site, complete setup wizard using United States address as a store address and selecting WC Payments on Business Details step.
 
-![](https://cloudup.com/cbz2TDgo-s7)
+![](https://cldup.com/5k5-qpHWVQ.png)
 
 2. On the Home screen select Setup WooCommerce Payments task to trigger KYC flow.
 
