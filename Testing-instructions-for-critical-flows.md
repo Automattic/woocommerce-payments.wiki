@@ -46,3 +46,36 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 _Note: after creating a new account status widget may display disabled payments and deposits. It is acceptable for several minutes while the account is being reviewed on Stripe’s end._
 
 
+## Checkout with normal credit card
+
+1. Make sure WooCommerce is installed and configured on the site and site has at least one simple product.
+1. Go to the store page, add a product to the cart and proceed to checkout.
+1. Fill in form details and checkout using one of the test cards (e.g. 4242 4242 4242 4242). Do not save card details.
+1. Order should be submitted successfully.
+
+## Save card at checkout
+
+1. Make sure WooCommerce is installed and configured on the site and site has at least one simple product.
+1. Go to the store page, add a product to the cart and proceed to checkout.
+1. Fill in form details and checkout using one of the test cards (e.g. 4242 4242 4242 4242). Check Save payment information checkbox.
+![](https://cldup.com/lwiNMoKXdJ.png)
+1. Order should be submitted successfully.
+
+## Checkout with saved card
+
+1. Save card information in the store using testing instructions above.
+1. Go to the store page, add a product to the cart and proceed to checkout.
+1. Select the previously saved card from the list and place the order.
+1. Order should be submitted successfully.
+
+## Checkout with SCA card
+
+Follow the steps for checkout with normal card (above) but use one of the SCA cards: https://stripe.com/docs/testing#regulatory-cards. When placing the order an additional modal should be displayed to confirmat card authorisation.
+
+## Checkout failures (with various cards)
+
+Follow the steps for checkout with a normal card but using cards resulting to various failures from the following list https://stripe.com/docs/testing#cards-responses. UI responses should match card responses.
+
+
+
+
