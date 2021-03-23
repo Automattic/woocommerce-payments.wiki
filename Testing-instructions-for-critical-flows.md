@@ -3,6 +3,11 @@
 * [Onboard via WooCommerce setup wizard](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard)
 * [Onboard via WooCommerce Task List](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-task-list)
 * [Manual plugin installation and setup](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation-and-setup)
+* [Checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card)
+* [Save card at checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#save-card-at-checkout)
+* [Checkout with saved card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-saved-card)
+* [Checkout with SCA card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-sca-card)
+* [Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-failures-with-various-cards)
 
 
 ## Onboard via WooCommerce setup wizard
