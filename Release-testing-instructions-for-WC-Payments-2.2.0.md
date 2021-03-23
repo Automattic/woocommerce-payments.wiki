@@ -8,7 +8,7 @@ Payment Request Buttons allows merchants to purchase products from product or ca
 * WooCommerce Payments 2.1.0 or later is installed.
 * The store is accessible via public HTTPS URL.
 * A credit card added to chrome://settings/payments. It can be a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
-* Set `_wcpay_feature_payment_request` option in the `wp_options` table to `yes`. Or place the following snippet in your theme functions.php (Under Appearance > Theme Editor): `update_option( '_wcpay_feature_payment_request', 'yes' );`.
+* Set `_wcpay_feature_payment_request` option in the `wp_options` table to `yes`. Or use the following snippet: `update_option( '_wcpay_feature_payment_request', 'yes' );` in the [Code Snippet plugin](https://wordpress.org/plugins/code-snippets/).
 * Once you have the `_wcpay_feature_payment_request` option set to `yes`, you should be able to see a "Payment Request Button" setting under WooCommerce > Settings > Payments > WooCommerce Payments. Make sure it's enabled, so you can test the scenarios below.
 
 ### Testing instructions for basic scenarios
