@@ -81,6 +81,14 @@ Follow the steps for checkout with normal card (above) but use one of the SCA ca
 
 Follow the steps for checkout with a normal card but using cards resulting to various failures from the following list https://stripe.com/docs/testing#cards-responses. UI responses should match card responses.
 
+## Manual capture
+
+1. Using Merchant account enable **Manual capture** on **Payments > Settings** page and save settings.
+![](https://cldup.com/ArY-byq1_h.png)
+1. Follow normal card checkout flow as a Shopper to make a purchase. Take a note of order number created.
+1. Using Merchant account go **WooCommerce > Orders** page and open the order created above. The order should have status `On Hold`.
+1. In the order sidebar choose **Capture charge** in Order actions dropdown and click `>` button next to it. After page reload the order should change status to `Processing` and notes should be added to the order about successful charge.
+![](https://cldup.com/no0wYzvzEF.png)
 
 
 
