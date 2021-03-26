@@ -80,7 +80,19 @@ Follow the steps for checkout with normal card (above) but use one of the SCA ca
 
 ## Checkout failures (with various cards)
 
-Follow the steps for checkout with a normal card but using cards resulting to various failures from the following list https://stripe.com/docs/testing#cards-responses. UI responses should match card responses.
+Follow the steps for checkout with a normal card but using the following test cards:
+
+| Card number      | Expected error message                                                          |
+|------------------|---------------------------------------------------------------------------------|
+| 4000000000000002 | Error: Your card was declined.                                                  |
+| 4000000000009995 | Error: Your card has insufficient funds.                                        |
+| 4000000000009987 | Error: Your card was declined.                                                  |
+| 4000000000000069 | Error: Your card has expired.                                                   |
+| 4000000000000127 | Error: Your card's security code is incorrect.                                  |
+| 4000000000000119 | Error: An error occurred while processing your card. Try again in a little bit. |
+| 4242424242424241 | Your card number is invalid.                                                    |
+
+
 
 ## Manual capture
 
