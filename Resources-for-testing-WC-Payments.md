@@ -18,6 +18,14 @@ Instruction and information needed to complete WC Payments setup wizard in Devel
 
 To avoid confusion with WooCommerce setup wizard the WC Payments setup wizard is referred as Know Your Customer flow (KYC flow).
 
+## Testing with WooCommerce Blocks
+
+Some of the [Critical Flows](https://github.com/Automattic/woocommerce-payments/wiki/Critical-flows) need to be tested in WooCommerce Blocks area. Those flows have corresponding flows running on default cart and checkout pages. To test the flows with WooCommerce Blocks:
+
+1. Install latest version of [WooCommerce Blocks](https://wordpress.org/plugins/woo-gutenberg-products-block/) on the site.
+2. Create custom page on the site, add Cart and Checkout blocks to it and publish the page.
+3. Follow the instructions for corresponding Critical flow but use created page for purchases on behalf of the Shopper.
+
 ## Resources and mock data
 
 * US address (Automattic’s address): 60 29th Street #343 San Francisco, CA 94110
