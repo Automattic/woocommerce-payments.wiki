@@ -11,7 +11,7 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Merchant  | Onboarding         | Onboard via WooCommerce tasks list      |
 | Merchant  | Onboarding         | Manual plugin installation and setup    |
 | Merchant  | Onboarding         | Plugin update (via plugins page)        |
-| Merchant  | Onboarding         | Switch from dev to live account         |
+| Merchant  | Onboarding         | ~Switch from dev to live account~       |
 | Shopper   | Checkout           | Checkout with normal credit card        |
 | Shopper   | Checkout           | Save card at checkout                   |
 | Shopper   | Checkout           | Checkout with saved card                |
@@ -42,10 +42,10 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Merchant  | Subscriptions      | Renew subscription manually             |
 | Merchant  | Subscriptions      | Renew subscription automatically        |
 | Shopper   | WooCommerce Blocks | Checkout with normal credit card        |
-| Shopper   | WooCommerce Blocks | Save card at checkout                   |
-| Shopper   | WooCommerce Blocks | Checkout with saved card                |
-| Shopper   | WooCommerce Blocks | Checkout with SCA card                  |
 | Shopper   | WooCommerce Blocks | Checkout failures (with various cards)  |
+| Shopper   | WooCommerce Blocks | ~Checkout with SCA card~                |
+| Shopper   | WooCommerce Blocks | ~Save card at checkout~                 |
+| Shopper   | WooCommerce Blocks | ~Checkout with saved card~              |
 | Shopper   | WooCommerce Blocks | ~Purchase subscription product~         |
 | Shopper   | WooCommerce Blocks | ~Purchaser free trial subscription~     |
 | Shopper   | WooCommerce Blocks | ~Purchase multiple subscriptions~       |
