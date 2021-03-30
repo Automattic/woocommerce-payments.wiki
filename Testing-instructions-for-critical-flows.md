@@ -110,9 +110,22 @@ Follow the steps for checkout with a normal card but using the following test ca
 2. Click `Refund` button to activate refund UI.
 3. Update `Qty` and `Refund amount` fields to make sure all products and fees are refunded.
 4. Click `Refund via WooCommerce Payments` button to issue refund.
-5. After page reload check order notes in the right sidebar. Successful refund notes should be added.
+5. After page reload check order status (`Refunded`) and notes in the right sidebar. Successful refund notes should be added.
 6. Go to transaction details page by clicking the link at one of the order notes (`pi_abcd...`).
 7. Check transaction summary and timeline details. It should reflect status `Refunded` and refunded amounts.
+
+## Partial refund
+
+1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card).
+2. Click `Refund` button to activate refund UI.
+3. Update `Qty` and `Refund amount` fields to make sure only part (not all) products and fees are refunded.
+4. Click `Refund via WooCommerce Payments` button to issue refund.
+5. After page reload check order status (`Processing`) and notes in the right sidebar. Successful refund notes should be added.
+6. Go to transaction details page by clicking the link at one of the order notes (`pi_abcd...`).
+7. Check transaction summary and timeline details. It should reflect status `Partial refund` and refunded amounts.
+8. Repeat steps 2-6. Make sure following partial refunds work well and reflected on `Payment details` page.
+
+
 
 
 
