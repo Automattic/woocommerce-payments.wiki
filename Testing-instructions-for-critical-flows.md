@@ -126,6 +126,18 @@ Follow the steps for checkout with a normal card but using the following test ca
 7. Check transaction summary and timeline details. It should reflect status `Partial refund` and refunded amounts.
 8. Repeat steps 2-6. Make sure following partial refunds work well and reflected on `Payment details` page.
 
+## Refund failure
+
+1. As a Shopper make a purchase using test card 4000000000005126 and make a note of order number.
+2. As a Merchant go to the order page for the created order.
+3. Click `Refund` button to activate refund UI.
+4. Update `Qty` and `Refund amount` fields to make sure all or part of the products and fees are refunded.
+5. Click `Refund via WooCommerce Payments` button to issue refund.
+6. After page reload check order status (`Refunded`) and notes in the right sidebar. **Successful refund notes should be added**.
+7. Reload the order page, check that refund failure notes added to the order. 
+8. Go to **Payments > Transactions** page.
+9. Check transaction with `Refund failure` status is listed.
+
 
 
 
