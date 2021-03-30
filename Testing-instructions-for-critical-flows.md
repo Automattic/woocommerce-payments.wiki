@@ -103,5 +103,17 @@ Follow the steps for checkout with a normal card but using the following test ca
 1. In the order sidebar choose **Capture charge** in Order actions dropdown and click `>` button next to it. After page reload the order should change status to `Processing` and notes should be added to the order about successful charge.
 ![](https://cldup.com/no0wYzvzEF.png)
 
+## Full refund
+
+1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card).
+2. Click `Refund` button to activate refund UI.
+3. Update `Qty` and `Refund amount` fields to make sure all products and fees are refunded.
+4. Click `Refund via WooCommerce Payments` button to issue refund.
+5. After page reload check order notes in the right sidebar. Successful refund notes should be added.
+6. Go to transaction details page by clicking the link at one of the order notes (`pi_abcd...`).
+7. Check transaction summary and timeline details. It should reflect status `Refunded` and refunded amounts.
+
+
+
 
 
