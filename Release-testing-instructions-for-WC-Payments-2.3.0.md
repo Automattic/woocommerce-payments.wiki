@@ -8,7 +8,7 @@ Testing steps:
 - Make a test purchase with each card
 - open WP admin area and follow `Payment -> Transactions`
 - open transaction corresponding to each of new purchases
-- notice entry to timeline similar to `A payment of $18.00 was successfully charged.` (amount might be different)
+- notice entry in the timeline similar to `A payment of $18.00 was successfully charged.` (amount might be different)
 - the entry has information similar to `Fee (2.9% + $0.30): $-0.82`
 - ensure the fee information matches the one expected for the card used for purchasing
 
