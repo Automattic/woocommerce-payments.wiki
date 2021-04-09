@@ -14,7 +14,6 @@ Testing steps:
 
 ### Export transactions to CSV file
 
-
 Testing steps:
 - open WP admin area and follow `Payment -> Transactions`
 - click a drop-down located above the transactions list
@@ -24,3 +23,7 @@ Testing steps:
 - in transaction table apply sorting to date or amount column
 - in transactions table header notice and click 'Download'
 - ensure the data set in downloaded file matches the what is listed in the transactions table
+
+### Deposits paginations
+
+- TBD (incl. estimated deposits)
