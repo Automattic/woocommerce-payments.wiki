@@ -6,7 +6,7 @@ Testing data (card and expected fees):
 
 Testing steps:
 - Make a test purchase with each card
-- open WP admin area and follow Payment -> Transactions
+- open WP admin area and follow `Payment -> Transactions`
 - open transaction corresponding to each of new purchases
 - notice entry to timeline similar to `A payment of $18.00 was successfully charged.` (amount might be different)
 - the entry has information similar to `Fee (2.9% + $0.30): $-0.82`
@@ -16,7 +16,7 @@ Testing steps:
 
 
 Testing steps:
-- open WP admin area and follow Payment -> Transactions
+- open WP admin area and follow `Payment -> Transactions`
 - click a drop-down located above the transactions list
 - click 'Advanced filters', then 'Add a filter', then choose 'Date'
 - in the newly appeared filters line 'Date' choose 'Between' and provide a date range covering some of the transactions
