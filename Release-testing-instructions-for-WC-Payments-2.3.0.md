@@ -32,4 +32,4 @@ Testing steps:
 - if you have less than 25 deposits, add `&paged=1&per_page=2` to the URL (enables pagination with 2 entries/page)
 - in the deposits table apply sorting to date or amount column
 - ensure the sorting is preserved while navigating thru the available pages
-- ensure the estimated deposits are located properly when applying different sorting columns and order
+- ensure the estimated deposits are located properly when applying different sorting columns and order (estimated deposits are the newest entries, as will happen in the future)
