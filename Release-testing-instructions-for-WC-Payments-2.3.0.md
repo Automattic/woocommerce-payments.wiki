@@ -24,10 +24,12 @@ Testing steps:
 - in transactions table header notice and click 'Download'
 - ensure the data set in downloaded file matches the what is listed in the transactions table
 
-### Deposits paginations
+### Deposits pagination
 
+Testing steps:
 - Make a test purchase (needed for estimated deposits to appear)
 - open WP admin area and follow `Payments -> Deposits`
 - if you have less than 25 deposits, add `&paged=1&per_page=2` to the URL (enables pagination with 2 entries/page)
 - in transaction table apply sorting to date or amount column
-- ensure the sorting is preserved while navigating thru the available apges
+- ensure the sorting is preserved while navigating thru the available pages
+- ensure the estimated deposits are located properly when applying different sorting columns and order
