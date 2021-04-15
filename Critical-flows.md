@@ -33,7 +33,7 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Merchant  | Admin              | Download transactions as CSV file       | :white_check_mark:   |
 | Merchant  | Admin              | View transaction details                | :white_check_mark:   |
 | Merchant  | Admin              | View Deposits                           | :white_check_mark:   |
-| Shopper   | Subscriptions      | Purchase subscription product           |                      |
+| Shopper   | Subscriptions      | Purchase subscription product           | :white_check_mark:   |
 | Shopper   | Subscriptions      | Purchaser free trial subscription       |                      |
 | Shopper   | Subscriptions      | Purchase multiple subscriptions         |                      |
 | Shopper   | Subscriptions      | Renew subscription                      |                      |
