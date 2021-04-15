@@ -165,7 +165,14 @@ Follow the steps for checkout with a normal card but using the following test ca
 3. Ensure the totals rendered at the transactions list bottom reflecting the correct amount of transactions and currency.
 4. Ensure that sorting the list by 'Date/Time', 'Amount', 'Fees', 'Net' is not changing the totals and sorts list entries as expected.
 
+## Filter transactions
 
+1. As a merchant, navigate to 'Payments -> Transactions'
+2. Note the select box above the transactions list
+3. Click it, click 'Advanced filters', 'Add filter', 'Date' appearing sequentially when the previous element being clicked
+4. The newly appeared element will list a select box with several operators: 'Before', 'After', 'Between'
+5. For each of the operators, provide a date/dates range and click 'Filter'
+6. Ensure the listing updated and contains only entries satisfying the filter and the totals are reflecting proper amount of transactions
 
 
 
