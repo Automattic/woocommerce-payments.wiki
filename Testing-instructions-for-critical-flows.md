@@ -228,5 +228,23 @@ Follow the steps for checkout with a normal card but using the following test ca
 5. After submission, a list of disputes expected to appear.
 6. Ensure the list contains the evidence and it is in 'Under review' status.
 
+## Winning dispute
+
+1. Follow instructions from 'Dispute created notifications'.
+2. Follow instructions from 'Save evidence', but provide 'winning_evidence' as value for the 'Additional details' text area.
+5. After submission, a list of disputes expected to appear.
+6. Ensure the list contains the evidence and it is in 'Won' status.
+7. Ensure merchant receives an email with the title  'You won a dispute for ... (ch_...)'.
+8. Ensure the email properly states the order total in 'The disputed charge was for ... USD. This amount, plus a $15.00 USD ...'.
+
+## Losing dispute
+
+1. Follow instructions from 'Dispute created notifications'.
+2. Follow instructions from 'Save evidence', but provide 'losing_evidence' as value for the 'Additional details' text area.
+5. After submission, a list of disputes expected to appear.
+6. Ensure the list contains the evidence and it is in 'Lost' status.
+7. Ensure merchant receives an email with the title  'You lost a dispute for ... (ch_...)'.
+8. Ensure the email properly states the order total in 'The disputed charge is for ... USD. This amount, plus a $15.00 USD ...'.
+
 
 
