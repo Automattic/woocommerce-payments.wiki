@@ -2,7 +2,7 @@
 
 We have identified what we consider to be our most critical user flows within WooCommerce Payments. These flows will help us focus and prioritize our testing efforts.
 
-These flows will continually evolve as the plugin evolves with flows updated, added or re-prioritised.
+These flows will continually evolve as the plugin evolves with flows updated, added or re-prioritized.
 
 
 | User type | Area               | Flow Name                               | Testing instructions |
@@ -17,7 +17,7 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Shopper   | Checkout           | Checkout with saved card                | :white_check_mark:   |
 | Shopper   | Checkout           | Checkout with SCA card                  | :white_check_mark:   |
 | Shopper   | Checkout           | Checkout failures (with various cards)  | :white_check_mark:   |
-| Shopper   | Payment methods    | Add new payment method                  |                      |
+| Shopper   | Payment methods    | Add new payment method                  | :white_check_mark:   |
 | Shopper   | Payment methods    | Delete payment method                   |                      |
 | Merchant  | Order              | Manual capture                          | :white_check_mark:   |
 | Merchant  | Order              | Full refund                             | :white_check_mark:   |
