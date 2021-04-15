@@ -22,6 +22,8 @@
 * [View Deposits](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-deposits)
 * [Dispute created notifications](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#dispute-created-notifications)
 * [Save evidence](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#save-evidence)
+* [Winning dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#winning-dispute)
+* [Losing dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#losing-dispute)
 
 ## Onboard via WooCommerce setup wizard
 
