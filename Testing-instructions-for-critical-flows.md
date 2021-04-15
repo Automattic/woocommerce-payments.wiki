@@ -165,7 +165,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 1. As a merchant, navigate to 'Payments -> Transactions'.
 2. For a random transaction, ensure the presented links from columns 'Order', 'Subscription', 'Customer' and'Deposit' are opening.
-3. Ensure the totals rendered at the transactions list bottom reflecting the correct amount of transactions and currency.
+3. Ensure the totals rendered at the transactions list bottom reflecting the correct amount of transactions.
 4. Ensure that sorting the list by 'Date/Time', 'Amount', 'Fees', 'Net' is not changing the totals and sorts list entries as expected.
 
 ## Filter transactions
@@ -201,3 +201,11 @@ Follow the steps for checkout with a normal card but using the following test ca
 3. Observe the page content, it should be similar to this screenshot: ![](https://cldup.com/aNudUhozdn.png)
 4. Ensure the timeline contains similar entries.
 5. Ensure the data (order total, fees, dates, and card number) are matching between all 3 blocks.
+
+## View Deposits
+
+1. As a merchant, navigate to 'Payments -> Deposits'.
+3. Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.
+4. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
+
+
