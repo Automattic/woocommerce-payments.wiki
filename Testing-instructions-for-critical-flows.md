@@ -184,3 +184,10 @@ Follow the steps for checkout with a normal card but using the following test ca
 5. Remove the search element content and type in a customer name, wait for autocompletion and click the value it suggests (e.g. 'Customer Name (email)').
 6. Ensure the listing updated and contains only entries satisfying the filter and the totals are reflecting the proper amount of transactions.
 
+## Download transactions as CSV file
+
+1. As a merchant, navigate to 'Payments -> Transactions'.
+2. Apply a date filter, and date sorting to the transactions list.
+3. Note the 'Download' element in the transaction list: ![](https://cldup.com/CbJwjNKAaW.png).
+4. Click it and open the created file.
+5. Ensure the document entries are matching the the list contents.
