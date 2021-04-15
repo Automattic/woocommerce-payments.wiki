@@ -20,6 +20,8 @@
 * [Download transactions as CSV file](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#download-transactions-as-csv-file)
 * [View transaction details](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-transaction-details)
 * [View Deposits](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-deposits)
+* [Dispute created notifications](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#dispute-created-notifications)
+* [Save evidence](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#save-evidence)
 
 ## Onboard via WooCommerce setup wizard
 
