@@ -28,7 +28,7 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Merchant  | Disputes           | Winning dispute                         |                      |
 | Merchant  | Disputes           | Losing dispute                          |                      |
 | Merchant  | Admin              | View transactions                       | :white_check_mark:   |
-| Merchant  | Admin              | Filter transactions                     |                      |
+| Merchant  | Admin              | Filter transactions                     | :white_check_mark:   |
 | Merchant  | Admin              | Search transactions                     |                      |
 | Merchant  | Admin              | Download transactions as CSV file       |                      |
 | Merchant  | Admin              | View transaction details                |                      |
