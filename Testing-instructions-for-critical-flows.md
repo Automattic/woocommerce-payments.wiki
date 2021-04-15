@@ -262,11 +262,11 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 1. Follow steps from 'Purchase subscription product'.
 2. As a Shopper, navigate to 'My account -> Subscriptions'.
-3. Note the newly created subscription and click the 'View' located on the right side of the corresponding list entry.
+3. Note the newly created subscription and click the 'View' button located on the right side of the corresponding list entry.
 4. Note the content of the 'Related orders' section (after renewing a new entry expected to be listed there).
 4. Note the 'Renew now' button and click it.
 5. You expected to land on the checkout page.
 6. Ensure the 'Complete checkout to renew now.' success message is shown up.
-7. Complete the checkout and ensure the 'Related orders' section if the subscription has a new entry.
+7. Complete the checkout and ensure the 'Related orders' section in the subscription has a new entry.
 
 
