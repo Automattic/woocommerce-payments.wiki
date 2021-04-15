@@ -149,6 +149,14 @@ Follow the steps for checkout with a normal card but using the following test ca
 5. Observe 'Payment method successfully added.' success message.
 6. Observe the payment method listed: ![](https://cldup.com/SuZZsx2JMH.png)
 
+## Delete payment method
+
+1. After a payment method being added in 'Add new payment method', note the 'Delete' button located on the right side of the payment method entry.
+2. Click the 'Delete' button.
+3. Observe 'Payment method deleted.' success message.
+4. Observe the payment method is not listed anymore: ![](https://cldup.com/1ZfoqvNcFF.png)
+
+
 
 
 
