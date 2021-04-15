@@ -25,8 +25,8 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Merchant  | Order              | Refund failure                          | :white_check_mark:   |
 | Merchant  | Disputes           | Dispute created notifications           | :white_check_mark:   |
 | Merchant  | Disputes           | Save evidence                           | :white_check_mark:   |
-| Merchant  | Disputes           | Winning dispute                         |                      |
-| Merchant  | Disputes           | Losing dispute                          |                      |
+| Merchant  | Disputes           | Winning dispute                         | :white_check_mark:   |
+| Merchant  | Disputes           | Losing dispute                          | :white_check_mark:   |
 | Merchant  | Admin              | View transactions                       | :white_check_mark:   |
 | Merchant  | Admin              | Filter transactions                     | :white_check_mark:   |
 | Merchant  | Admin              | Search transactions                     | :white_check_mark:   |
