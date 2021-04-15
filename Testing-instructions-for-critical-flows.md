@@ -139,8 +139,14 @@ Follow the steps for checkout with a normal card but using the following test ca
 8. Go to **Payments > Transactions** page.
 9. Check transaction with `Refund failure` status is listed.
 
+## Add new payment method
 
-
+1. As a Shopper navigate to 'My account -> Payment methods' and click 'Add payment method' button.
+2. Observe the following form:![](https://cldup.com/lU-pibu08y.png).
+3. Fill the form in with card number `4242424242424242`, expiration date in future, and any CVC code.
+4. Click 'Add payment method' button.
+5. Observe 'Payment method successfully added.' success message.
+6. Observe the payment method listed: ![](https://cldup.com/SuZZsx2JMH.png)
 
 
 
