@@ -12,6 +12,7 @@
 * [Full refund](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#full-refund)
 * [Partial refund](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#partial-refund)
 * [Refund failure](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#refund-failure)
+* [Add new payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-new-payment-method)
 
 
 ## Onboard via WooCommerce setup wizard
