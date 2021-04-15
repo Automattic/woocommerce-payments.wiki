@@ -174,5 +174,12 @@ Follow the steps for checkout with a normal card but using the following test ca
 5. For each of the operators, provide a date/dates range and click 'Filter'.
 6. Ensure the listing updated and contains only entries satisfying the filter and the totals are reflecting the proper amount of transactions.
 
+## Search transactions
 
+1. As a merchant, navigate to 'Payments -> Transactions'.
+2. Note the search element in the transaction list: ![](https://cldup.com/2B1KDg0fHh.png).
+3. Remove the search element content and type in an order number, wait for autocompletion and click the value it suggests (e.g. 'Order #001').
+4. Ensure the listing updated and contains only entries satisfying the filter and the totals are reflecting the proper amount of transactions.
+5. Remove the search element content and type in a customer name, wait for autocompletion and click the value it suggests (e.g. 'Customer Name (email)').
+6. Ensure the listing updated and contains only entries satisfying the filter and the totals are reflecting the proper amount of transactions.
 
