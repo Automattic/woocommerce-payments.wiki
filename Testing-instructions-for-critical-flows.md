@@ -157,6 +157,13 @@ Follow the steps for checkout with a normal card but using the following test ca
 3. Observe 'Payment method deleted.' success message.
 4. Observe the payment method is not listed anymore: ![](https://cldup.com/1ZfoqvNcFF.png)
 
+## View transactions
+
+1. As a merchant, navigate to 'Payments -> Transactions'
+2. For a random transaction, ensure the presented links from columns 'Order', 'Subscription', 'Customer' and'Deposit' are opening.
+3. Ensure the totals rendered at the transactions list bottom reflecting the correct amount of transactions and currency.
+4. Ensure that sorting the list by 'Date/Time', 'Amount', 'Fees', 'Net' is not changing the totals and sorts list entries as expected.
+
 
 
 
