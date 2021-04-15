@@ -209,4 +209,22 @@ Follow the steps for checkout with a normal card but using the following test ca
 3. Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.
 4. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
 
+## Dispute created notifications
+
+1. As a Shopper make a test purchase using card '4000000000002685'.
+2. After the order is completed, at merchant's email should arrive an email with the title 'You have a disputed payment for ... (ch_...)'.
+3. Ensure the email properly states the order total in 'The disputed charge is for ... USD. This amount, plus a $15.00 USD ...'.
+4. Ensure the 'View and respond' link from the email is properly opening.
+5. Ensure the links (Order and Transaction ID) on the dispute overview page are opening.
+
+## Save evidence
+
+1. Open the link from the email you received in 'Dispute created notifications' testing instructions.
+2. Click 'Challenge dispute' button.
+3. Pick a product type, e.g. 'Physical product'
+4. Fill in some test data (with at least one small file attached) and click 'Save evidence' button at the very bottom of the form.
+5. After submission, a list of disputes expected to appear.
+6. Ensure the list contains the evidence and it is in 'Under review' status.
+
+
 
