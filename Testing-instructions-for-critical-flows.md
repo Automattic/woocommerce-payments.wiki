@@ -269,4 +269,12 @@ Follow the steps for checkout with a normal card but using the following test ca
 6. Ensure the 'Complete checkout to renew now.' success message is shown up.
 7. Complete the checkout and ensure the 'Related orders' section in the subscription has a new entry.
 
+## Renew subscription manually
 
+1. Enable: WooCommerce -> Settings -> Subscriptions, 'Display the auto renewal toggle'
+2. TBD
+
+## Renew subscription automatically
+
+1. Enable: WooCommerce -> Settings -> Subscriptions, 'Accept Manual Renewals'
+2. TBD
