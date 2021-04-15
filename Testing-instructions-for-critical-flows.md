@@ -18,6 +18,7 @@
 * [Filter transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#filter-transactions)
 * [Search transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#search-transactions)
 * [Download transactions as CSV file](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#download-transactions-as-csv-file)
+* [View transaction details](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-transaction-details)
 
 ## Onboard via WooCommerce setup wizard
 
@@ -199,4 +200,4 @@ Follow the steps for checkout with a normal card but using the following test ca
 2. Click on a transaction entry for a card payment.
 3. Observe the page content, it should be similar to this screenshot: ![](https://cldup.com/aNudUhozdn.png)
 4. Ensure the timeline contains similar entries.
-5. Ensure the data (order total, fees, dates and card number) are matching between all 3 blocks.
+5. Ensure the data (order total, fees, dates, and card number) are matching between all 3 blocks.
