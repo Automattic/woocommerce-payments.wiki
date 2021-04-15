@@ -248,5 +248,11 @@ Follow the steps for checkout with a normal card but using the following test ca
 7. Ensure merchant receives an email with the title  'You lost a dispute for ... (ch_...)'.
 8. Ensure the email properly states the order total in 'The disputed charge is for ... USD. This amount, plus a $15.00 USD ...'.
 
+## Purchase subscription product
 
+1. As a merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+2. As a Shopper purchase the product using a test card.
+3. Navigate to 'My account -> Subscriptions'.
+4. Ensure the new subscription is listed there: ![](https://cldup.com/_iOarYXPcF.png).
+5. Ensure 'Subscription' link and 'View' button are opening.
 
