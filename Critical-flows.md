@@ -10,7 +10,7 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Merchant  | Onboarding         | Onboard via WooCommerce setup wizard    | :white_check_mark:   |
 | Merchant  | Onboarding         | Onboard via WooCommerce tasks list      | :white_check_mark:   |
 | Merchant  | Onboarding         | Manual plugin installation and setup    | :white_check_mark:   |
-| Merchant  | Onboarding         | Plugin update (via plugins page)        |                      |
+| Merchant  | Onboarding         | ~Plugin update (via plugins page)~      |                      |
 | Merchant  | Onboarding         | ~Switch from dev to live account~       |                      |
 | Shopper   | Checkout           | Checkout with normal credit card        | :white_check_mark:   |
 | Shopper   | Checkout           | Save card at checkout                   | :white_check_mark:   |
