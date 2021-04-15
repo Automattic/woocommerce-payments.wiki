@@ -17,6 +17,7 @@
 * [View transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-transactions)
 * [Filter transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#filter-transactions)
 * [Search transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#search-transactions)
+* [Download transactions as CSV file](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#download-transactions-as-csv-file)
 
 ## Onboard via WooCommerce setup wizard
 
@@ -190,4 +191,4 @@ Follow the steps for checkout with a normal card but using the following test ca
 2. Apply a date filter, and date sorting to the transactions list.
 3. Note the 'Download' element in the transaction list: ![](https://cldup.com/CbJwjNKAaW.png).
 4. Click it and open the created file.
-5. Ensure the document entries are matching the the list contents.
+5. Ensure the document entries are matching the list contents.
