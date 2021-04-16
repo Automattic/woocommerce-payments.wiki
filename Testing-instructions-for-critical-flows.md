@@ -295,7 +295,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 1. Follow steps from 'Purchase subscription product'.
 2. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
-3. In the very first block, observe 3 buttons. Click 'Change payment' button.
+3. Observe 3 buttons for 'Actions'. Click 'Change payment' button.
 4. In the second block, select 'Use a new payment method' option.
 5. Provide 4242424242424242 as the test card number, future expiration date, and a CVC code.
 6. Click 'Change payment method' button.
@@ -321,6 +321,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 4. As a Shopper add the product to the cart and complete checkout.
 5. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
 6. Ensure 'Auto renew' toggle is available and enabled.
+7. Ensure 'Payment' states the selected payment method.
 
 ## Renew subscription automatically
 
@@ -328,6 +329,8 @@ Follow the steps for checkout with a normal card but using the following test ca
 2. As a merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
 3. Enable 'Accept Manual Renewals', ' Turn off Automatic Payments ' and click 'Save changes' button on page bottom.
 4. As a Shopper add the product to the cart and start the checkout.
-4. As a Shopper add the product to the cart and complete checkout.
-5. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
-6. 
+5. As a Shopper add the product to the cart and complete checkout.
+6. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
+7. Ensure 'Payment' states 'Via Manual Renewal'.
+8. Observe 2 buttons for 'Actions'. Click 'Renew now' button.
+9. Ensure you are landed
