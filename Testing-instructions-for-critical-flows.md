@@ -295,11 +295,22 @@ Follow the steps for checkout with a normal card but using the following test ca
 1. Follow steps from 'Purchase subscription product'.
 2. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
 3. In the very first block, observe 3 buttons. Click 'Change payment' button.
-4. In the second block, click 'Use a new payment method' option.
+4. In the second block, select 'Use a new payment method' option.
 5. Provide 4242424242424242 as the test card number, future expiration date, and a CVC code.
 6. Click 'Change payment method' button.
 7. Observe the 'Payment method updated.' success message.
-8. Ensure the 'Payment' line in very first block is reflecting the card data you have provided.
+8. Ensure the 'Payment' line in the very first block is reflecting the card data you have provided.
+
+## Change payment method to saved card
+
+1. Follow steps from 'Add new payment method'.
+2. Follow steps from 'Purchase subscription product'.
+3. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
+4. In the very first block, observe 3 buttons. Click 'Change payment' button.
+5. In the second block, select the method created at the first step.
+6. Click 'Change payment method' button.
+7. Observe the 'Payment method updated.' success message.
+8. Ensure the 'Payment' line in the very first block is reflecting the card data you have provided.
 
 ## Renew subscription manually
 
