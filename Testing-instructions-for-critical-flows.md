@@ -336,3 +336,21 @@ Follow the steps for checkout with a normal card but using the following test ca
 7. Ensure 'Payment' states 'Via Manual Renewal'.
 8. Observe 2 buttons for 'Actions'. Click 'Renew now' button.
 9. Ensure you are landed to the checkout page.
+
+## Blocks: Checkout with normal credit card
+
+1. Add products to the cart.
+2. Open a test page with 'Checkout' block.
+3. Provide details necessary for the checkout to complete.
+4. Using '4242424242424242' for the card, a future date, and a CVC code, complete checkout.
+5. Ensure you are landed on to order overview page.
+
+## Blocks: Checkout failures (with various cards)
+
+1. Add products to the cart.
+2. Open a test page with 'Checkout' block.
+3. Provide details necessary for the checkout to complete.
+4. Using card numbers from 'Checkout failures (with various cards)', a future date, and a CVC code, try to complete the checkout.
+5. Ensure you are getting the 'Something went wrong. Please contact us to get assistance.' error mesage.
+
+
