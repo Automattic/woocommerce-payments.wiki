@@ -41,8 +41,8 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Shopper   | Subscriptions      | Change payment method to saved card     | :white_check_mark:   |
 | Shopper   | Subscriptions      | Change default payment method           |                      |
 | Shopper   | Subscriptions      | Set default payment method              |                      |
-| Merchant  | Subscriptions      | Renew subscription manually             |                      |
-| Merchant  | Subscriptions      | Renew subscription automatically        |                      |
+| Merchant  | Subscriptions      | Renew subscription manually             | :white_check_mark:   |
+| Merchant  | Subscriptions      | Renew subscription automatically        | :white_check_mark:   |
 | Shopper   | WooCommerce Blocks | Checkout with normal credit card        |                      |
 | Shopper   | WooCommerce Blocks | Checkout with SCA card                  |                      |
 | Shopper   | WooCommerce Blocks | Checkout failures (with various cards)  |                      |
