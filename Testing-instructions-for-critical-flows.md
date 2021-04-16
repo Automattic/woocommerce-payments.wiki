@@ -296,7 +296,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 2. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
 3. In the very first block, observe 3 buttons. Click 'Change payment' button.
 4. In the second block, click 'Use a new payment method' option.
-5. Provide 4242424242424242 as the test card number, future expiration date, and a CVS.
+5. Provide 4242424242424242 as the test card number, future expiration date, and a CVC code.
 6. Click 'Change payment method' button.
 7. Observe the 'Payment method updated.' success message.
 8. Ensure the 'Payment' line in very first block is reflecting the card data you have provided.
