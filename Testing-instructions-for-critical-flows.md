@@ -315,10 +315,19 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## Renew subscription manually
 
-1. Enable: WooCommerce -> Settings -> Subscriptions, 'Display the auto renewal toggle'
-2. TBD
+1. As a merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+2. As a merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
+3. Enable 'Display the auto renewal toggle' and click 'Save changes' button on page bottom.
+4. As a Shopper add the product to the cart and complete checkout.
+5. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
+6. Ensure 'Auto renew' toggle is available and enabled.
 
 ## Renew subscription automatically
 
-1. Enable: WooCommerce -> Settings -> Subscriptions, 'Accept Manual Renewals'
-2. TBD
+1. As a merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+2. As a merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
+3. Enable 'Accept Manual Renewals', ' Turn off Automatic Payments ' and click 'Save changes' button on page bottom.
+4. As a Shopper add the product to the cart and start the checkout.
+4. As a Shopper add the product to the cart and complete checkout.
+5. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
+6. 
