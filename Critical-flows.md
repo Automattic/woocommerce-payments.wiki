@@ -44,8 +44,8 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Merchant  | Subscriptions      | Renew subscription manually             | :white_check_mark:   |
 | Merchant  | Subscriptions      | Renew subscription automatically        | :white_check_mark:   |
 | Shopper   | WooCommerce Blocks | Checkout with normal credit card        | :white_check_mark:   |
-| Shopper   | WooCommerce Blocks | Checkout with SCA card                  | :no_entry_sign:      |
-| Shopper   | WooCommerce Blocks | Checkout failures (with various cards)  |                      |
+| Shopper   | WooCommerce Blocks | Checkout with SCA card                  | wc.wcSettings.setSetting is not a function |
+| Shopper   | WooCommerce Blocks | Checkout failures (with various cards)  | :white_check_mark:   |
 | Shopper   | WooCommerce Blocks | ~Save card at checkout~                 | --                   |
 | Shopper   | WooCommerce Blocks | ~Checkout with saved card~              | --                   |
 | Shopper   | WooCommerce Blocks | ~Purchase subscription product~         | --                   |
