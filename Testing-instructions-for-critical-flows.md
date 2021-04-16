@@ -292,7 +292,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## Change payment method to new card
 
-1. Following 'Purchase subscription product' purchase a subscription product.
+1. Follow steps from 'Purchase subscription product'.
 2. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
 3. In the very first block, observe 3 buttons. Click 'Change payment' button.
 4. In the second block, click 'Use a new payment method' option.
