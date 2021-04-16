@@ -289,6 +289,17 @@ Follow the steps for checkout with a normal card but using the following test ca
 6. Ensure the 'Complete checkout to renew now.' success message is shown up.
 7. Complete the checkout and ensure the 'Related orders' section in the subscription has a new entry.
 
+## Change payment method to new card
+
+1. Following 'Purchase subscription product' purchase a subscription product.
+2. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
+3. In the very first block, observe 3 buttons. Click 'Change payment' button.
+4. In the second block, click 'Use a new payment method' option.
+5. Provide 4242424242424242 as the test card number, future expiration date, and a CVS.
+6. Click 'Change payment method' button.
+7. Observe the 'Payment method updated.' success message.
+8. Ensure the 'Payment' line in very first block is reflecting the card data you have provided.
+
 ## Renew subscription manually
 
 1. Enable: WooCommerce -> Settings -> Subscriptions, 'Display the auto renewal toggle'
