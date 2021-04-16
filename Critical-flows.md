@@ -34,7 +34,7 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Merchant  | Admin              | View transaction details                | :white_check_mark:   |
 | Merchant  | Admin              | View Deposits                           | :white_check_mark:   |
 | Shopper   | Subscriptions      | Purchase subscription product           | :white_check_mark:   |
-| Shopper   | Subscriptions      | Purchaser free trial subscription       |                      |
+| Shopper   | Subscriptions      | Purchaser free trial subscription       | :white_check_mark:   |
 | Shopper   | Subscriptions      | Purchase multiple subscriptions         |                      |
 | Shopper   | Subscriptions      | Renew subscription                      | :white_check_mark:   |
 | Shopper   | Subscriptions      | Change payment method to new card       |                      |
