@@ -46,11 +46,11 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Shopper   | WooCommerce Blocks | Checkout with normal credit card        |                      |
 | Shopper   | WooCommerce Blocks | Checkout with SCA card                  |                      |
 | Shopper   | WooCommerce Blocks | Checkout failures (with various cards)  |                      |
-| Shopper   | WooCommerce Blocks | ~Save card at checkout~                 |                      |
-| Shopper   | WooCommerce Blocks | ~Checkout with saved card~              |                      |
-| Shopper   | WooCommerce Blocks | ~Purchase subscription product~         |                      |
-| Shopper   | WooCommerce Blocks | ~Purchaser free trial subscription~     |                      |
-| Shopper   | WooCommerce Blocks | ~Purchase multiple subscriptions~       |                      |
+| Shopper   | WooCommerce Blocks | ~Save card at checkout~                 | --                   |
+| Shopper   | WooCommerce Blocks | ~Checkout with saved card~              | --                   |
+| Shopper   | WooCommerce Blocks | ~Purchase subscription product~         | --                   |
+| Shopper   | WooCommerce Blocks | ~Purchaser free trial subscription~     | --                   |
+| Shopper   | WooCommerce Blocks | ~Purchase multiple subscriptions~       | --                   |
 
 
 
