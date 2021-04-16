@@ -30,6 +30,8 @@
 * [Renew subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription)
 * [Change payment method to new card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#change-payment-method-to-new-card)
 * [Change payment method to saved card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#change-payment-method-to-saved-card)
+* [Renew subscription manually](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-manually)
+* [Renew subscription automatically](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-automatically)
 
 ## Onboard via WooCommerce setup wizard
 
@@ -333,4 +335,4 @@ Follow the steps for checkout with a normal card but using the following test ca
 6. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
 7. Ensure 'Payment' states 'Via Manual Renewal'.
 8. Observe 2 buttons for 'Actions'. Click 'Renew now' button.
-9. Ensure you are landed
+9. Ensure you are landed to the checkout page.
