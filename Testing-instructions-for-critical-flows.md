@@ -258,6 +258,17 @@ Follow the steps for checkout with a normal card but using the following test ca
 4. Ensure the new subscription is listed there: ![](https://cldup.com/_iOarYXPcF.png).
 5. Ensure 'Subscription' link and 'View' button are opening.
 
+## Purchaser free trial subscription
+
+1. As a merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+2. Modify the subscription: set 'Free trial' to e.g. 14 days, click 'Update' button in the top-right block on the product edit page.
+3. As a Shopper add the product to the cart and start the checkout.
+4. Ensure the total is '$0.00' and the product price includes e.g. ' with a 14-day free trial'.
+5. Ensure the order items have 'Recurring totals' section with correct subscription price.
+6. Complete the checkout and navigate to 'My account -> Subscriptions'.
+7. Ensure the new subscription is listed.
+
+
 ## Renew subscription
 
 1. Follow steps from 'Purchase subscription product'.
