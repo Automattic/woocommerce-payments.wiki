@@ -269,6 +269,14 @@ Follow the steps for checkout with a normal card but using the following test ca
 6. Complete the checkout and navigate to 'My account -> Subscriptions'.
 7. Ensure the new subscription is listed.
 
+## Purchase multiple subscriptions
+
+1. As a merchant create 2 subscription products (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+2. As a Shopper add both products to the cart and complete checkout.
+3. Navigate to 'My account -> Subscriptions'.
+4. Ensure the listing contains only one new entry, click the 'View' button on the right side of the entry.
+5. Ensure 'Subscription totals' section lists the subscription products with the correct price.
+
 ## Renew subscription
 
 1. Follow steps from 'Purchase subscription product'.
