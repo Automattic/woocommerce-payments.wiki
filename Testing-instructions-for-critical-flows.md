@@ -174,14 +174,14 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## View transactions
 
-1. As a merchant, navigate to 'Payments -> Transactions'.
+1. As a Merchant, navigate to 'Payments -> Transactions'.
 2. For a random transaction, ensure the presented links from columns 'Order', 'Subscription', 'Customer' and'Deposit' are opening.
 3. Ensure the totals rendered at the transactions list bottom reflecting the correct amount of transactions.
 4. Ensure that sorting the list by 'Date/Time', 'Amount', 'Fees', 'Net' is not changing the totals and sorts list entries as expected.
 
 ## Filter transactions
 
-1. As a merchant, navigate to 'Payments -> Transactions'.
+1. As a Merchant, navigate to 'Payments -> Transactions'.
 2. Note the select box above the transactions list.
 3. Click it, click 'Advanced filters', 'Add filter', 'Date' appearing sequentially when the previous element being clicked.
 4. The newly appeared element will list a select box with several operators: 'Before', 'After', 'Between'.
@@ -190,7 +190,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## Search transactions
 
-1. As a merchant, navigate to 'Payments -> Transactions'.
+1. As a Merchant, navigate to 'Payments -> Transactions'.
 2. Note the search element in the transaction list: ![](https://cldup.com/2B1KDg0fHh.png).
 3. Remove the search element content and type in an order number, wait for autocompletion and click the value it suggests (e.g. 'Order #001').
 4. Ensure the listing updated and contains only entries satisfying the filter and the totals are reflecting the proper amount of transactions.
@@ -199,7 +199,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## Download transactions as CSV file
 
-1. As a merchant, navigate to 'Payments -> Transactions'.
+1. As a Merchant, navigate to 'Payments -> Transactions'.
 2. Apply a date filter, and date sorting to the transactions list.
 3. Note the 'Download' element in the transaction list: ![](https://cldup.com/Lk38d_yfSS.png).
 4. Click it and open the created file.
@@ -207,7 +207,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## View transaction details
 
-1. As a merchant, navigate to 'Payments -> Transactions'.
+1. As a Merchant, navigate to 'Payments -> Transactions'.
 2. Click on a transaction entry for a card payment.
 3. Observe the page content, it should be similar to this screenshot: ![](https://cldup.com/aNudUhozdn.png)
 4. Ensure the timeline contains similar entries.
@@ -215,7 +215,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## View Deposits
 
-1. As a merchant, navigate to 'Payments -> Deposits'.
+1. As a Merchant, navigate to 'Payments -> Deposits'.
 3. Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.
 4. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
 
@@ -256,7 +256,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## Purchase subscription product
 
-1. As a merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Shopper purchase the product using a test card.
 3. Navigate to 'My account -> Subscriptions'.
 4. Ensure the new subscription is listed there: ![](https://cldup.com/_iOarYXPcF.png).
@@ -264,7 +264,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## Purchaser free trial subscription
 
-1. As a merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. Modify the subscription: set 'Free trial' to e.g. 14 days, click 'Update' button in the top-right block on the product edit page.
 3. As a Shopper add the product to the cart and start the checkout.
 4. Ensure the total is '$0.00' and the product price includes e.g. ' with a 14-day free trial'.
@@ -274,7 +274,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## Purchase multiple subscriptions
 
-1. As a merchant create 2 subscription products (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+1. As a Merchant create 2 subscription products (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Shopper add both products to the cart and complete checkout.
 3. Navigate to 'My account -> Subscriptions'.
 4. Ensure the listing contains only one new entry, click the 'View' button on the right side of the entry.
@@ -315,8 +315,8 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## Renew subscription manually
 
-1. As a merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
-2. As a merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
+1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+2. As a Merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
 3. Enable 'Display the auto renewal toggle' and click 'Save changes' button on page bottom.
 4. As a Shopper add the product to the cart and complete checkout.
 5. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
@@ -325,8 +325,8 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## Renew subscription automatically
 
-1. As a merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
-2. As a merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
+1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+2. As a Merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
 3. Enable 'Accept Manual Renewals', ' Turn off Automatic Payments ' and click 'Save changes' button on page bottom.
 4. As a Shopper add the product to the cart and start the checkout.
 5. As a Shopper add the product to the cart and complete checkout.
