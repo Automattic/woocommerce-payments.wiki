@@ -25,6 +25,7 @@
 * [Winning dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#winning-dispute)
 * [Losing dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#losing-dispute)
 * [Purchase subscription product](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#purchase-subscription-product)
+* [Purchaser free trial subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#purchaser-free-trial-subscription)
 * [Renew subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription)
 
 ## Onboard via WooCommerce setup wizard
@@ -267,7 +268,6 @@ Follow the steps for checkout with a normal card but using the following test ca
 5. Ensure the order items have 'Recurring totals' section with correct subscription price.
 6. Complete the checkout and navigate to 'My account -> Subscriptions'.
 7. Ensure the new subscription is listed.
-
 
 ## Renew subscription
 
