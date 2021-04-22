@@ -33,6 +33,7 @@
 * [Renew subscription manually](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-manually)
 * [Renew subscription automatically](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-automatically)
 * [Blocks: Checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-normal-credit-card)
+* [Blocks: Checkout with SCA card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-sca-card)
 * [Blocks: Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-failures-with-various-cards)
 
 ## Onboard via WooCommerce setup wizard
