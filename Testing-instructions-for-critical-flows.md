@@ -318,6 +318,19 @@ Follow the steps for checkout with a normal card but using the following test ca
 7. Observe the 'Payment method updated.' success message.
 8. Ensure the 'Payment' line in the very first block is reflecting the card data you have provided.
 
+## Set default payment method
+
+Follow steps from 'Change payment method to saved card', except:
+1. Make 2 purchases of subscription products, so you get 2 entries in the subscription listing.
+2. Make sure to mark 'Update the payment method used for all of my current subscriptions (optional)' checkbox when changing the payment method.
+3. Ensure both subscription entries are using the selected payment method.
+
+## Change default payment method
+
+After completing steps from 'Set default payment method' change payment method again:
+- Make sure to mark 'Update the payment method used for all of my current subscriptions (optional)' checkbox when changing the payment method.
+3. Ensure both subscription entries are using the new payment method.
+
 ## Renew subscription manually
 
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
