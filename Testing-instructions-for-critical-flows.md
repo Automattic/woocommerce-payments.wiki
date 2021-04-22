@@ -347,6 +347,15 @@ Follow the steps for checkout with a normal card but using the following test ca
 4. Using '4242424242424242' for the card, a future date, and a CVC code, complete checkout.
 5. Ensure you are landed on to order overview page.
 
+## Blocks: Checkout with SCA card
+
+1. Add products to the cart.
+2. Open a test page with 'Checkout' block.
+3. Provide details necessary for the checkout to complete.
+4. Using '4000002760003184' for the card, a future date, and a CVC code, complete checkout.
+5. Ensure the 3D Secure verification dialog has shown and complete the authentication.
+6. Ensure you are landed on to order overview page.
+
 ## Blocks: Checkout failures (with various cards)
 
 1. Add products to the cart.
