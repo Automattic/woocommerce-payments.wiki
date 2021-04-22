@@ -39,8 +39,8 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Shopper   | Subscriptions      | Renew subscription                      | :white_check_mark:   |
 | Shopper   | Subscriptions      | Change payment method to new card       | :white_check_mark:   |
 | Shopper   | Subscriptions      | Change payment method to saved card     | :white_check_mark:   |
-| Shopper   | Subscriptions      | Change default payment method           |                      |
-| Shopper   | Subscriptions      | Set default payment method              |                      |
+| Shopper   | Subscriptions      | Change default payment method           | :white_check_mark:   |
+| Shopper   | Subscriptions      | Set default payment method              | :white_check_mark:   |
 | Merchant  | Subscriptions      | Renew subscription manually             | :white_check_mark:   |
 | Merchant  | Subscriptions      | Renew subscription automatically        | :white_check_mark:   |
 | Shopper   | WooCommerce Blocks | Checkout with normal credit card        | :white_check_mark:   |
