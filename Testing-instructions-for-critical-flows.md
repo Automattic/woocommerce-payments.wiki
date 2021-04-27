@@ -279,6 +279,8 @@ Follow the steps for checkout with a normal card but using the following test ca
 6. Complete the checkout and navigate to 'My account -> Subscriptions'.
 7. Ensure the new subscription is listed.
 
+> **Note:** "Payment Request" option ( Apple Pay, Google Pay, etc. ) will be disabled for subscriptions with free trial if the product isn't virtual or downloadable. This is a limitation of checkout flow and not an issue.
+
 ## Purchase multiple subscriptions
 
 1. As a Merchant create 2 subscription products (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
