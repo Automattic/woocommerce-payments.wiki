@@ -48,7 +48,7 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Shopper   | WooCommerce Blocks | Checkout with normal credit card        | :white_check_mark:   |
 | Shopper   | WooCommerce Blocks | Checkout with SCA card                  | :white_check_mark:   |
 | Shopper   | WooCommerce Blocks | Checkout failures (with various cards)  | :white_check_mark:   |
-| Shopper   | WooCommerce Blocks | Checkout with Payment Request           | --                   |
+| Shopper   | WooCommerce Blocks | ~Checkout with Payment Request~         | --                   |
 | Shopper   | WooCommerce Blocks | ~Save card at checkout~                 | --                   |
 | Shopper   | WooCommerce Blocks | ~Checkout with saved card~              | --                   |
 | Shopper   | WooCommerce Blocks | ~Purchase subscription product~         | --                   |
