@@ -10,6 +10,7 @@
 * [Checkout with saved card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-saved-card)
 * [Checkout with SCA card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-sca-card)
 * [Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-failures-with-various-cards)
+* [Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows/_edit#checkout-with-payment-request)
 
 ### Merchant
 
@@ -135,7 +136,36 @@ Follow the steps for checkout with a normal card but using the following test ca
 
 ## Checkout with Payment Request
 
-Testing for Payment 
+> Payment Request without the live account can only be tested with Chrome browser and its **Payment Request Button** feature.
+
+ 1. Enable **Payment Request** under **Payment > Settings** page and save settings.
+![Payment Request settings](https://cldup.com/_zRYyA57dE.png)
+ 2. Ensure that the store is accessible via public HTTPS URL (e.g. with Jurassic Ninja).
+ 3. Add a credit card to [Chrome Payment settings](chrome://settings/payments). It can be a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and any CVV will work.
+
+> **Note:** "Payment Request" option ( Apple Pay, Google Pay, etc. ) will be disabled for subscriptions with free trial if the product isn't virtual or downloadable. This is a limitation of checkout flow and not an issue.
+
+### Checkout from Product Page
+
+ 1. Go to product page and select product options (quantity and other params if required by product).
+ 2. Click Pay now button.
+ 3. Pick saved card from Chrome payment UI.
+ 4. Order should be completed successfully.
+
+### Checkout from the Cart
+
+ 1. Add several products to cart and go the cart page.
+ 2. Adjust cart settings if needed.
+ 3. Click Pay now button.
+ 4. Pick saved card from Chrome payment UI.
+ 5. Order should be completed successfully.
+
+### Checkout with 3DS card
+
+ 1. Set-up Payment Request as described above.
+ 2. Add a 3DS test card like 4000002500003155 to [Chrome Payment settings](chrome://settings/payments). Any cardholder name, valid expiration date and any CVV will work.
+ 3. Try to pay with that card using the Payment Request button.
+ 4. You should see an error due to timeout.
 
 ## Manual capture
 
