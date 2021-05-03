@@ -52,7 +52,7 @@
 * [Blocks: Checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-normal-credit-card)
 * [Blocks: Checkout with SCA card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-sca-card)
 * [Blocks: Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-failures-with-various-cards)
-* [Blocks: Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-payment-request-button)
+* ~[Blocks: Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-payment-request-button)~
 
 ## Onboard via WooCommerce setup wizard
 
@@ -429,7 +429,7 @@ After completing steps from 'Set default payment method' change payment method a
 4. Using card numbers from 'Checkout failures (with various cards)', a future date, and a CVC code, try to complete the checkout.
 5. Ensure you are getting the 'Something went wrong. Please contact us to get assistance.' error mesage.
 
-## Blocks: Checkout with Payment Request button
+## ~Blocks: Checkout with Payment Request button~
 
 1. Set-up Payment Request [as described above](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request).
 2. Replace Cart & Checkout page shortcodes with blocks as [described here](https://docs.woocommerce.com/document/using-the-new-block-based-checkout/).
