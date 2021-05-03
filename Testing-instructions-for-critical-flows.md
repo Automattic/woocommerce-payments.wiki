@@ -133,7 +133,9 @@ Follow the steps for checkout with a normal card but using the following test ca
 | 4000000000000119 | Error: An error occurred while processing your card. Try again in a little bit. |
 | 4242424242424241 | Your card number is invalid.                                                    |
 
+## Checkout with Payment Request
 
+Testing for Payment 
 
 ## Manual capture
 
