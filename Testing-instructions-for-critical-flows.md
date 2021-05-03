@@ -432,11 +432,10 @@ After completing steps from 'Set default payment method' change payment method a
 ## ~Blocks: Checkout with Payment Request button~
 
 1. Set-up Payment Request [as described above](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request).
-2. Replace Cart & Checkout page shortcodes with blocks as [described here](https://docs.woocommerce.com/document/using-the-new-block-based-checkout/).
-3. Add several products to cart and go the cart page.
-4. Adjust cart settings if needed.
-5. Click Pay now button.
-6. Pick saved card from Chrome payment UI.
-7. Order should be completed successfully.
+2. Add several products to cart and go the cart page.
+3. Adjust cart settings if needed.
+4. Click Pay now button.
+5. Pick saved card from Chrome payment UI.
+6. Order should be completed successfully.
 
 
