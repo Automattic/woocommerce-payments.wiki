@@ -10,7 +10,7 @@
 * [Checkout with saved card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-saved-card)
 * [Checkout with SCA card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-sca-card)
 * [Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-failures-with-various-cards)
-* [Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows/_edit#checkout-with-payment-request)
+* [Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request)
 
 ### Merchant
 
