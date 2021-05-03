@@ -17,6 +17,9 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 | Shopper   | Checkout           | Checkout with saved card                | :white_check_mark:   |
 | Shopper   | Checkout           | Checkout with SCA card                  | :white_check_mark:   |
 | Shopper   | Checkout           | Checkout failures (with various cards)  | :white_check_mark:   |
+| Shopper   | Checkout           | Checkout with Payment Request           | --                   |
+| Shopper   | Checkout           | Checkout with Payment Request (blocks)  | --                   |
+| Shopper   | Checkout           | Checkout with Payment Request (3DS card)| --                   |
 | Shopper   | Payment methods    | Add new payment method                  | :white_check_mark:   |
 | Shopper   | Payment methods    | Delete payment method                   | :white_check_mark:   |
 | Merchant  | Order              | Manual capture                          | :white_check_mark:   |
