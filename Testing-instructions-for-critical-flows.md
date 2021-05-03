@@ -47,11 +47,12 @@
 * [Renew subscription manually](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-manually)
 * [Renew subscription automatically](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-automatically)
 
-### Shopper (blocks)
+### Blocks: Shopper
 
 * [Blocks: Checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-normal-credit-card)
 * [Blocks: Checkout with SCA card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-sca-card)
 * [Blocks: Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-failures-with-various-cards)
+* [Blocks: Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-payment-request-button)
 
 ## Onboard via WooCommerce setup wizard
 
@@ -431,7 +432,7 @@ After completing steps from 'Set default payment method' change payment method a
 ## Blocks: Checkout with Payment Request button
 
 1. Set-up Payment Request [as described above](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request).
-2. Replace Cart & Checkout page shortcodes with blocks as [described here](https://docs.woocommerce.com/document/using-the-new-block-based-checkout/)
+2. Replace Cart & Checkout page shortcodes with blocks as [described here](https://docs.woocommerce.com/document/using-the-new-block-based-checkout/).
 3. Add several products to cart and go the cart page.
 4. Adjust cart settings if needed.
 5. Click Pay now button.
