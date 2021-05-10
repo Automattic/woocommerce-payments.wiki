@@ -28,3 +28,5 @@ Two issues discovered during the pre-release testing should have been fixed:
 
  * [Risk level is displayed as "Zero" in transactions CSV file for "Normal"](https://github.com/Automattic/woocommerce-payments/issues/1720).
  * [Columns are misaligned on Payments->Transactions/Disputes page](https://github.com/Automattic/woocommerce-payments/issues/1719).
+
+Intermittent errors "Error retrieving Deposits" were reported during the testing rounds. Please keep an **Inspect Element > Network** tab of your browser open while testing **Payments > Deposits** page and attach the screenshot if error occurs.
