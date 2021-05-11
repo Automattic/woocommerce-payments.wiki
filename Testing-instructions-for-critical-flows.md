@@ -166,7 +166,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 1. Set-up Payment Request as described above.
 2. Add a 3DS test card like 4000002500003155 to [Chrome Payment settings](chrome://settings/payments). Any cardholder name, valid expiration date and any CVV will work.
 3. Try to pay with that card using the Payment Request button.
-4. You should see an error due to timeout.
+4. Order should be completed successfully.
 
 ## Manual capture
 
@@ -429,10 +429,10 @@ After completing steps from 'Set default payment method' change payment method a
 4. Using card numbers from 'Checkout failures (with various cards)', a future date, and a CVC code, try to complete the checkout.
 5. Ensure you are getting the 'Something went wrong. Please contact us to get assistance.' error mesage.
 
-## ~Blocks: Checkout with Payment Request button~
+## Blocks: Checkout with Payment Request button
 
 1. Set-up Payment Request [as described above](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request).
-2. Add several products to cart and go the cart page.
+2. Add several products to cart and go the page with Cart block.
 3. Adjust cart settings if needed.
 4. Click Pay now button.
 5. Pick saved card from Chrome payment UI.
