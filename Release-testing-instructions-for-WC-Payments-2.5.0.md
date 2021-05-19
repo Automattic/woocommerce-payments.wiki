@@ -21,3 +21,7 @@ Testing steps:
 - in the deposits table apply sorting to date or amount column
 - ensure the sorting is preserved while navigating thru the available pages
 - ensure the estimated deposits are located properly when applying different sorting columns and order (estimated deposits are the newest entries, as will happen in the future)
+
+### Other notes
+
+- There is a flow change where after completing KYC, user was redirected to WooCommerce Payments settings page, now user is redirected to WooCommerce home screen.
