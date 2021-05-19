@@ -90,9 +90,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 1. Follow instructions in the docs (https://docs.woocommerce.com/document/payments/#section-2) to manually install and set up WooCommerce Payments.
 
-2. After completing KYC flow you should be redirected to the settings page.
-
-_Note: after creating a new account status widget may display disabled payments and deposits. It is acceptable for several minutes while the account is being reviewed on Stripe’s end._
+2. After completing KYC flow you should be redirected to WooCommerce home screen.
 
 
 ## Checkout with normal credit card
