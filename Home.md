@@ -1,4 +1,4 @@
 Welcome to the woocommerce-payments wiki!
 
-[General info about WC Payments testing](https://github.com/Automattic/woocommerce-payments/wiki/WC-Payments-testing)
-[Release specific testing instructions](https://github.com/Automattic/woocommerce-payments/wiki/Release-testing-instructions)
+* [General info about WC Payments testing](https://github.com/Automattic/woocommerce-payments/wiki/WC-Payments-testing)
+* [Release specific testing instructions](https://github.com/Automattic/woocommerce-payments/wiki/Release-testing-instructions)
