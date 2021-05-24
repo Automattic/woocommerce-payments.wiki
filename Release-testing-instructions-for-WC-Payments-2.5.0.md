@@ -1,27 +1,20 @@
-### Account-based pricing
+### Flow change after completing Know Your Customer (KYC).
 
-Testing data (card and expected fees):
-- `4242424242424242`, expected fee `2.9% + $0.30` (US card)
-- `4000008260000000`, expected fee `3.9% + $0.30` (EU card)
+- Before 2.5.0, after completing KYC, user was redirected to WooCommerce Payments settings page, now user is redirected to WooCommerce home screen.
 
-Testing steps:
-- Make a test purchase with each card
-- open WP admin area and follow `Payments -> Transactions`
-- open transaction corresponding to each of new purchases
-- notice entry in the timeline similar to `A payment of $18.00 was successfully charged.` (amount might be different)
-- the entry has information similar to `Fee (2.9% + $0.30): $-0.82`
-- ensure the fee information matches the one expected for the card used for purchasing
+### Translations-related testing.
 
-### Deposits pagination
+Test 1:
+- As site admin, go to Settings > General.
+- Change language to one of these 4 languages: German, Italian, Spanish, French.
+- Click “Save Changes”.
+- Go to Dashboard > Updates (or page /wp-admin/update-core.php).
+- Click on “Update Translations” (button at the bottom of the page).
+- Go to each of the Payments pages (Payments > Deposits, Payments > Transactions, Payments > Disputes, Payments > Settings) and see that the interface is correctly translated.
+- As customer, add item to cart, go to checkout and see that the WooCommerce Payments interface is translated, including the credit card fields and the payment request buttons (e.g. Google Pay).
 
-Testing steps:
-- Make a test purchase (needed for estimated deposits to appear)
-- open WP admin area and follow `Payments -> Deposits`
-- if you have less than 25 deposits, add `&paged=1&per_page=2` to the URL (enables pagination with 2 entries/page)
-- in the deposits table apply sorting to date or amount column
-- ensure the sorting is preserved while navigating thru the available pages
-- ensure the estimated deposits are located properly when applying different sorting columns and order (estimated deposits are the newest entries, as will happen in the future)
-
-### Other notes
-
-- There is a flow change where after completing KYC, user was redirected to WooCommerce Payments settings page, now user is redirected to WooCommerce home screen.
+Test 2: Testing Translations using Blocks.
+- As admin, install this plugin: https://wordpress.org/plugins/woo-gutenberg-products-block/
+- Add new page to store (Pages > Add New), add Checkout block to that page.
+- As customer, add product to cart and go to checkout page.
+- As customer on the checkout page, see that the credit card fields are translated.
