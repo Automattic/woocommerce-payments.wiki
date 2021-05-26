@@ -88,9 +88,11 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ## Manual plugin installation and setup
 
-1. Follow instructions in the docs (https://docs.woocommerce.com/document/payments/#section-2) to manually install and set up WooCommerce Payments.
+1. Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on **Business Details** step.
 
-2. After completing KYC flow you should be redirected to WooCommerce home screen.
+2. Follow instructions in the docs (https://docs.woocommerce.com/document/payments/#section-2) to manually install and set up WooCommerce Payments.
+
+3. After completing KYC flow you should be redirected to WooCommerce home screen.
 
 
 ## Checkout with normal credit card
