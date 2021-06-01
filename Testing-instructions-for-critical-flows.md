@@ -92,7 +92,9 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 2. Follow instructions in the docs (https://docs.woocommerce.com/document/payments/#section-2) to manually install and set up WooCommerce Payments.
 
-3. After completing KYC flow you should be redirected to WooCommerce home screen.
+3. After completing KYC flow you should be redirected to Account Overview Page (with the menu 'Payments' active).
+
+4. Make sure there is success note.
 
 
 ## Checkout with normal credit card
