@@ -25,3 +25,4 @@ Please also confirm that these issues GlobalStep discovered have been fixed:
 - https://github.com/Automattic/woocommerce-payments/issues/1639
 - https://github.com/Automattic/woocommerce-payments/issues/1721
 - https://github.com/Automattic/woocommerce-payments/issues/1719#issuecomment-838517662
+- https://github.com/Automattic/woocommerce-payments/issues/1891
