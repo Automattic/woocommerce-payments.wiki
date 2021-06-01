@@ -19,7 +19,11 @@ Test 2: Testing Translations using Blocks.
 - As customer, add product to cart and go to checkout page.
 - As customer on the checkout page, see that the credit card fields are translated.
 
-### Other
+### Account Overview page.
+
+![](https://cloudup.com/c8plL_OvLFy)
+
+### Other.
 
 Please also confirm that these issues GlobalStep discovered have been fixed:
 - https://github.com/Automattic/woocommerce-payments/issues/1639
