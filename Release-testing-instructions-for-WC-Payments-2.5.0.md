@@ -30,6 +30,7 @@ When there is already a Stripe account connected (after KYC), going to wp-admin 
 2. Make some transactions and make sure the numbers, dates, and counts displayed on the Account Overview page match correctly with Payments > Deposits page.
 3. Make sure clicking the 'Payments' menu defaults to the 'Overview' sub-menu, ie the Account Overview page.
 4. Ensure that the overview page at the top of the navigation list on the side bar.
+
 ![](https://cldup.com/MLRdcfopSr-3000x3000.png)
 5. Ensure 'Edit details' flow on overview page:
   - Click on 'Edit details' on overview page.
