@@ -33,7 +33,7 @@ As a logged in user:
 - Add some items to the cart and go to the cart page, click `Pay now` and use a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
 - Order should be completed correctly.
 
-### Scenario 3
+### Test Scenario 3
 
 - Add the currency switcher widget to the store as described in scenario 2.
 - Go to WP Admin and click on the "Multi-Currency" tab on the `WooCommerce > Settings` page. Make a note of the exchange rates for the EUR, NZD and CDF currencies.
