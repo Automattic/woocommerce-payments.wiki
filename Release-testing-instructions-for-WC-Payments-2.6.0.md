@@ -67,6 +67,12 @@ Shipping
 - Make sure that they work correctly on the checkout page
 - If `apply_charm_only_to_products` is enabled, the shipping rate should only be ceiled after conversion
 - If it's not, the shipping rate should also have the charm pricing added to it
+- Set a `Minimum order amount` for free shipping. Make sure that the minimum order amount is checked against the selected currency. For example:
+    - If minimum order amount is set to $100.
+    - $110 in cart should give free shipping.
+    - Change the store currency to GBP.
+    - The amount needed to qualify for free shipping should now be £71 (because of the conversion rate between USD and GBP).
+    - Ensure that the order still qualifies for free shipping. 
 
 Taxes
 - Enable taxes in the General WooCommerce settings and create a standard tax rate
