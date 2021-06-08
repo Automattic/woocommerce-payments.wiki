@@ -59,7 +59,7 @@ Coupons
 - Enable coupon codes in the General WooCommerce settings
 - Create three coupons, one for each type
 - Ensure that the fixed cart discount and fixed product discount amounts are converted when using them
-- Ensure that the percentage discount works correctly, without having its amount converted
+- Ensure that the percentage discount works correctly and the percentage defined in the coupon is applied to the order
 - Add a minimum and maximum spend usage restriction to a coupon, and check that those values are converted and matched against the cart subtotal
 
 Shipping
@@ -68,8 +68,8 @@ Shipping
 - If `apply_charm_only_to_products` is enabled, the shipping rate should only be ceiled after conversion
 - If it's not, the shipping rate should also have the charm pricing added to it
 - Set a `Minimum order amount` for free shipping. Make sure that the minimum order amount is checked against the selected currency. For example:
-    - If minimum order amount is set to $100.
-    - $110 in cart should give free shipping.
+    - If the minimum order amount is set to $100.
+    - $100 in the cart should give free shipping.
     - Change the store currency to GBP.
     - The amount needed to qualify for free shipping should now be £71 (because of the conversion rate between USD and GBP).
     - Ensure that the order still qualifies for free shipping. 
