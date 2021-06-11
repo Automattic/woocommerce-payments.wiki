@@ -39,7 +39,7 @@ As a logged in user:
 - Go to WP Admin and click on the "Multi-Currency" tab on the `WooCommerce > Settings` page. Make a note of the exchange rates for the EUR, NZD and CDF currencies.
 - Go to the shop page on the store, switch between USD, EUR, NZD and CDF and verify that the prices all look right (are converted from their USD price at the appropriate rate) and are formatted accordingly:
     - `USD` should look like `$xx,xxx.xx`
-    - `EUR` should look like `€xx.xxx.xx`
+    - `EUR` should look like `€xx.xxx,xx`
     - `CDF` should look like `Frxx,xxx.xx`
     - `NZD` should look like `$xx,xx.xx`
 - Make sure that discounted prices and variation price ranges are rendered correctly.
