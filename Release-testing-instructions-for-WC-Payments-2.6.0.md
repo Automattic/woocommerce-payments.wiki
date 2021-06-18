@@ -93,3 +93,18 @@ Taxes
 10. Notice you’re redirected to the original page and are able to continue with your order.
 
 The behavior shown in this [GIF](https://href.li/?https://user-images.githubusercontent.com/5509901/122165183-3a8ca980-ce4e-11eb-9d18-b328edc74935.gif) is what’s expected from the testing.
+
+## New Settings Pages
+
+The following settings pages have been redesigned:
+
+1. WCPay settings: `/wp-admin/admin.php?page=wc-settings&tab=checkout&section=woocommerce_payments`. The page has been redesigned. Please ensure that the settings are persisted and honored by the plugin after being saved.
+2. WCPay Express checkouts appearance: `/wp-admin/admin.php?page=wc-settings&tab=checkout&section=woocommerce_payments&method=digital_wallets`. The page has been redesigned. Please ensure that the settings are persisted and honored by the plugin after being saved. One thing to note in this page is that Stripe doesn’t always honor the changes of the “Express checkouts” button immediately. So for example, if the button is updated from “Size: Medium” to “Size: Large”, the change might not immediately appear. Clearing the cache after saving often resolves the issue.
+3. WC Gateways page: `/wp-admin/admin.php?page=wc-settings&tab=checkout`. The page will show a confirmation modal when attempting to disable WCPay.
+
+For all these pages, after the settings are saved, they should be honored during the checkout experience.
+
+To test the “Express checkouts” feature, ensure that:
+
+1. You are not testing on “localhost”
+2. You have some cards saved on GPay or on Chrome autofill or on ApplePay – see requirements here: https://stripe.com/docs/js/payment_request/can_make_payment.
