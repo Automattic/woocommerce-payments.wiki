@@ -79,3 +79,17 @@ Taxes
 - Ensure that taxes are correctly applied and converted when using both "Prices inclusive of tax" and "prices exclusive of tax"
 - Ensure that the shipping methods' taxes are also converted properly under both configurations
 
+## Testing for Payment Request Buttons When Guest Checkout Disabled
+
+1. Enable “Express checkouts” under Payments > Settings.
+2. Go to WooCommerce > Settings > Accounts & Privacy and disable the following settings:
+3. Allow customers to place orders without an account.
+4. Allow customers to create an account during checkout.
+5. Make sure you’re not logged in.
+6. Make sure you have a valid Stripe test card added to chrome://settings/payments. It can be `4242 4242 4242 4242` with any valid CVV and expiration date.
+7. Go to an HTTPS product page in Chrome and click the payment request button (Google Pay button or purple button “Buy now” above add to card). The product can be a simple product (e.g Album or Beanie), but please also test with a simple subscription product without a free trial.
+8. Notice there’s a dialog, and the Ok button redirects you to my account.
+9. Login or create an account.
+10. Notice you’re redirected to the original page and are able to continue with your order.
+
+The behavior shown in this [GIF](https://href.li/?https://user-images.githubusercontent.com/5509901/122165183-3a8ca980-ce4e-11eb-9d18-b328edc74935.gif) is what’s expected from the testing.
