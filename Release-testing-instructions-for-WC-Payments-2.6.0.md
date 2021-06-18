@@ -108,3 +108,12 @@ To test the “Express checkouts” feature, ensure that:
 
 1. You are not testing on “localhost”
 2. You have some cards saved on GPay or on Chrome autofill or on ApplePay – see requirements here: https://stripe.com/docs/js/payment_request/can_make_payment.
+
+## Warn Merchant if Onboarding From an Unsupported Country
+
+Starting with a new site and before starting the WooCommerce Payment setup:
+
+1. Under **WooCommerce -> Settings** set country to an unsupported one (e.g. Japan)
+2. Head to WooCommerce onboarding page and click "Finish setup"
+3. A modal pop-up should appear saying "It appears you're attempting to setup WooCommerce Payments from an unsupported country. ..."
+4. Ensure that clicking "Continue" leads to the Stripe account setup and "Cancel" just closes the modal.
