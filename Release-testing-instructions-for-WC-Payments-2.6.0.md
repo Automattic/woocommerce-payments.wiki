@@ -117,3 +117,18 @@ Starting with a new site and before starting the WooCommerce Payment setup:
 2. Head to WooCommerce onboarding page and click "Finish setup"
 3. A modal pop-up should appear saying "It appears you're attempting to setup WooCommerce Payments from an unsupported country. ..."
 4. Ensure that clicking "Continue" leads to the Stripe account setup and "Cancel" just closes the modal.
+
+## Test "WCPay Dev Tools"
+
+We'd like to test the functionality of a "tools" plugin for WCPay. The plugin is designed to make environment setup and testing easy. The plugin ZIP will be provided separately.
+
+To setup:
+
+1. Navigate to wp-admin on your test site and then Plugins > Add New. Upload the ZIP you downloaded in the previous step. Activate the plugin after upload completes.
+2. After activating the plugin, you should have a new top level menu item "WCPay Dev" on your wp-admin sidebar (all the way at the bottom). Click on it.
+3. For general use (e.g. creating a test account), only the Dev mode enabled checkbox and Display notice about dev settings should be checked. Make sure everything else is unchecked. If you have to make changes, be sure to click Submit to apply them.
+
+Test onboarding with the dev tools plugin:
+
+1. In the dev tools plugin select "2.6.0-test-3" in the "Use specified plugin version during install" dropdown list.
+2. Perform the [Onboard via WooCommerce Setup Wizard test](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard) and verify that the expected version of the plugin is installed (2.6.0-test-3 instead of 2.5.0 in this case).
