@@ -147,3 +147,18 @@ Test onboarding with the dev tools plugin:
 10. Click **Refund** again.
 11. Make sure there are 2 buttons available: `Refund <amount> manually` and `Refund <amount> via WooCommerce Payments`.
 12. Make sure the tooltip that appears when you hover your mouse over the `Refund <amount> manually` button says “Refunding manually requires reimbursing your customer offline via cash, check, etc. The refund amounts entered here will only be used to balance your analytics”.
+
+## Test "Advance filters on deposits page"
+
+1. Visit **Payments -> Deposits** page.
+2. You should see a dropdown labeled as **show** and then select **Advance filters** from the drop-down.
+3. Make sure you have more than 30 transactions in the table to validate the pagination.
+4. Make sure you get the desired result with the Date filter.
+5. Make sure you get the desired result with the Status filter.
+6. Make sure you get the desired result with the Match filter in combination with Date and Status.
+7. Make sure table summary data (total count of rows for selected filters) and pagination of the table are working as expected.
+8. Make sure the deposits page is working as expected without applying advance filters.
+
+Note: For **match** filter 
+- selecting **All** - will fetch results with **AND** operator among applied filters.
+- selecting **Any** - will fetch results with **OR** operator among applied filters.
