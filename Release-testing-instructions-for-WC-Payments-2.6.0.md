@@ -148,7 +148,7 @@ Test onboarding with the dev tools plugin:
 11. Make sure there are 2 buttons available: `Refund <amount> manually` and `Refund <amount> via WooCommerce Payments`.
 12. Make sure the tooltip that appears when you hover your mouse over the `Refund <amount> manually` button says “Refunding manually requires reimbursing your customer offline via cash, check, etc. The refund amounts entered here will only be used to balance your analytics”.
 
-## Test "Advance filters on deposits page"
+## Advance filters on the deposits page
 
 1. Visit **Payments -> Deposits** page.
 2. You should see a dropdown labeled as **show** and then select **Advance filters** from the drop-down.
