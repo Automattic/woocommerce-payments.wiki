@@ -135,15 +135,15 @@ Test onboarding with the dev tools plugin:
 
 ## Manual Refund Button Hidden Until Refund Failure
 
-1. Make a purchase with the following test card: 4000 0000 0000 5126.
-2. Go to WooCommerce > Orders and open the order associated with the purchase from step 1.
-3. Click Refund.
-4. Make sure you only see the Refund <amount> via WooCommerce Payments button.
+1. Make a purchase with the following test card: `4000 0000 0000 5126`.
+2. Go to **WooCommerce > Orders** and open the order associated with the purchase from step 1.
+3. Click **Refund**.
+4. Make sure you only see the `Refund <amount> via WooCommerce Payments button`.
 5. Try refunding any amount greater than 0.
 6. The refund should seem to go through without any issues.
 7. Wait for 5-10 seconds, and then reload the page.
-8. Now there should be an order note saying A refund of <amount> was unsuccessful using WooCommerce Payments (re_xxxxx)
-9. In the order’s list of items hover your mouse over the refund and click the x to the far right to delete the (failed) refund.
-10. Click Refund again.
-11. Make sure there are 2 buttons available: Refund <amount> manually and Refund <amount> via WooCommerce Payments.
-12. Make sure the tooltip that appears when you hover your mouse over the Refund <amount> manually button says “Refunding manually requires reimbursing your customer offline via cash, check, etc. The refund amounts entered here will only be used to balance your analytics”.
+8. Now there should be an order note saying `A refund of <amount> was unsuccessful using WooCommerce Payments (re_xxxxx)`
+9. In the order’s list of items hover your mouse over the refund and click the **x** to the far right to delete the (failed) refund.
+10. Click **Refund** again.
+11. Make sure there are 2 buttons available: `Refund <amount> manually` and `Refund <amount> via WooCommerce Payments`.
+12. Make sure the tooltip that appears when you hover your mouse over the `Refund <amount> manually` button says “Refunding manually requires reimbursing your customer offline via cash, check, etc. The refund amounts entered here will only be used to balance your analytics”.
