@@ -1,1 +1,1 @@
-_Placeholder page for adding instructions for WCPay 2.7.0_
+_Placeholder for adding instructions for WCPay 2.7.0_
