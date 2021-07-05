@@ -5,10 +5,10 @@
 * Use _Subscription actions_ at the top right to _Create pending renewal order_ and click the arrow button.
 * Navigate to the new order through the link in the _Order notes_.
 * The order will have a _Customer payment page_ link above the Status, click that link.
-* The checkout page will have the correct price listed.
-* Shipping costs and taxes should still convert correctly.
-* All other products in the shop should still convert correctly.
-* You should be able to add a simple product to the cart with the proper conversion.
+* Ensure that the checkout page will have the correct price listed.
+* Ensure that the shipping costs and taxes should still convert correctly.
+* Ensure that all other products in the shop should still convert correctly.
+* Ensure that one should be able to add a simple product to the cart with the proper conversion.
 
 ## Test scrollable content in currencies modal.
 
@@ -16,11 +16,11 @@
 * Select the Multi-Currency tab
 * Below the "Enabled Currencies" table, click the "Add currencies" button
 * Desktop tests
-	* Check the styling if the list height is bigger than 350px with more than 10-15 currencies visible (should be no)
-	* Check the styling if the list height is smaller than 350px with less than 10-15 currencies visible (should be no, too)
+	* Ensure that the styling if the list height is bigger than 350px with more than 10-15 currencies visible (should be no)
+	* Ensure that the styling if the list height is smaller than 350px with less than 10-15 currencies visible (should be no, too)
 
 * Mobile tests
-	* Check if the buttons are on bottom, the header and search input is intact while the currency list is scrollable. 
+	* Ensure if the buttons are on bottom, the header and search input is intact while the currency list is scrollable. 
 
 #### Desktop Screenshot
 
