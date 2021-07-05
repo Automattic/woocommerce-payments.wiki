@@ -51,3 +51,33 @@
 |-|-|
 |<img width="836" alt="deposits-before" src="https://user-images.githubusercontent.com/1527164/123191493-ac1ac680-d4e4-11eb-8f6f-a5bc4a756c3f.png">|<img width="839" alt="deposits-after" src="https://user-images.githubusercontent.com/1527164/123191513-b5a42e80-d4e4-11eb-8c28-7be37424f995.png">|
 |<img width="831" alt="deposit-details-before" src="https://user-images.githubusercontent.com/1527164/123191534-bfc62d00-d4e4-11eb-8022-79dfc9fb8e92.png">|<img width="834" alt="deposit-details-after" src="https://user-images.githubusercontent.com/1527164/123191549-c654a480-d4e4-11eb-9e5c-1b5115ca142e.png">|
+
+## Test link back to evidence form from success notice
+
+* Place an order using a test card number that will simulate a dispute. You can use `4000000000000259`, or see https://stripe.com/docs/testing#disputes
+* Navigate to `/wp-admin/admin.php?page=wc-admin&path=/payments/disputes`
+* Click the newly created dispute to view the dispute details.
+* Click the "Challenge dispute" button.
+* Fill in some example dispute evidence.
+
+**Save evidence flow**
+* Click the "Save for later" button.
+* Observe the snackbar notice in the bottom left-hand side of the screen with the "Return to evidence submission" link.
+* Clicking the link will return you to the "Challenge dispute" page.
+
+**Submit evidence flow**
+* Click the "Submit evidence" button.
+* Observe the snackbar notice in the bottom left-hand side of the screen with the "View submitted evidence" link.
+* Clicking the link will return you to the "Challenge dispute" page.
+
+Evidence saved flow:
+
+| Before | After |
+|-|-|
+|![before-evidence-saved](https://user-images.githubusercontent.com/1527164/124406557-076e7380-dd85-11eb-99ae-8a8b234e5f2e.png)|![after-evidence-saved](https://user-images.githubusercontent.com/1527164/124406593-2240e800-dd85-11eb-9d67-235195299b91.png)|
+
+Evidence submitted flow:
+
+| Before | After |
+|-|-|
+|![before-evidence-submitted](https://user-images.githubusercontent.com/1527164/124406669-51575980-dd85-11eb-8d0a-3a4b07af4a0d.png)|![after-evidence-submitted](https://user-images.githubusercontent.com/1527164/124406614-3389f480-dd85-11eb-8b5a-227f6119ec8d.png)|
