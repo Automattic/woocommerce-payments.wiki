@@ -65,18 +65,14 @@
 * Observe the snackbar notice in the bottom left-hand side of the screen with the "Return to evidence submission" link.
 * Clicking the link will return you to the "Challenge dispute" page.
 
-**Submit evidence flow**
-* Click the "Submit evidence" button.
-* Observe the snackbar notice in the bottom left-hand side of the screen with the "View submitted evidence" link.
-* Clicking the link will return you to the "Challenge dispute" page.
-
-Evidence saved flow:
-
 | Before | After |
 |-|-|
 |![before-evidence-saved](https://user-images.githubusercontent.com/1527164/124406557-076e7380-dd85-11eb-99ae-8a8b234e5f2e.png)|![after-evidence-saved](https://user-images.githubusercontent.com/1527164/124406593-2240e800-dd85-11eb-9d67-235195299b91.png)|
 
-Evidence submitted flow:
+**Submit evidence flow**
+* Click the "Submit evidence" button.
+* Observe the snackbar notice in the bottom left-hand side of the screen with the "View submitted evidence" link.
+* Clicking the link will return you to the "Challenge dispute" page.
 
 | Before | After |
 |-|-|
