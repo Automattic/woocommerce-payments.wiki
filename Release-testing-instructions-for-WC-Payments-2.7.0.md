@@ -129,3 +129,19 @@ All of the following scenarios are to test the new UPE from Stripe. All of the t
 | Before | After |
 |-|-|
 |![before-evidence-submitted](https://user-images.githubusercontent.com/1527164/124406669-51575980-dd85-11eb-8d0a-3a4b07af4a0d.png)|![after-evidence-submitted](https://user-images.githubusercontent.com/1527164/124406614-3389f480-dd85-11eb-8b5a-227f6119ec8d.png)|
+
+## Test the WC Payment admin menu has a notification badge after 7 days of store activation
+
+1. Start with a fresh JN site.
+2. Install and activate both WooCommerce and WC Payment.
+3. Update the existing `woocommerce_woocommerce_payments_version` value in the `wp_options` table to something lower. If you have 2.6.0, change it to 2.5.0
+4. Navigate to the admin area.
+5. Confirm that the `wcpay_activation_timestamp` has been created in the `wp_options` table.
+6. Navigate to the admin area and confirm the notification badge isn't shown.
+7. Execute `update wp_options set option_value = option_value - (86400 * 7) where option_name = 'wcpay_activation_timestamp'` query to make the activation timestamp to -7 days.
+8. Navigate to the admin area again. The notification badge should be rendered.
+
+| Before | After |
+|-|-|
+|![before](https://user-images.githubusercontent.com/4723145/124957397-e482d000-dfcd-11eb-9bca-b6765e1b9d50.jpg)|![after](https://user-images.githubusercontent.com/4723145/124957400-e51b6680-dfcd-11eb-9842-d54fde58c255.jpeg)|
+
