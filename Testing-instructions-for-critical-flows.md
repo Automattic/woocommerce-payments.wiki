@@ -47,6 +47,11 @@
 * [Renew subscription manually](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-manually)
 * [Renew subscription automatically](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-automatically)
 
+### Blocks: Merchant
+
+* [Blocks: Create a cart page with the Cart Block](#blocks-create-a-cart-page-with-the-cart-block)
+* [Blocks: Create a cart page with the Checkout Block](#blocks-create-a-checkout-page-with-the-checkout-block)
+
 ### Blocks: Shopper
 
 * [Blocks: Checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-normal-credit-card)
@@ -407,6 +412,36 @@ After completing steps from 'Set default payment method' change payment method a
 7. Ensure 'Payment' states 'Via Manual Renewal'.
 8. Observe 2 buttons for 'Actions'. Click 'Renew now' button.
 9. Ensure you are landed to the checkout page.
+
+## Blocks: Create a cart page with the Cart Block
+
+1. As a merchant, navigate to **Pages > Add new**.
+2. Add the Cart block to the page.
+3. Make sure the Cart block is rendered without any errors.
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125325969-10d18000-e331-11eb-8647-45c4cb6f6e5d.png">
+
+4. Save the page.
+5. Go to the store page and add a product to your cart.
+6. Go to the newly created Cart page.
+7. Make sure the newly created Cart page is loaded without any errors.
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326502-a5d47900-e331-11eb-8ecd-7a24c5891e43.png">
+
+## Blocks: Create a cart page with the Checkout Block
+
+1. As a merchant, navigate to **Pages > Add new**.
+2. Add the Checkout block to the page.
+3. Make sure the Checkout block is rendered without any errors.
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326039-247ce680-e331-11eb-8c0f-bf03c1d598cf.png">
+
+4. Save the page.
+5. Go to the store page and add a product to your cart.
+6. Go to the newly created Checkout page.
+7. Make sure the newly created Checkout page is loaded without any errors.
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326400-889faa80-e331-11eb-85b4-3f0e78268a4b.png">
 
 ## Blocks: Checkout with normal credit card
 
