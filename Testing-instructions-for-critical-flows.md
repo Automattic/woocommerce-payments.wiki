@@ -49,8 +49,8 @@
 
 ### Blocks: Merchant
 
-* [Blocks: Create a cart page with the Cart Block](#blocks-create-a-cart-page-with-the-cart-block)
-* [Blocks: Create a cart page with the Checkout Block](#blocks-create-a-checkout-page-with-the-checkout-block)
+* [Blocks: Create a Cart page with the Cart Block](#blocks-create-a-cart-page-with-the-cart-block)
+* [Blocks: Create a Checkout page with the Checkout Block](#blocks-create-a-checkout-page-with-the-checkout-block)
 
 ### Blocks: Shopper
 
