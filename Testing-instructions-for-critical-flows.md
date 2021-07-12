@@ -53,6 +53,8 @@
 * [Blocks: Checkout with SCA card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-sca-card)
 * [Blocks: Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-failures-with-various-cards)
 * ~[Blocks: Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-payment-request-button)~
+* [Blocks: Save card at checkout](#blocks-save-card-at-checkout)
+* [Blocks: Checkout with saved card](#blocks-checkout-with-saved-card)
 
 ## Onboard via WooCommerce setup wizard
 
@@ -440,4 +442,25 @@ After completing steps from 'Set default payment method' change payment method a
 5. Pick saved card from Chrome payment UI.
 6. Order should be completed successfully.
 
+## Blocks: Save card at checkout
+
+1. Add products to the cart.
+2. Open a test page with 'Checkout' block.
+3. Fill in form details and checkout using the non-3DS test card `4242424242424242`. Check the **Save payment information to my account for future purchases** checkbox.
+
+<img width="493" alt="image" src="https://user-images.githubusercontent.com/13835680/125323391-40cb5400-e32e-11eb-9409-9d0cb823c58f.png">
+
+4. Order should be submitted successfully.
+
+Repeat the instructions, but use a 3DS test card instead: `4000002500003155`.
+
+## Blocks: Checkout with saved card
+
+1. Save card information in the store using testing instructions above.
+1. Go to the store page, add a product to the cart and proceed to checkout.
+1. Open a test page with 'Checkout' block.
+1. Select the previously saved non-3DS card from the list and place the order.
+1. Order should be submitted successfully.
+
+Repeat the instructions, but use the saved 3DS test card instead.
 
