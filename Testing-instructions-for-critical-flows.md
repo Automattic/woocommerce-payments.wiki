@@ -413,7 +413,7 @@ After completing steps from 'Set default payment method' change payment method a
 8. Observe 2 buttons for 'Actions'. Click 'Renew now' button.
 9. Ensure you are landed to the checkout page.
 
-## Blocks: Create a cart page with the Cart Block
+## Blocks: Create a Cart page with the Cart Block
 
 1. As a merchant, navigate to **Pages > Add new**.
 2. Add the Cart block to the page.
@@ -428,7 +428,7 @@ After completing steps from 'Set default payment method' change payment method a
 
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326502-a5d47900-e331-11eb-8ecd-7a24c5891e43.png">
 
-## Blocks: Create a cart page with the Checkout Block
+## Blocks: Create a Checkout page with the Checkout Block
 
 1. As a merchant, navigate to **Pages > Add new**.
 2. Add the Checkout block to the page.
