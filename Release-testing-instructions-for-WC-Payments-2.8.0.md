@@ -56,6 +56,7 @@ All of the following scenarios are to test the new UPE from Stripe. All of the t
 * Add a regular product to cart
 * Go to checkout, confirm UPE fields are displayed with option to select Giropay.
 * Select Giropay and checkout
+* Approve the transaction from the Stripe test page
 * Confirm order complete page is shown.
 * In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
 * Under transactions, confirm that the transaction details are recorded successfully.
@@ -66,6 +67,7 @@ All of the following scenarios are to test the new UPE from Stripe. All of the t
 * Add a regular product to cart
 * Go to checkout, confirm UPE fields are displayed with option to select Sofort.
 * Select Sofort and a valid country and checkout
+* Approve the transaction from the Stripe test page
 * Confirm order complete page is shown.
 * In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
 * Under transactions, confirm that the transaction details are recorded successfully.
