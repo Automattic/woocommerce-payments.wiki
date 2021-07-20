@@ -9,7 +9,7 @@ All of the following scenarios are to test the new UPE from Stripe. All of the t
 * Provide complete and accurate credit card fields and checkout.
 * Confirm order complete page is shown.
 * In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully. (There is a known issue here that customer data is not recorded.)
+* Under transactions, confirm that the transaction details are recorded successfully. 
 
 **Saved Payment Method**
 * Add regular item to cart and go to checkout as a logged in user.
@@ -49,3 +49,23 @@ All of the following scenarios are to test the new UPE from Stripe. All of the t
 * Check that you are redirected to Manage Payments, there is a notice indicating the Payment Method was added and that you see it on the list.
 * Check that you can checkout using the newly saved payment method. 
 * Go back to Manage Payment Methods, check that you can set the payment method as default and delete it. 
+
+**Giropay Checkout**
+* Change store currency to Euros
+* Add Giropay payment method from WooCommerce > Settings > Payments > Payment Methods
+* Add a regular product to cart
+* Go to checkout, confirm UPE fields are displayed with option to select Giropay.
+* Select Giropay and checkout
+* Confirm order complete page is shown.
+* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully.
+
+**Sofort Checkout**
+* Change store currency to Euros
+* Add Sofort payment method from WooCommerce > Settings > Payments > Payment Methods
+* Add a regular product to cart
+* Go to checkout, confirm UPE fields are displayed with option to select Sofort.
+* Select Sofort and a valid country and checkout
+* Confirm order complete page is shown.
+* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully.
