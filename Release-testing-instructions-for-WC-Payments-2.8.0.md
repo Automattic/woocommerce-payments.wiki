@@ -71,3 +71,53 @@ All of the following scenarios are to test the new UPE from Stripe. All of the t
 * Confirm order complete page is shown.
 * In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
 * Under transactions, confirm that the transaction details are recorded successfully.
+
+
+## Ensure Payment Request Buttons are hidden when there are unsupported items in the cart
+
+> **Note:** This test requires the [Advanced Shipping Packages plugin](https://woocommerce.com/products/woocommerce-advanced-shipping-packages/). You'll find instructions on how to install it in the WooCommerce Payments v2.8.0 call for testing.
+
+There are several steps to performing this test:
+
+1. [Create 2 different shipping methods](#create-2-different-shipping-methods)
+1. [Create 2 different shipping classes](#create-2-different-shipping-classes)
+1. [Create 2 different shipping packages](#create-2-different-shipping-packages)
+1. [Assign shipping classes to 2 distinct products](#assign-shipping-classes-to-2-distinct-products)
+1. [Ensure Payment Request Buttons are hidden under the right conditions](#ensure-payment-request-buttons-are-hidden-under-the-right-conditions)
+
+### Create 2 different shipping methods
+
+1. Go to **WooCommerce > Settings > Shipping**
+1. Create a new Shipping Zone if one does not exist, otherwise modify a shipping zone that already exists.
+1. Click the **Add shipping method** button and create a **Free shipping** shipping method.
+1. Click the **Add shipping method** button and create a **Flat rate** shipping method. The rate can be any value greater than 0.
+
+
+### Create 2 different shipping classes
+
+1. Go to WooCommerce > Settings > Shipping > Shipping Classes and create 3 different shipping classes.
+
+### Create 2 different shipping packages
+
+1. Go to WooCommerce > Settings > Shipping > Packages and create 3 packages, each corresponding to a shipping class.
+
+### Assign shipping classes to 2 distinct products
+
+1. Go to Products > All Products, choose 3 different products (e.g. Beanie, Belt, and Sunglasses) and assign each a different shipping class (you'll find this under Product Details > Shipping)
+
+### Ensure Payment Request Buttons are hidden under the right conditions
+
+1. Add both products with the shipping classes you just created to the cart.
+1. Navigate to the Cart page.
+1. Make sure that no PRBs are visible.
+1. Navigate to the product page of one of the products with one of the shipping classes you created.
+1. Make sure that the PRB is visible.
+1. Remove 1 of the items from the cart.
+1. Reload the product page you're currently on.
+1. Make sure the PRB is visible.
+1. Navigate to the cart page.
+1. Make sure the PRB is visible.
+1. Remove the last item from the cart.
+1. Add 1 or more items to the cart that you **did not** associate with a shipping package.
+1. Navigate the cart page.
+1. Make sure the PRB is visible.
