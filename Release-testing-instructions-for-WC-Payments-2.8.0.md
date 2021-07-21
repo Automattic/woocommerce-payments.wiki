@@ -87,23 +87,54 @@ There are several steps to performing this test:
 
 ### Create 2 different shipping methods
 
-1. Go to **WooCommerce > Settings > Shipping**
+1. Navigate to **WooCommerce > Settings > Shipping**.
 1. Create a new Shipping Zone if one does not exist, otherwise modify a shipping zone that already exists.
 1. Click the **Add shipping method** button and create a **Free shipping** shipping method.
 1. Click the **Add shipping method** button and create a **Flat rate** shipping method. The rate can be any value greater than 0.
 
+Example result:
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/13835680/126429401-efffa11d-c977-4f90-a5e1-46b68fd37aab.png">
 
 ### Create 2 different shipping classes
 
-1. Go to WooCommerce > Settings > Shipping > Shipping Classes and create 3 different shipping classes.
+1. Navigate to **WooCommerce > Settings > Shipping > Shipping Classes**.
+1. Click **Add shipping class**.
+1. Choose any name, slug, and description.
+1. Add another shipping class by repeating steps 2 and 3.
+1. Click **Save shipping classes**.
+
+Example result:
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/13835680/126429648-c9e2f069-939d-4b5e-b295-e66eee7c8556.png">
 
 ### Create 2 different shipping packages
 
-1. Go to WooCommerce > Settings > Shipping > Packages and create 3 packages, each corresponding to a shipping class.
+1. Navigate to **WooCommerce > Settings > Shipping > Packages**.
+2. Click **Add shipping package**.
+3. Fill in the **title** with any value.
+4. Add a **Shipping package condition** where _[Contains shipping class] [Equal to] [<shipping_class>]_
+5. Fill in the **Package name** with any value.
+6. Add a **Shipping package settings & content condition** where _[Shipping class] [Equal to] [<shipping_class>]_. Make sure the value of `<shipping_class>` here is the same as in the previous condition.
+7. Click **Publish**.
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/13835680/126429962-d5fd8c35-f1ad-4a1e-9a32-9bd622fe0c8f.png">
+
+8. Now repeat the process and create a second shipping package, but make sure you use a different value for `<shipping_class>`.
+
+Example result:
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/13835680/126429735-a0985f2d-0f67-43c9-bcd0-8a1cffbef7a2.png">
 
 ### Assign shipping classes to 2 distinct products
 
-1. Go to Products > All Products, choose 3 different products (e.g. Beanie, Belt, and Sunglasses) and assign each a different shipping class (you'll find this under Product Details > Shipping)
+1. Navigate to **Products > All Products**.
+1. Choose 2 different products (e.g. Beanie and Sunglasses)
+1. Assign each product a different shipping class (you'll find this under **Product Details > Shipping**)
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/13835680/126430503-d373f6ef-95bd-4a97-a557-184c898e1270.png">
+
+4. Click **Update** after you've assigned a product its shipping class.
 
 ### Ensure Payment Request Buttons are hidden under the right conditions
 
