@@ -1,3 +1,44 @@
+## Test UPE "early-access" flow
+
+The feature consists on providing merchants an early access to the UPE checkout.  
+They can enable/disable the feature, which allows to enable/disable the UPE checkout flow.  
+Merchants can opt-in to get early access to UPE checkout by either:
+- WooCommerce > Home > "Boost your sales by accepting new payment methods" inbox notice
+- WooCommerce > Home, "Things to do next" > "Boost your sales by accepting new payment methods" onboarding task
+- WooCommerce > Settings > Payments > WCPay > "Payments accepted on checkout" section
+
+### WCPay settings > "Payments accepted on checkout" section
+- Displays in 2 different ways when UPE is enabled/disabled
+- On first installation, it allows to enable UPE through the "Enable in your store" CTA, which redirects to the onboarding step
+- Once UPE is enabled
+  - The checkout experience is updated with the selected payment methods (see "Test UPE" section of the testing instructions)
+  - Merchant can add payment methods via the "Add payment methods" button
+  - Merchant can remove payment methods via the "trash" icon on each payment method
+  - At least one payment method needs to be enabled in order for the trash icon to be present
+  - After a payment method has been added/removed, settings need to be saved
+  - Merchant can leave feedback via survey or can disable UPE via hamburger menu at the top right of the section
+    - Feel free to submit the survey with "test" in the comments
+  - Disabling UPE allows merchant to also leave feedback
+    - Feel free to submit the survey with "test" in the comments
+  - Disabling UPE removes all the non-UPE payment methods, only leaving "card" enabled
+  - Disabling UPE restores the checkout experience
+  - Disabling UPE allows to re-enable it via the "Enable in your store" CTA
+
+### Inbox notice
+- It is present on new installation or on upgrade
+- It does not display if the merchant enabled UPE checkout
+- Clicking "Enable on your store" enables UPE and redirects to the second step of the onboarding task
+
+### Onboarding task
+- It is marked as "completed" when the merchant has reached the third step
+- When opened:
+  - It goes to the first step if UPE has not been enabled yet (either through settings or through inbox notice)
+  - It goes to the second step if UPE has been enabled (either through settings or through inbox notice) or the merchant has already completed the task
+  - It never goes directly to the third step
+- The second step pre-selects all the available EU payment methods
+- On the second step, if a payment method has been un-selected (but it was added before), it is removed from checkout
+- It allows to complete the second step only when at least one payment method has been selected
+
 ## Test UPE
 All of the following scenarios are to test the new UPE from Stripe. All of the tests will require UPE to be enabled. The easiest way to do this is with the WCPay Dev plugin. Visit the WCPay dev plugin page and check the Enable UPE checkout option and submit. Alternatively, in the database, add `_wcpay_feature_upe` with a value of 1, to the `wp_options` table. In addition to having UPE enabled, the tests require at least one regular product and one subscription product in the store.
 
