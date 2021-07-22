@@ -13,6 +13,7 @@ Merchants can opt-in to get early access to UPE checkout by either:
 - Once UPE is enabled
   - The checkout experience is updated with the selected payment methods (see "Test UPE" section of the testing instructions)
   - Merchant can add payment methods via the "Add payment methods" button
+    - The payment methods in the modal show the correct fees
   - Merchant can remove payment methods via the "trash" icon on each payment method
   - At least one payment method needs to be enabled in order for the trash icon to be present
   - After a payment method has been added/removed, settings need to be saved
@@ -37,6 +38,7 @@ Merchants can opt-in to get early access to UPE checkout by either:
   - It goes to the second step if UPE has been enabled (either through settings or through inbox notice) or the merchant has already completed the task
   - It never goes directly to the third step
 - The second step pre-selects all the available EU payment methods
+  - The payment methods show the correct fees
 - On the second step, if a payment method has been un-selected (but it was added before), it is removed from checkout
 - It allows to complete the second step only when at least one payment method has been selected
 
