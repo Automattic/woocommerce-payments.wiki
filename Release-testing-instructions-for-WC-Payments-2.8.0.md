@@ -30,7 +30,8 @@ Merchants can opt-in to get early access to UPE checkout by either:
 - Clicking "Enable on your store" enables UPE and redirects to the second step of the onboarding task
 
 ### Onboarding task
-- It is marked as "completed" when the merchant has reached the third step
+- It is marked as "completed" when the merchant has reached the third step and UPE has been enabled
+- If UPE is enabled > disabled again, task is marked as not completed, and starts from step 1
 - When opened:
   - It goes to the first step if UPE has not been enabled yet (either through settings or through inbox notice)
   - It goes to the second step if UPE has been enabled (either through settings or through inbox notice) or the merchant has already completed the task
