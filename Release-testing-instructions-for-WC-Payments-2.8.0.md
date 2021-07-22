@@ -8,6 +8,7 @@ Merchants can opt-in to get early access to UPE checkout by either:
 - WooCommerce > Settings > Payments > WCPay > "Payments accepted on checkout" section
 
 ### WCPay settings > "Payments accepted on checkout" section
+https://d.pr/i/2aCFpr
 - Displays in 2 different ways when UPE is enabled/disabled
 - On first installation, it allows to enable UPE through the "Enable in your store" CTA, which redirects to the onboarding step
 - Once UPE is enabled
@@ -26,11 +27,13 @@ Merchants can opt-in to get early access to UPE checkout by either:
   - Disabling UPE allows to re-enable it via the "Enable in your store" CTA
 
 ### Inbox notice
+https://d.pr/i/2jFGpg
 - It is present on new installation or on upgrade
 - It does not display if the merchant enabled UPE checkout
 - Clicking "Enable on your store" enables UPE and redirects to the second step of the onboarding task
 
 ### Onboarding task
+https://d.pr/i/4lD9QT
 - It is marked as "completed" when the merchant has reached the third step and UPE has been enabled
 - If UPE is enabled > disabled again, task is marked as not completed, and starts from step 1
 - When opened:
