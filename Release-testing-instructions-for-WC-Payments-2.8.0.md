@@ -1,3 +1,285 @@
+## Testing for Customer Multi-Currency Feature
+
+Customer Multi-Currency allows a shop to allow their customers to choose which currency they'd like to use to see and pay for products.
+
+**Pre-requisites/Setup:**
+
+- Set `_wcpay_feature_customer_multi_currency` option in the wp_options table to 1. Or use the following snippet: `update_option( '_wcpay_feature_customer_multi_currency', '1' );` in the [Code Snippet](https://wordpress.org/plugins/code-snippets/) plugin.
+- Once you have the `_wcpay_feature_customer_multi_currency` option set to 1, you should be able to see a "Multi-Currency" settings tab on the settings page after clicking on `Payments > Settings`. Make sure this is present, in order to test the scenarios below.
+
+### Test Scenario 1
+
+- Go to WP Admin and click on the "Multi-Currency" tab on the `WooCommerce > Settings` page.
+- On the settings page, click the `Add Currencies` button. A modal should appear.
+- Verify that the search box works as expected by searching for a currency and verifying that the currency list updates only the expected currency displays. 
+- Verify that all the flags are displaying correctly.
+- Tick the `Danish Krone` option in the currency list then click `Update selected`. The UI should update and Danish Krone should now be in the list of enabled currencies.
+- Verify that currency code isn’t being duplicated in the modal and in the list.
+- Click the bin icon to the right of Danish Krone. A modal should appear. Click `Remove Currency`. Verify that Danish Krone gets removed from the list of enabled currencies.
+- Make sure there is no way to edit/delete the default currency.
+
+### Test Scenario 2
+
+As an admin:
+- In WP Admin, click on `Appearance > Widgets`. Verify you can see "Currency Switcher" in the list of available widgets.
+- Click on the currency switcher widget and add it to the sidebar of the site. Tick both the `Display currency symbols` and `Display flags` options. 
+
+As a guest user:
+- Go to the shop page on the site. Verify the currency switcher appears in the sidebar. Change the selected currency and verify that the page should reload and all items in the shop will now display in the selected currency. 
+- Test toggling the `Display currency symbol` option and verify the currency symbol no longer displays in the currency switcher list. Do the same with the `Display flags` option.
+- Add some items to the cart and go to the cart page, click `Proceed to checkout`, then click `Place order` on the checkout page. Use a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
+- Order should be completed correctly.
+
+As a logged in user:
+- Go to the `My Account -> Account Details` page. Update the "Default currency" option, save changes.
+- Go to the shop page. Prices should be displayed in your selected currency.
+- Add some items to the cart and go to the cart page, click `Proceed to checkout`, then click `Place order` on the checkout page. Use a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
+- Order should be completed correctly.
+
+### Test Scenario 3
+
+- Add the currency switcher widget to the store as described in scenario 2.
+- Go to WP Admin and click on the "Multi-Currency" tab on the `WooCommerce > Settings` page. Make a note of the exchange rates for the EUR, NZD and CDF currencies.
+- Go to the shop page on the store, switch between USD, EUR, NZD and CDF and verify that the prices all look right (are converted from their USD price at the appropriate rate) and are formatted accordingly:
+    - `USD` should look like `$xx,xxx.xx`
+    - `EUR` should look like `xx.xxx,xx €`
+      - Modify the user's locale to `nl_NL` and view the shop page
+      - The formatting should be `€ xx.xxx,xx`
+    - `CDF` should look like `xx,xxx.xx Fr`
+    - `NZD` should look like `$xx,xx.xx`
+- Make sure that discounted prices and variation price ranges are rendered correctly.
+
+Simple Products
+- Make sure the price is converted in the Shop, Product, Cart and Checkout pages.
+- Purchase the product and check that the order has the right currency and price
+- Navigate to the My Account -> Orders page and ensure that the currency used was the selected one.
+
+Variable Products
+- Make sure the price is converted in the Shop, Product, Cart and Checkout pages.
+- Modify the selected currency and ensure the price range was updated. It is cached by WooCommerce by default, but should be refreshed when the exchange rate changes.
+- Purchase the product and check that the order has the right currency and price
+- Navigate to the My Account -> Orders page and ensure that the currency used was the selected one.
+
+Coupons
+- Enable coupon codes in the General WooCommerce settings
+- Create three coupons, one for each type
+- Ensure that the fixed cart discount and fixed product discount amounts are converted when using them
+- Ensure that the percentage discount works correctly and the percentage defined in the coupon is applied to the order
+- Add a minimum and maximum spend usage restriction to a coupon, and check that those values are converted and matched against the cart subtotal
+
+Shipping
+- Add a free and a flat rate shipping method to your shipping zone
+- Make sure that they work correctly on the checkout page
+- If `apply_charm_only_to_products` is enabled, the shipping rate should only be ceiled after conversion
+- If it's not, the shipping rate should also have the charm pricing added to it
+- Set a `Minimum order amount` for free shipping. Make sure that the minimum order amount is checked against the selected currency. For example:
+    - If the minimum order amount is set to $100.
+    - $100 in the cart should give free shipping.
+    - Change the store currency to GBP.
+    - The amount needed to qualify for free shipping should now be £71 (because of the conversion rate between USD and GBP).
+    - Ensure that the order still qualifies for free shipping. 
+
+Taxes
+- Enable taxes in the General WooCommerce settings and create a standard tax rate
+- Ensure that taxes are correctly applied and converted when using both "Prices inclusive of tax" and "prices exclusive of tax"
+- Ensure that the shipping methods' taxes are also converted properly under both configurations
+
+### Test Scenario 4
+
+Compatibility with WC Subscriptions base flow
+
+* Use a variable subscription product that has price differences between variations, and also a sign up fee for at least one variation.
+* View product, and change currency.
+* Confirm that from and sign up fee amounts are converted
+* Select a variation and confirm price string below variation selection is converted.
+
+Switching (upgrade/downgrade)
+
+* Go to WooCommerce > Settings > Subscriptions and enable switching, also setting to prorate recurring payment for upgrades and downgrades.
+* Use or set up a variable sub product that has at least 2 variations with different prices, such as 10/month and 20/month.
+* Sign up for the lower price.
+* Once order is complete, scroll down to use the View option to view the subscription.
+* Use the _Upgrade_ or _Downgrade_ button on the subscription to start the process.
+* Choose the higher priced variation on the product and add to cart.
+* The cart should show the sign up fee as the proper prorated amount to upgrade.
+
+Early Renewal Payments
+
+* Go to WooCommerce > Settings > Subscriptions and enable _Accept Early Renewal Payments_.
+* Purchase a subscription, or use existing one.
+* Go to My Account > Subscriptions, then View a subscription.
+* Click _Renew now_.
+* The cost of the subscription should be the same, meaning not double converted.
+
+Resubscription scenario
+
+* Purchase a subscription.
+* Go to WooCommerce > Subscriptions in the admin.
+* Hover the new subscription and click Cancel, once the page refreshes hover again and choose Cancel Now.
+* Navigate to My Account > Subscriptions, and then click View for the cancelled subscription.
+* Click the Resubscribe button, and the subscription added to the cart will have the correct price.
+
+Manual subscription renewals
+
+* Create a subscription product and sign up, if not already done.
+* Go to WooCommerce > Subscriptions, and click into a subscription.
+* Use _Subscription_ actions at the top right to _Create pending renewal order_ and click the arrow button.
+* Navigate to the new order through the link in the _Order notes_.
+* The order will have a _Customer payment page _link above the Status, click that link.
+* The checkout page will have the correct price listed.
+* Shipping costs and taxes should still convert correctly.
+* All other products in the shop should still convert correctly.
+* You should be able to add a simple product to the cart with the proper conversion.
+
+Process renewal
+
+* If you do not have an existing subscription, create a product and purchase it.
+* Go to WooCommerce > Subscriptions, and click on the subscription.
+* Choose _Process renewal_ from _Subscription actions_ at the top right, and click the arrow button.
+* This will create a renewal order, which will be linked in the _Subscription notes_. Click to go to that order.
+* Note for payment will show the correct amount, and the correct currency symbol.
+
+Shipping and taxes
+
+* Add a free and a flat rate shipping method to the default shipping zone
+* Add a free and a flat rate shipping method to a user-defined shipping zone
+* Apply some [advanced costs](https://docs.woocommerce.com/document/flat-rate-shipping/#advanced-costs) to the flat rate methods
+* Assert that the shipping methods work correctly on the checkout page with simple products
+* Set a Minimum order amount for free shipping and assert that the minimum order amount is checked against the selected currency
+* Enable taxes and check that the taxes are calculated using the converted price
+* Test Subscriptions compatibility with:
+  * Single subscription product in the cart
+  * Two subscription products with different renew periods
+
+Recurring Product % Discount coupon
+
+* Make sure you have _Early Renewals_ enabled under WooCommerce > Settings > Subscriptions.
+* Create a _Recurring Product % Discount_ coupon.
+* Add the subscription product to your cart along with the coupon.
+* Confirm that the amount discounted in the cart has only been converted once.
+* Complete the transaction.
+* Go to My Account > Subscriptions, and then that subscription.
+* Click _Renew now_, and confirm the amount in the cart has not been converted a second time.
+
+Recurring Product Discount coupon
+
+* Make sure you have _Early Renewals _enabled under WooCommerce > Settings > Subscriptions.
+* Create a _Recurring Product Discount _coupon that is less than the amount of the product you're going to use for testing.
+* Purchase the subscription product with the coupon.
+* Go to My Account > Subscriptions, and then that subscription.
+* Click _Renew now_, and you will see the coupon amount has not been converted again.
+
+  Secondary test
+
+* Navigate to WooCommerce > Subscriptions in the admin.
+* Select the subscription from above.
+* Under _Subscriptions_ actions in the top, right corner, select _Create pending renewal order_ and then click the little arrow or Update.
+* A new order will be created, and a link to it will be in the _Subscription notes_, click the link to go to that order.
+* There will be a _Customer payment page_ link above the Status select box, click that.
+* Verify that the coupon amount has not been converted a second time.
+
+### Test scenario 5
+
+Preview
+
+* Navigate to WooCommerce > Settings > Multi-Currency
+* If no additional currencies are enabled, use the Add Currencies button to add one.
+* Click on the pencil to edit the currency.
+* Update values on the settings page to trigger the preview field to update.
+
+Zero decimal currency
+
+_Decimal currency_
+
+* Add a new decimal currency
+* Open its settings and check that the preview has decimal places
+* Check that the default rounding option is 1.00
+
+_Zero-decimal currency_
+
+* Open the currency settings for a zero-decimal currency
+* Check that the minimum rounding option is 1
+* Check that the preview doesn't have any decimal places
+
+Default values
+
+* Navigate to WooCommerce > Settings > Multi-Currency
+* Add a new currency if one is not enabled.
+* Edit an enabled currency and update all of the settings:
+  * Exchange rate: manual rate
+  * Manual rate: 2
+  * Price rounding: 10.00
+  * Price charm: -0.05
+* Go back to the currencies page and delete the currency.
+* Add the currency back and confirm the default settings have been restored.
+  * Exchange rate: Fetch rate automatically
+  * Price rounding: 1.00 (recommended)
+  * Price charm (None)
+
+Last updated
+
+* Go to Settings -> Multi-Currency and add a few currencies (e.g. EUR, GBP, CAD, VND) to the enabled currencies list using the Add Currencies modal. (If you have already got a few enabled currencies, skip this step).
+* Go to Settings -> General and change your default store currency to force the cache to be cleared.
+* Go back to Settings -> Multi-Currency and click 'Edit Currency' on one of the currencies. Check the value of the "last updated" time and verify that it matches the current time (in UTC).
+* Wait a few minutes, then go back to Settings -> General and change the default store currency again.
+* Go back to Settings -> Multi-Currency and click 'Edit Currency' on one of the currencies. Check the value of the "last updated" time and verify that it was updated since the last time you checked and that it matches the current time (in UTC).
+
+### Test Scenario 6 
+
+* Navigate to WooCommerce > Settings > Multi-Currency.
+* Add one or more additional currencies.
+* Edit the additional currencies and update them to have manual rates, and save.
+* Navigate to WooCommerce > Settings > General.
+* Update the store currency and save.
+* Notice should appear.
+
+### Test Scenario 7
+
+* Install the [WooCommerce Blocks](https://wordpress.org/plugins/woo-gutenberg-products-block/) plugin
+* Add two new pages with the Cart and Checkout blocks
+* Follow the customer-facing prices test instructions described in the Test Scenario 3
+* Make sure any pages in the admin and products quick-edit still show the prices in the default store currency
+
+### Test Scenario 8
+
+* Navigate to WooCommerce > Settings > Multi-currency, toggle `Add a currency switcher to the Storefront theme on breadcrumb section`. Check that the widget got included (or not) on the breadcrumb section of the store.
+* Check that it works with different Storefront themes.
+* It shouldn't be included on themes not based on Storefront or those without the breadcrumb section.
+* The store settings should be like the attached screenshots when switching themes.
+
+### Test Scenario 9
+
+* Make a few orders in your store using multi-currency in a few different currencies, and a few using the store default currency (to test that these amounts do not get converted). In order to test all areas of the analytics, I would recommend ordering the following:
+  * A few different products
+  * Belonging to different product categories
+  * Some orders using discount coupons and some without
+  * Some variations of the same product
+  * Some orders with taxes and shipping applied.
+* Go to the different sections of the analytics reporting (Overview, Products, Revenue, Orders, Variations, Categories, Coupons, Taxes, Downloads, Stock) and look at the report results. Verify that the results look sensible, that they contain the orders you have made, and importantly the amounts should be all converted into your store's default currency. In the case of orders made using the store currency, they should just use the order amount. In the case of multi-currency orders, they should use the order amount, converted back into the store currency using the exchange rate at the time of transaction.
+* Check the other areas of the analytics interface to make sure there are no errors and the data makes sense This could include: changing the report type/report filters, changing the chart type/chart display options, searching the table, downloading a CSV, hiding/showing columns on the table).
+
+### Test Scenario 10
+
+automatic currency switching via geolocation
+
+* Set your store currency to USD.
+* While on the General tab, also update the Default customer location to `_Geolocate`.
+* You will need to enter the MaxMind License Key under WooCommerce > Settings > Integration.
+* Under WooCommerce > Settings > Multi-Currency enable your local currency as an option.
+* While under Multi-Currency, also enable Automatically switch customers to their local currency if it is enabled above.
+* Open your store in a private/incognito window, and the currency should automatically be set to your country's currency.
+
+geolocation automatic currency switch notice
+
+* Log in to a WC user
+  * Remove the user currency with `npm run wp user meta delete <user_id> wcpay_currency`
+  * Navigate to the shop page
+  * Assert that the notice appears informing that the currency was switched automatically
+  * Assert that the notice can be dismissed and that it doesn't appear again while navigating
+* Repeat these steps for a guest user, removing the WooCommerce session cookie, if present
+* Set the store current to the same as the geolocated country, or use the `woocommerce_geolocate_ip` filter to mock your country
+  * Assert that the note does not appear if the geolocation currency is the same as the store currency
+
 ## Test UPE "early-access" flow
 
 The feature consists on providing merchants an early access to the UPE checkout.  
