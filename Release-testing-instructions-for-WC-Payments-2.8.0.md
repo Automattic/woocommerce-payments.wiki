@@ -291,6 +291,8 @@ Merchants can opt-in to get early access to UPE checkout by either:
 
 **PLEASE NOTE**: enabling/disabling UPE via the WCPay Dev tool (or manually via `wp_options`) _could_ cause some issues where the settings might not save due to invalid payment methods added. We recommend using the UI to enable UPE in order to have the best consistent state.
 
+**PLEASE NOTE**: the card fees might keep saying "missing fees" until https://github.com/Automattic/woocommerce-payments/issues/2521 is completed
+
 ### WCPay settings > "Payments accepted on checkout" section
 https://d.pr/i/2aCFpr
 - Displays in 2 different ways when UPE is enabled/disabled
