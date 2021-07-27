@@ -23,6 +23,10 @@ Customer Multi-Currency allows a shop to allow their customers to choose which c
 As an admin:
 - In WP Admin, click on `Appearance > Widgets`. Verify you can see "Currency Switcher" in the list of available widgets.
 - Click on the currency switcher widget and add it to the sidebar of the site. Tick both the `Display currency symbols` and `Display flags` options. 
+- Go to Settings -> General and change the default currency of the store from USD to EUR.
+- Go to Settings -> Multi-Currency. Check that the default currency is Euros, and the rates displayed for the other currencies are roughly in line with the current currency conversion rates between Euros and each currency.
+- Go to Settings -> General and change the default currency of the store back to USD.
+- Go back to the Settings -> Multi-Currency page and verify that USD is now the default currency, and the rates being displayed are now in line with the conversion rates between USD and each currency.
 
 As a guest user:
 - Go to the shop page on the site. Verify the currency switcher appears in the sidebar. Change the selected currency and verify that the page should reload and all items in the shop will now display in the selected currency. 
@@ -83,6 +87,11 @@ Taxes
 - Enable taxes in the General WooCommerce settings and create a standard tax rate
 - Ensure that taxes are correctly applied and converted when using both "Prices inclusive of tax" and "prices exclusive of tax"
 - Ensure that the shipping methods' taxes are also converted properly under both configurations
+
+Admin
+* Create some orders (or use created one), but in between, change the user currency.
+* Navigate to WooCommerce > Home and if you didn't complete the onboarding setup, complete them to reach the 'Orders/Stock/Reviews' activity cards.
+* Check if the order totals show the correct currency symbols.
 
 ### Test Scenario 4
 
@@ -279,6 +288,17 @@ geolocation automatic currency switch notice
 * Repeat these steps for a guest user, removing the WooCommerce session cookie, if present
 * Set the store current to the same as the geolocated country, or use the `woocommerce_geolocate_ip` filter to mock your country
   * Assert that the note does not appear if the geolocation currency is the same as the store currency
+
+### Test Scenario 11
+* Navigate to the Multi-Currency settings page and click on the Add currencies button
+* Assert that all WooCommerce currencies are available in the modal (BTC should be included)
+* Clear the account cache using the dev plugin and make sure the `presentment_currencies` array is there
+* Navigate to the Multi-Currency settings page and click on the Add currencies button
+* Assert that only `presentment_currencies` that are also part of the WooCommerce currencies list are available in the modal (BTC should not show up)
+* Use the `wcpay_multi_currency_available_currencies` filter to add BTC to the currencies list
+* Navigate to the Multi-Currency settings page and click on the Add currencies button
+* Assert that BTC is available the modal
+
 
 ## Test UPE "early-access" flow
 
