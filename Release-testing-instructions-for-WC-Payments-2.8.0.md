@@ -190,6 +190,8 @@ Preview
 * If no additional currencies are enabled, use the Add Currencies button to add one.
 * Click on the pencil to edit the currency.
 * Update values on the settings page to trigger the preview field to update.
+* On the Preview section, you'll see that the amount has a valid format.
+* Try with non-numeric amounts, price rounding, charm pricing, manual exchange, thousands, decimals, zero-decimal currencies.
 
 Zero decimal currency
 
