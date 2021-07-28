@@ -283,7 +283,6 @@ geolocation automatic currency switch notice
   * Assert that the note does not appear if the geolocation currency is the same as the store currency
 
 ### Test Scenario 11
-* Clear the account cache using the dev plugin and make sure the `presentment_currencies` array is there
 * Navigate to the Multi-Currency settings page and click on the Add currencies button
 * Assert that only `presentment_currencies` that are also part of the WooCommerce currencies list are available in the modal (BTC should not show up)
 * Use the `wcpay_multi_currency_available_currencies` filter to add BTC to the currencies list
