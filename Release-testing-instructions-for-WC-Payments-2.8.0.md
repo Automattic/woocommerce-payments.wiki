@@ -291,7 +291,7 @@ geolocation automatic currency switch notice
 * Use the `wcpay_multi_currency_available_currencies` filter to add BTC to the currencies list
 * Navigate to the Multi-Currency settings page and click on the Add currencies button
 * Assert that BTC is available the modal
-
+* Add an item to the cart, navigate to the checkout page and make sure WC Pay is not available
 
 ## Test UPE "early-access" flow
 
