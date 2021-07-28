@@ -2,11 +2,6 @@
 
 Customer Multi-Currency allows a shop to allow their customers to choose which currency they'd like to use to see and pay for products.
 
-**Pre-requisites/Setup:**
-
-- Set `_wcpay_feature_customer_multi_currency` option in the wp_options table to 1. Or use the following snippet: `update_option( '_wcpay_feature_customer_multi_currency', '1' );` in the [Code Snippet](https://wordpress.org/plugins/code-snippets/) plugin.
-- Once you have the `_wcpay_feature_customer_multi_currency` option set to 1, you should be able to see a "Multi-Currency" settings tab on the settings page after clicking on `Payments > Settings`. Make sure this is present, in order to test the scenarios below.
-
 ### Test Scenario 1
 
 - Go to WP Admin and click on the "Multi-Currency" tab on the `WooCommerce > Settings` page.
