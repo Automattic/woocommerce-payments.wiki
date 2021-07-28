@@ -284,7 +284,7 @@ geolocation automatic currency switch notice
 
 ### Test Scenario 11
 * Navigate to the Multi-Currency settings page and click on the Add currencies button
-* Assert that only `presentment_currencies` that are also part of the WooCommerce currencies list are available in the modal (BTC should not show up)
+* Assert that only [Stripe presentment currencies](https://stripe.com/docs/currencies#presentment-currencies) that are also part of the [WooCommerce currencies list](https://github.com/woocommerce/woocommerce/blob/74dfa0d825701855b04ba523e01231642be124c1/includes/wc-core-functions.php#L475) are available in the modal (BTC should not show up)
 * Use the `wcpay_multi_currency_available_currencies` filter to add BTC to the currencies list
 * Navigate to the Multi-Currency settings page and click on the Add currencies button
 * Assert that BTC is available the modal
