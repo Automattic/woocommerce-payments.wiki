@@ -272,8 +272,6 @@ Last updated
 automatic currency switching via geolocation
 
 * Set your store currency to USD.
-* While on the General tab, also update the Default customer location to `_Geolocate`.
-* You will need to enter the MaxMind License Key under WooCommerce > Settings > Integration.
 * Under WooCommerce > Settings > Multi-Currency enable your local currency as an option.
 * While under Multi-Currency, also enable Automatically switch customers to their local currency if it is enabled above.
 * Open your store in a private/incognito window, and the currency should automatically be set to your country's currency.
