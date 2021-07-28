@@ -4,7 +4,7 @@ Customer Multi-Currency allows a shop to allow their customers to choose which c
 
 ### Test Scenario 1
 
-- Go to WP Admin and click on the "Multi-Currency" tab on the `WooCommerce > Settings` page.
+- Go to `WooCommerce -> Home`. You will see a generic inbox notification prompting the merchant to set up multi-currency. Clicking `Set up now ` will redirect the merchant to WP Admin on the "Multi-Currency" tab on the `WooCommerce > Settings` page.
 - On the settings page, click the `Add Currencies` button. A modal should appear.
 - Verify that the search box works as expected by searching for a currency and verifying that the currency list updates only the expected currency displays. 
 - Verify that all the flags are displaying correctly.
