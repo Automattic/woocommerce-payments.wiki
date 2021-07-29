@@ -198,14 +198,12 @@ Zero decimal currency
 _Decimal currency_
 
 * Add a new decimal currency
-* Open its settings and check that the preview has decimal places
-* Check that the default rounding option is 1.00
+* Open the shop, cart, checkout, and check that the items have decimal places
 
 _Zero-decimal currency_
 
-* Open the currency settings for a zero-decimal currency
-* Check that the minimum rounding option is 1
-* Check that the preview doesn't have any decimal places
+* Add a new zero-decimal currency (e.g. CZK)
+* Open the shop, cart, checkout and check that the items don't have any decimal places
 
 Default values
 
