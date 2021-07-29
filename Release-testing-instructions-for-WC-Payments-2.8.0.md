@@ -167,8 +167,8 @@ Recurring Product % Discount coupon
 
 Recurring Product Discount coupon
 
-* Make sure you have _Early Renewals _enabled under WooCommerce > Settings > Subscriptions.
-* Create a _Recurring Product Discount _coupon that is less than the amount of the product you're going to use for testing.
+* Make sure you have _Early Renewals_ enabled under WooCommerce > Settings > Subscriptions.
+* Create a _Recurring Product Discount_ coupon that is less than the amount of the product you're going to use for testing.
 * Purchase the subscription product with the coupon.
 * Go to My Account > Subscriptions, and then that subscription.
 * Click _Renew now_, and you will see the coupon amount has not been converted again.
