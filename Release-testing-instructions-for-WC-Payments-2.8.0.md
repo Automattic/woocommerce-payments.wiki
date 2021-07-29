@@ -290,6 +290,30 @@ geolocation automatic currency switch notice
 * Assert that BTC is available the modal
 * Add an item to the cart, navigate to the checkout page and make sure WC Pay is not available
 
+### Test Scenario 12
+
+Pre-requisite info
+
+Please note that currencies that are different than the store currency should use the store currency number formatting. Check the match of the decimal sep, thousand sep, and the decimal points (only unless it's a zero decimal point currency like JPY)
+
+For example, if the store currency is USD, the formats are like $1,000.00.
+The same should be for EUR: like €1.000,00.
+
+Short format
+- Assert analytics is shown in short format uses the store currency 
+- Check non-total amounts are displayed in short format when the amounts are displayed alongside totals.
+- Check short format is displayed for non-total amounts in a table.
+
+Explicit format
+- Check explicit format is displayed when there is a form of a currency conversion
+- Check explicit format is displayed for total amounts
+- Check explicit format is displayed for total amounts in a table
+- Check explicit format when showing amounts in a button
+- Check explicit format when showing amounts in a sentence
+- Check explicit format is shown when the store currency is displayed in a list with non-store currencies
+  - Orders section in WooCommerce -> Home
+  - Total in the orders table in WooCommerce -> Orders
+
 ## Test UPE "early-access" flow
 
 The feature consists on providing merchants an early access to the UPE checkout.  
