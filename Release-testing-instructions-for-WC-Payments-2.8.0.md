@@ -246,9 +246,9 @@ Last updated
 
 ### Test Scenario 8
 
-* Navigate to WooCommerce > Settings > Multi-currency, toggle `Add a currency switcher to the Storefront theme on breadcrumb section`. Check that the widget got included (or not) on the breadcrumb section of the store.
-* Check that it works with different Storefront themes.
-* It shouldn't be included on themes not based on Storefront or those without the breadcrumb section.
+* Navigate to WooCommerce > Settings > Multi-currency, toggle `Add a currency switcher to the Storefront theme on breadcrumb section`. Check that the widget got included (or not) on the breadcrumb section of the store. Please note it gets added to the breadcrumb section of WooCommerce pages (shop, category, product etc).
+* Check that it works with different Storefront themes. Please note that the country flag is not shown.
+* The widget shouldn't be included on themes not based on Storefront or those without the breadcrumb section.
 
 ### Test Scenario 9
 
