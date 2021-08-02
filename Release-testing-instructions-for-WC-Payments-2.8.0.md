@@ -263,14 +263,14 @@ Last updated
 
 ### Test Scenario 10
 
-automatic currency switching via geolocation
+Automatic Currency Switching via Geolocation
 
 * Set your store currency to USD.
 * Under WooCommerce > Settings > Multi-Currency enable your local currency as an option.
 * While under Multi-Currency, also enable Automatically switch customers to their local currency if it is enabled above.
 * Open your store in a private/incognito window, and the currency should automatically be set to your country's currency.
 
-geolocation automatic currency switch notice
+Geolocation Automatic Currency Switch Notice
 
 * Log in to a WC user
   * Remove the user currency with `npm run wp user meta delete <user_id> wcpay_currency`
@@ -282,6 +282,7 @@ geolocation automatic currency switch notice
   * Assert that the note does not appear if the geolocation currency is the same as the store currency
 
 ### Test Scenario 11
+
 * Navigate to the Multi-Currency settings page and click on the Add currencies button
 * Assert that only [Stripe presentment currencies](https://stripe.com/docs/currencies#presentment-currencies) that are also part of the [WooCommerce currencies list](https://github.com/woocommerce/woocommerce/blob/74dfa0d825701855b04ba523e01231642be124c1/includes/wc-core-functions.php#L475) are available in the modal (BTC should not show up)
 * Use the `wcpay_multi_currency_available_currencies` filter to add BTC to the currencies list
