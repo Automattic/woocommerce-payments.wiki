@@ -298,6 +298,8 @@ Please note that currencies that are different than the store currency should us
 For example, if the store currency is USD, the formats are like $1,000.00.
 The same should be for EUR: like €1,000.00.
 
+What the customer sees (Shop, Cart, Checkout, etc) should always be formatted using the local currency format.
+
 Short format
 - Assert analytics is shown in short format uses the store currency 
 - Check non-total amounts are displayed in short format when the amounts are displayed alongside totals.
