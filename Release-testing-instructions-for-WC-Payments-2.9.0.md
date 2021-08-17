@@ -109,4 +109,19 @@ After the implementation, these screens now contain P24 elements:
 * Check if you can see Przelewy24 (P24) on the available payment methods list in the iframe.
 * Select P24 and on the new form below, select a bank.
 * Click **Place Order** button to complete the payment.
-* This should redirect you to Stripe's P24 test transaction page. 
+* This should redirect you to Stripe's P24 test transaction page.
+
+## Test new onboarding flow
+
+We are rolling out a (mostly behind-the-scenes) change to the onboarding – please perform some **exploratory testing of the onboarding flows** after first enabling the new flow on each new test site like this:
+
+* Install & activate the "Code Snippets" plugin, add the following code as a snippet, and activate the snippet:
+```php
+add_filter(
+	'wc_payments_get_oauth_data_args',
+	function( $args ) {
+		$args['_wcpay_connect_onboarding'] = true;
+		return $args;
+	}
+);
+```
