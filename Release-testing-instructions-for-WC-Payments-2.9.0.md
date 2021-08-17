@@ -115,7 +115,8 @@ After the implementation, these screens now contain P24 elements:
 
 We are rolling out a (mostly behind-the-scenes) change to the onboarding – please perform some **exploratory testing of the onboarding flows** after first enabling the new flow on each new test site like this:
 
-* Install & activate the "Code Snippets" plugin, add the following code as a snippet, and activate the snippet:
+* Install & activate the "Code Snippets" plugin
+- Add the following code as a snippet
 ```php
 add_filter(
 	'wc_payments_get_oauth_data_args',
@@ -125,3 +126,4 @@ add_filter(
 	}
 );
 ```
+- Activate the snippet
