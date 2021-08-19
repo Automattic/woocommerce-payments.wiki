@@ -111,6 +111,37 @@ After the implementation, these screens now contain P24 elements:
 * Click **Place Order** button to complete the payment.
 * This should redirect you to Stripe's P24 test transaction page.
 
+## Test Bancontact payment method
+
+![Markup 2021-08-13 at 15 13 27](https://user-images.githubusercontent.com/4634416/129402497-60086233-5a89-4fa2-942e-f93e56316460.png)
+![Markup 2021-08-13 at 15 14 22](https://user-images.githubusercontent.com/4634416/129402512-6acf24a0-c8d4-41bd-b455-409f2b710321.png)
+
+**Testing instructions**
+
+* Under dev tools the boxes for _Enable grouped settings_, _Enable UPE checkout_, and _Add UPE additional payment methods_ need to be checked.
+* If EUR is your default currency, navigate to WooCommerce > Settings > General and change the currency to USD.
+* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
+* Navigate to Payments > Settings.
+* Click _Add payment method_, verify Bancontact is in the modal, along with its icon.
+* Select Bancontact, a notice should appear stating that Euros are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
+* Verify Bancontact and its logo are now in the _Payment methods_ area.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, Bancontact should not appear.
+* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, Bancontact should appear.
+* Select Bancontact.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the Bancontact logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to Payments > Settings, then click the trash can icon to delete Bancontact. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify Bancontact is no longer in the list of _Payment methods_.
+
 ## Test new onboarding flow
 
 We are rolling out a (mostly behind-the-scenes) change to the onboarding – please perform some **exploratory testing of the onboarding flows** after first enabling the new flow on each new test site like this:
