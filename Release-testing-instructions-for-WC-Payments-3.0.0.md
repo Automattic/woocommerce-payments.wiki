@@ -1,5 +1,10 @@
 # Test explicit prices in refund sentences in Transaction Details page
 
+#### Expected outcome: 
+The prices describing refund operations were not displayed in explicit formats (i.e. $12,50 USD with the currency code appended to the end), we fixed that and now they should contain explicit prices.
+
+#### Testing instructions:
+
 1. As a shopper create an order for any product.
 1. Complete the checkout process.
 1. Go WooCommerce->Orders and click on the order created in above step.
