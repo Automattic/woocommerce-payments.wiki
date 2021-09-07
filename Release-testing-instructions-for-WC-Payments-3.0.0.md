@@ -47,3 +47,19 @@ After
 Desktop <img height="400" alt="image" src="https://user-images.githubusercontent.com/79862886/131908988-9f0a9157-dcd5-47d6-a09d-0c321c26ffe8.png"/>
 Mobile <img height="400" alt="image" src="https://user-images.githubusercontent.com/79862886/131980199-69deb5d1-d2e4-4b61-8a8a-ad1d56aebe0c.png"/>
 <br/>
+
+# Test currency format in admin refund button
+
+#### Expected outcome: 
+Admin order refund button should use the order currency format instead of the store one.
+
+#### Testing instructions:
+
+1. With the store currency in USD.
+1. Edit an order in EUR
+1. Click on refund and change any item QTY to show an amount greater than zero on the button.
+1. Currency format should match the screenshot.
+
+| Before | After |
+| - | - |
+|<img width="290" alt="Screenshot 2021-09-03 at 14 09 06" src="https://user-images.githubusercontent.com/7670276/132002894-fb3f8f40-01e9-446f-b544-f24809e9cd2b.png">|<img width="294" alt="Screenshot 2021-09-03 at 14 05 01" src="https://user-images.githubusercontent.com/7670276/132002751-ea13a622-da36-4bdb-a0dd-10cb0f5ac5d4.png">|
