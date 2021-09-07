@@ -30,3 +30,20 @@ On clicking the download button:
 1. Visit **Payments** → **Deposits**.
 2. Click the **Download** button in the right upper corner of table.
 3. Adjust filters, sorting, and column display, and click Download again to ensure the changes are reflected in the exported CSV.
+
+# Test Add currencies modal compatibility with Guttenberg plugin
+1. Enable the Gutenberg plugin
+2. Check that enabled currencies modal looks according to the screenshots (desktop + mobile)
+3. Disable the Gutenberg plugin
+4. Check that enabled currencies modal still looks according to the screenshots (desktop + mobile) 
+
+Before
+<br/>
+<img height="400" alt="image" src="https://user-images.githubusercontent.com/4500952/129397653-a8645f8e-3f2a-4d34-bcd5-384299bba10c.png"/>
+<img height="400" alt="image" src="https://user-images.githubusercontent.com/4500952/129397594-5e00eaf1-75df-46f2-a261-c266836e1fb0.png"/>
+<br/>
+After 
+<br/>
+Desktop <img height="400" alt="image" src="https://user-images.githubusercontent.com/79862886/131908988-9f0a9157-dcd5-47d6-a09d-0c321c26ffe8.png"/>
+Mobile <img height="400" alt="image" src="https://user-images.githubusercontent.com/79862886/131980199-69deb5d1-d2e4-4b61-8a8a-ad1d56aebe0c.png"/>
+<br/>
