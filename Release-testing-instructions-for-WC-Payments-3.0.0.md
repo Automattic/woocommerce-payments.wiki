@@ -63,3 +63,21 @@ Admin order refund button should use the order currency format instead of the st
 | Before | After |
 | - | - |
 |<img width="290" alt="Screenshot 2021-09-03 at 14 09 06" src="https://user-images.githubusercontent.com/7670276/132002894-fb3f8f40-01e9-446f-b544-f24809e9cd2b.png">|<img width="294" alt="Screenshot 2021-09-03 at 14 05 01" src="https://user-images.githubusercontent.com/7670276/132002751-ea13a622-da36-4bdb-a0dd-10cb0f5ac5d4.png">|
+
+# Test selected currencies clear upon clicking "Close/Cancel" button on "Add enabled currencies" modal
+
+#### Expected outcome: 
+Admin selects new currencies and cancel the modal without saving. When opening the modal again, the selected currencies are not selected.
+
+#### Testing instructions:
+- Go to Payment->Setting->Multi-currency.
+- Click on "Add Currencies" button.
+- Select some currencies and click on "Close/Cancel" button.
+- Again click on "Add Currencies" button.
+- Observe that selected currencies clear upon clicking "Close/Cancel" button.
+- Observe only the already enabled currencies appear as selected.
+
+
+| Before | After |
+| - | - |
+| https://user-images.githubusercontent.com/41110392/124621999-5822c100-de98-11eb-8b27-3e0979ffffda.mp4 | https://cdn-std.droplr.net/files/acc_1185504/SumTEQ |
