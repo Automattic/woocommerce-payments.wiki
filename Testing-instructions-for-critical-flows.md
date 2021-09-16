@@ -395,23 +395,30 @@ After completing steps from 'Set default payment method' change payment method a
 
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
-3. Enable 'Display the auto renewal toggle' and click 'Save changes' button on page bottom.
-4. As a Shopper add the product to the cart and complete checkout.
-5. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
-6. Ensure 'Auto renew' toggle is available and enabled.
-7. Ensure 'Payment' states the selected payment method.
-
-## Renew subscription automatically
-
-1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
-2. As a Merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
 3. Enable 'Accept Manual Renewals', ' Turn off Automatic Payments ' and click 'Save changes' button on page bottom.
 4. As a Shopper add the product to the cart and start the checkout.
 5. As a Shopper add the product to the cart and complete checkout.
 6. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
 7. Ensure 'Payment' states 'Via Manual Renewal'.
 8. Observe 2 buttons for 'Actions'. Click 'Renew now' button.
-9. Ensure you are landed to the checkout page.
+9. Ensure you are landed to the checkout page and can complete the checkout.
+10. Navigate to 'My account -> Subscriptions -> View Subscription' and ensure the subscription is updated and a new order entry is attached under 'Related orders'.
+
+## Renew subscription automatically
+
+1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
+2. As a Merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
+3. Enable 'Display the auto renewal toggle' and click 'Save changes' button on page bottom.
+4. As a Shopper add the product to the cart and complete checkout.
+5. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
+6. Ensure 'Auto renew' toggle is available and enabled.
+7. Ensure 'Payment' states the selected payment method.
+8. Copy the subscription ID (#) for your newly created subscription.
+9. As a Merchant, navigate to 'WooCommerce -> Status -> Scheduled Actions'.
+10. As a Merchant, use the subscription ID in the 'Search hook, args and claim ID' field, on the top-right corner of the page.
+11. Search for a 'Pending' hook named 'woocommerce_scheduled_subscription_payment' and which argument states `'subscription_id' => {SUBSCRIPTION_ID}`.
+12. Hover over the table row and click 'Run' to simulate an automatic renewal for the newly created subscription.
+13. As a Shopper, navigate to 'My account -> Subscriptions', and ensure the given subscription is updated and another order entry is attached to it under 'Related orders'.
 
 ## Blocks: Create a Cart page with the Cart Block
 
