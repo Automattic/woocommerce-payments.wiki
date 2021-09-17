@@ -1,3 +1,19 @@
+# Test that csv files do not contain ' in front of negative numbers
+
+#### Expected outcome: 
+Cvs files containing negative numbers should not have a ' in front of the - 
+
+#### Testing instructions:
+
+1. As a shopper create an order for any product.
+1. Complete the checkout process.
+1. Complete the Refund process using WooCommerce payments method.
+1. Go to Payments->Transactions.
+1. Click on download
+1. Open the csv file
+1. Check that there is no ' in front of negative numbers
+
+
 # Test explicit prices in refund sentences in Transaction Details page
 
 #### Expected outcome: 
