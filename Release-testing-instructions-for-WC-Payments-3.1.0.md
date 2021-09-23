@@ -27,3 +27,20 @@ I am able to successfully change a subscription's payment method via My Account 
 * Provide `5555555555554444` as the test card number, future expiration date, and a CVC code.
 * Click the “Change payment method” button.
 * Ensure the payment method is updated successfully.
+
+# Test dispute resolution task
+
+#### Expected outcome
+
+* The dispute resolution task should be displayed correctly in the `Things to do` task list, when there are disputes to handle.
+
+#### Testing instructions
+
+* Turn on the task list by running this command in WP-CLI (`wp option update _wcpay_feature_account_overview_task_list 'yes'`). 
+* Go to `Payments` > `Overview`.
+* Verify that the `disputes` task is not visible when there aren't any disputes.
+* Create a new dispute. You can do this by purchasing one product with one of the [Stripe test disputes cards](https://stripe.com/docs/testing#disputes) (E.g.: `4000000000001976` use any date in the future and fill out `CVC` with any number).
+* Verify that the `disputes` task is displayed correctly in the `Things to do` task list.
+* Click on the card. You should be redirected to the dispute's overview screen.
+* Click on the dispute that you created and accept it.
+* Now the `disputes` task should be shown as completed.
