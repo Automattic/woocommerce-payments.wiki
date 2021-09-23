@@ -36,7 +36,8 @@ I am able to successfully change a subscription's payment method via My Account 
 
 #### Testing instructions
 
-* Turn on the task list by running this command in WP-CLI (`wp option update _wcpay_feature_account_overview_task_list 'yes'`). 
+* Turn on the task list by running this command in WP-CLI 
+** `wp option update _wcpay_feature_account_overview_task_list 'yes'`. 
 * Go to `Payments` > `Overview`.
 * Verify that the `disputes` task is not visible when there aren't any disputes.
 * Create a new dispute. You can do this by purchasing one product with one of the [Stripe test disputes cards](https://stripe.com/docs/testing#disputes) (E.g.: `4000000000001976` use any date in the future and fill out `CVC` with any number).
