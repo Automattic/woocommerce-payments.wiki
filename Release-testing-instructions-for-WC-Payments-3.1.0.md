@@ -109,3 +109,15 @@ The setting looks like:
 * Refresh the page and check if the *Multi-Currency* tab is still visible. It should be removed.
 * On the same form, enable the checkbox back and save.
 * Refresh the page and expect the *Multi-Currency* tab is back in its place again.
+
+# Test that missing `order_intent_info` is being filled even if an exception occurs
+
+#### Expected outcome
+Checkout functionality should work as expected after changes that change the processing order: first write down the meta values, then change order statuses.
+
+#### Testing instructions
+* Go to the shop as a shopper, add something to the cart, do a checkout, and complete the order.
+* Check that both `_intent_id` and `_charge_id` meta values are present in `wp_postmeta` table.
+* Go to admin as a merchant, find the order and try to refund it. The button should appear.
+* Do the refund, check that everything works properly.
+* Enable manual charge capture in the WCPay settings. Repeat steps 1-4.
