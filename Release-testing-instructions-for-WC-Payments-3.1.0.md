@@ -44,3 +44,35 @@ I am able to successfully change a subscription's payment method via My Account 
 * Click on the card. You should be redirected to the dispute's overview screen.
 * Click on the dispute that you created and accept it.
 * Now the `disputes` task should be shown as completed.
+
+# Test Multi-currency onboarding
+
+#### Expected outcome
+
+If the users didn't complete the MC onboarding, the action button on the note on `WooCommerce > Home` titled `Sell users in multiple currencies` should redirect the users to the Multi-currency onboarding screen. And users can complete the onboarding and set the Multi-currency parameters like enabled currencies, storefront breadcrumb switcher and auto currency switch feature from that screen.
+
+
+#### Testing instructions
+
+##### Automated Testing:
+- Run `npm run test:js multi-currency-setup`
+
+##### Manual Testing:
+- Open *WooCommerce > Home* page and click **Sell worldwide in multiple currencies** link in the **Things to do next** task list, or click the **Set up now** button in the **Sell worldwide in multiple currencies** titled note.
+- Check the currency in the description matches the store currency.
+- Follow the wizard tasks
+- Check if the button shows the right amount 
+- Check if WooCommerce Multi-Currency tab settings match with the settings you've chosen in the onboarding wizard.
+- Check if you can re-enter the onboarding wizard once you've completed the tasks.
+
+##### Upe enabled manual testing
+- Enable some UPE methods to pre-add currencies to the enabled currencies list
+- Open the onboarding wizard
+- Check if those pre-added currencies available for selection, they shouldn't be on the checkbox list, they should be displayed as text above the currency selection form.
+
+#### Status Reset
+Once you completed the onboarding wizard, you can delete the `wcpay_multi_currency_setup_completed` option to reset the onboarding status. If you want the whole multi-currency states reverted back, you can run this query:
+
+```sql
+DELETE FROM wp_options where option_name like '%multi_currency%'
+```
