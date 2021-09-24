@@ -83,6 +83,8 @@ DELETE FROM wp_options where option_name like '%multi_currency%'
 
 When deleting currencies on Multi-currency settings page, the currencies which are not bound to an UPE method shouldn't display any confirmation dialog and instantly get deleted, but the UPE bound ones like EUR for giropay and sofort should display a confirmation dialog, stating that the payment methods can't be used if you delete that currency before deletion.
 
+![image](https://user-images.githubusercontent.com/3295/133831873-3bdd43c8-e82a-4ca0-8380-5d3f6a996e65.png)
+
 #### Testing instructions
 
 - Go to Payment methods settings page, enable some of the payment methods which require an additional currency to operate (e.g Sofort, giropay requires EUR)
