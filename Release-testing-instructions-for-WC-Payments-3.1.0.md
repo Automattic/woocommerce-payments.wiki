@@ -91,3 +91,21 @@ When deleting currencies on Multi-currency settings page, the currencies which a
 - Go to Multi-currency settings page, try to remove EUR from the list, assert that the modal is shown, and unless you click the Remove button, the currency is not removed.
 - Assert that the texts are correct, it's showing the right symbol, right cards for the payment methods which will get obsolete, right title
 - Then, try to delete an independent currency, assert that the modal isn't shown and the currency is immediately deleted.
+
+# Test Add setting to disable Multi-currency feature 
+
+This setting enables the merchant to disable customer multi currency feature bundled with WooCommerce Payments plugin, to prevent conflicts with other multi currency plugins the merchant is already using. You can access this setting on *WooCommerce > Settings > Payments* at the bottom in the *Advanced* area.
+
+The setting looks like:
+
+![image](https://user-images.githubusercontent.com/3295/133467983-fb6de91f-7419-4f5b-a6e5-90383870b995.png)
+
+#### Testing instructions
+
+* Open `WooCommerce > Payments` page
+* Scroll down to see the Advanced link, click it
+* On the revealed form, uncheck the `Enable customer multi currency` toggle
+* Save the changes
+* Refresh the page and check if the *Multi-Currency* tab is still visible. It should be removed.
+* On the same form, enable the checkbox back and save.
+* Refresh the page and expect the *Multi-Currency* tab is back in its place again.
