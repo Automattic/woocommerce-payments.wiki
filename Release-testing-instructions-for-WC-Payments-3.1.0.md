@@ -76,3 +76,16 @@ Once you completed the onboarding wizard, you can delete the `wcpay_multi_curren
 ```sql
 DELETE FROM wp_options where option_name like '%multi_currency%'
 ```
+
+# Test Show notices on currencies that are bound to an UPE method
+
+#### Expected outcome
+
+When deleting currencies on Multi-currency settings page, the currencies which are not bound to an UPE method shouldn't display any confirmation dialog and instantly get deleted, but the UPE bound ones like EUR for giropay and sofort should display a confirmation dialog, stating that the payment methods can't be used if you delete that currency before deletion.
+
+#### Testing instructions
+
+- Go to Payment methods settings page, enable some of the payment methods which require an additional currency to operate (e.g Sofort, giropay requires EUR)
+- Go to Multi-currency settings page, try to remove EUR from the list, assert that the modal is shown, and unless you click the Remove button, the currency is not removed.
+- Assert that the texts are correct, it's showing the right symbol, right cards for the payment methods which will get obsolete, right title
+- Then, try to delete an independent currency, assert that the modal isn't shown and the currency is immediately deleted.
