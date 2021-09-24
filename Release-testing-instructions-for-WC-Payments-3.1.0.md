@@ -54,9 +54,6 @@ If the users didn't complete the MC onboarding, the action button on the note on
 
 #### Testing instructions
 
-##### Automated Testing:
-- Run `npm run test:js multi-currency-setup`
-
 ##### Manual Testing:
 - Open *WooCommerce > Home* page and click **Sell worldwide in multiple currencies** link in the **Things to do next** task list, or click the **Set up now** button in the **Sell worldwide in multiple currencies** titled note.
 - Check the currency in the description matches the store currency.
