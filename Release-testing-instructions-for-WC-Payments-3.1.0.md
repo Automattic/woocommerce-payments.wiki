@@ -118,3 +118,18 @@ Checkout functionality should work as expected after changes that change the pro
 * Go to admin as a merchant, find the order and try to refund it. The button should appear.
 * Do the refund, check that everything works properly.
 * Enable manual charge capture in the WCPay settings. Repeat steps 1-4.
+
+# Test preview pane on multicurrency store settings
+
+#### Expected outcome
+The *Preview* link displayed in the below image should open a modal, showing the Shop page defined in *WooCommerce > Products* page, with a automatic currency change notice on the bottom.
+
+#### Testing instructions
+
+* Open *WooCommerce > Settings > Multi-Currency*
+* Add some currencies if the list is empty to get the store settings section displayed.
+* Make sure your store currency isn't USD at first.
+* Check if the preview link is visible in the help text of Auto currency switch checkbox
+* Click the link and see the notice showing USD as the automatic switched currency.
+* Change your store currency to USD,
+* Click the link and see the notice showing GBP as the automatic switched currency.
