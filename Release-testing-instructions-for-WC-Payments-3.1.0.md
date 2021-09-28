@@ -133,3 +133,7 @@ The *Preview* link displayed in the below image should open a modal, showing the
 * Click the link and see the notice showing USD as the automatic switched currency.
 * Change your store currency to USD,
 * Click the link and see the notice showing GBP as the automatic switched currency.
+* Change the shop page on the Products tab in WooCommerce settings
+* Check if the preview opens that page instead
+* Clear the shop page
+* Check if the preview opens the homepage
