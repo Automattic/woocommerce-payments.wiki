@@ -137,3 +137,23 @@ The *Preview* link displayed in the below image should open a modal, showing the
 * Check if the preview opens that page instead
 * Clear the shop page
 * Check if the preview opens the homepage
+
+# Test Shipping cost changes when switching shipping methods
+
+#### Testing instructions
+
+First of all you'll need at least two shipping methods for at least one shipping zone.
+
+* Go to WooCommerce > Settings > Shipping.
+* Click "Locations not covered by your other zones".
+* Click "Add shipping method" -> Select "Flat rate" in dropdown then click "Add shipping method".
+* Click "Add shipping method" -> Select "Free shipping" in dropdown then click "Add shipping method".
+* Mouse over "Flat rate" then click "Edit". set "Cost" to 20. Click "Save changes".
+* Create a simple product. Set price to 20.
+* Go to the product's page.
+* Click "Buy now" button
+* "Shipping" should cost  so far. Total should be 0.
+* Enter/chose a shipping address.
+* Notice "Shipping" costs 0 now. Total should be 0.
+* In Shipping Method, chose "Free shipping"
+* Shipping now should costs . Total should be .
