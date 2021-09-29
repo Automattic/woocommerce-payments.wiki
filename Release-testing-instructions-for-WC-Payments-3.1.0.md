@@ -152,8 +152,8 @@ First of all you'll need at least two shipping methods for at least one shipping
 * Create a simple product. Set price to 20.
 * Go to the product's page.
 * Click "Buy now" button
-* "Shipping" should cost  so far. Total should be 0.
+* "Shipping" should cost $0 so far. Total should be $20.
 * Enter/chose a shipping address.
-* Notice "Shipping" costs 0 now. Total should be 0.
+* Notice "Shipping" costs $20 now. Total should be $40.
 * In Shipping Method, chose "Free shipping"
-* Shipping now should costs . Total should be .
+* Shipping now should costs $0. Total should be $20.
