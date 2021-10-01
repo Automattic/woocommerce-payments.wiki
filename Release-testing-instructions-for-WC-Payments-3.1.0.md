@@ -174,3 +174,25 @@ First of all you'll need at least two shipping methods for at least one shipping
 * Notice "Shipping" costs $20 now. Total should be $40.
 * In Shipping Method, chose "Free shipping"
 * Shipping now should costs $0. Total should be $20.
+
+# Test translations in transactions/deposit exports
+
+#### Testing instructions
+
+
+In a site with existing WC Pay transactions
+* change site language to one German, Italian, Spanish, French from Settings -> General -> Site Language
+* Export transactions from Payments -> Transactions -> Download
+* Ensure that Type column is correctly translated and matches what's shown on the browser
+* Export deposits from Payments -> Deposists -> Download
+* See that Type and Status fields are translated and matches what's shown on the browser.
+
+# Test transaction search with translated terms
+
+#### Testing instructions
+
+* On a site with existing transactions, change the language to English (Canada)
+* Go to Payments > Transactions and search for an order number.
+* Autocompleter should suggest an order with translated text for Order # from the first step.
+* Ensure that clicking on the order number returns the relevant transaction
+
