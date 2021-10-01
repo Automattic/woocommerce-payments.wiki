@@ -1,3 +1,20 @@
+## Test to add credit card using other payment gateways
+
+#### Expected outcome
+Customer should be able to add credit cards to their account using other payment gateways without errors poping out
+
+## Testing Instructions
+- Have WC Payments installed and configured
+- Have some other Credit Card Payment method installed and configured
+- Log in as a customer
+- Go to My account > Payment Methods
+- Click on Add Payment Method
+- Fill the other gateway Credit Card details
+- Try to submit
+- The error "Your card number is incomplete" should not show up
+
+
+
 # Test Currency switcher shouldn't affect Order confirmation screen prices
 
 #### Expected outcome
