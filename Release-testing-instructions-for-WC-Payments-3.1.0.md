@@ -196,3 +196,25 @@ In a site with existing WC Pay transactions
 * Autocompleter should suggest an order with translated text for Order # from the first step.
 * Ensure that clicking on the order number returns the relevant transaction
 
+# Test Gutenberg block widget for Currency Switcher
+
+#### Expected outcome
+
+Users will have a configurable currency switcher on their widget areas, which they can style and hide/show features as they want. They can have multiple widgets with different settings.
+
+#### Testing instructions
+
+##### As a block widget:
+
+- Go to Appearance -> Widgets in WP Admin, add a new block to the sidebar by clicking the plus icon at the bottom of the existing sidebar widgets, and selecting Currency Switcher.
+- Click update on the top right corner of the page, then open a new tab on your site and verify that you can see the currency switcher in the sidebar.
+- Go back to Appearance -> Widgets and open the settings pane on the right. Play with toggling the various settings on/off and verify that the preview of the widget updates accordingly 
+- After making some changes, click update, then go to a page on your site and verify the currency switcher style updated accordingly.
+- Test changing the currency via the new widget that was added, and do a few quick smoke tests to make sure currency is converted as expected on the store and when purchasing a product.
+
+##### As a block via the editor:
+
+- Go to Pages -> Add New and add a test page to your site. Open the block editor for the new page. Add a new block to this page and select Currency Switcher.
+- Switch to Preview mode (or save the change then go to the page on your store) and verify that you can see the currency switcher on the page where you added it.
+- Repeat the tests above (changing the options and ensuring the changes get applied) to make sure all is working as expected when the widget is added as a block on a page.
+
