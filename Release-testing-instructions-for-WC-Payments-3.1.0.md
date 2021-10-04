@@ -231,3 +231,22 @@ Users will have a configurable currency switcher on their widget areas, which th
 - Switch to Preview mode (or save the change then go to the page on your store) and verify that you can see the currency switcher on the page where you added it.
 - Repeat the tests above (changing the options and ensuring the changes get applied) to make sure all is working as expected when the widget is added as a block on a page.
 
+# Test manual capture using new cards
+
+#### Expected outcome
+
+When the store has manual capture enabled, users should be able to pay using a new credit card and that payment must be captured manually.
+
+#### Testing instructions
+
+- In WooCommerce Payments settings, make sure manual charge capture is disabled.
+- Go to the store > `Shop` and add a product to the cart.
+- Go to checkout and pay using a new test card (e.g. 4242 4242 4242 4242).
+- In `WooCommerce` > `Orders`, you should see the order you just placed with status `Processing`, as usual.
+- In the WooCommerce Payments settings again, enable manual charge capture and save.
+- Place a new order following the steps 2 and 3.
+- In `WooCommerce` > `Orders`, you should see the order you just placed with status `On hold` and a similar order note:
+>A payment of $xx.xx was authorized using WooCommerce Payments (pi_...). Order status changed from Pending payment to On hold.
+
+
+
