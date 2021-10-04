@@ -1,3 +1,16 @@
+## Test upload file appearance
+
+#### Expected outcome
+Button should look like this
+
+<img width="260" alt="Screen Shot 2021-10-01 at 11 30 33 AM" src="https://user-images.githubusercontent.com/6342964/135639734-5b8f4aee-c9c2-45f9-aa17-e9834a45b48d.png">
+
+## Testing instructions
+
+- Go to wp-admin >  Payments > Disputes > Challenge dispute
+- Check if the button has the proper appearance according to image above
+
+
 ## Test to add credit card using other payment gateways
 
 #### Expected outcome
