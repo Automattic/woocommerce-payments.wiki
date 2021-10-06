@@ -3,6 +3,8 @@ Subscription Products
 
 ### Create a subscription product - Simple/Variable
 
+<img src="subscriptions-testing-images/image21.png" />
+
 * Navigate to **Products → Add new**.
 * Change the product type to “Simple subscription”.
 * Add a product name and description.
