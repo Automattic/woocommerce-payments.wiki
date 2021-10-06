@@ -248,5 +248,39 @@ When the store has manual capture enabled, users should be able to pay using a n
 - In `WooCommerce` > `Orders`, you should see the order you just placed with status `On hold` and a similar order note:
 >A payment of $xx.xx was authorized using WooCommerce Payments (pi_...). Order status changed from Pending payment to On hold.
 
+# Test cloned site enters in safe mode using Jetpack
 
+#### Expected outcome
 
+Original site continues to work as usual and cloned site enters in safe mode and user can chose how to proceed.
+
+#### Testing instructions
+
+We need to create two Jurassic Ninja sites in order to test this feature.
+
+- Create "original" site using Jurassic Ninja
+  - Go to https://jurassic.ninja
+  - Click "Want more options?"
+  - Uncheck "Include Jetpack"
+  - Check "Include WooCommerce"
+  - Click "Launch single site"
+  - Run the following command in your WordPress directory to enable dev mode in WCPay: `wp config set WCPAY_DEV_MODE true`
+    - Log in into your server via SSH. Copy the SSH command from the Jurassic Ninja banner in your site. e.g. `ssh sshuser@your-site.jurassic.ninja`. - Enter your SSH password when asked.
+    - Go to your WordPress directory `cd apps/<your_ssh_user>/public/` then run the command there.
+  - Install WooCommerce Payments plugin using the test release package.
+  - Finish WCPay setup by clicking "Finish setup" button in the WCPay connect page.
+  - Install and activate `All-in-One WP Migration` plugin.
+  - Go to "All-in-One WP Migration" > Export.
+  - Click "EXPORT TO" > FILE.
+  - Download generated file.
+- Create a "cloned" site site using Jurassic Ninja.
+  - Go to https://jurassic.ninja, Click "Create"
+  - Install and activate `All-in-One WP Migration` plugin.
+  - Go to "All-in-One WP Migration" > Import.
+  - Click "IMPORT FROM" > FILE.
+  - Select the generated file from the "original" site.
+  - Click "PROCEED" in the warning dialog.
+  - Click "FINISH".
+  - Refresh page and you will be redirected to the login page. Use the credentials from the "original" site.
+  - Install and/or Activate Jetpack.
+  - You should see the "Jetpack Safe Mode" banner.
