@@ -1,25 +1,6 @@
 Subscription Products
 ---------------------
 
-* hi
-* there
-* sir
-* hi
-* there
-* sir
-* hi
-* there
-* sir
-* hi
-* there
-* sir
-* hi
-* there
-* sir
-* hi
-* there
-* sir
-
 ### Create a subscription product - Simple/Variable
 
 * Navigate to **Products -> Add new**.
