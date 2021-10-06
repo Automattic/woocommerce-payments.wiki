@@ -250,6 +250,8 @@ When the store has manual capture enabled, users should be able to pay using a n
 
 # Test cloned site enters in safe mode using Jetpack
 
+**NOTE: this flow was not tested by GlobalStep as it was added after GlobalStep had finished their testing. Internal ref: p1633486361268900-slack-CGGCLBN58**
+
 #### Expected outcome
 
 Original site continues to work as usual and cloned site enters in safe mode and user can chose how to proceed.
