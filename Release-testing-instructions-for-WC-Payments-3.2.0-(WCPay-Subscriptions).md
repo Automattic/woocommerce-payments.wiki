@@ -15,7 +15,7 @@ Please ensure the WooCommerce Subscriptions extension is **not activated** as th
 * Click the "Submit" button.
 ![](subscriptions-testing-images/image78.png)
 
-**Stripe dashboard**
+### Stripe dashboard
 
 Throughout these testing instructions, we will refer to your Stripe dashboard as well as your Stripe connected account. You can access these using the following links:
 
