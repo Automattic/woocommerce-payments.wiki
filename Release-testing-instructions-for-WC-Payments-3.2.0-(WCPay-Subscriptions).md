@@ -1,3 +1,18 @@
+### Context
+
+WooCommerce Payments version 3.2.0 will ship with a new subscriptions feature. In short, this allows merchants to create products that will charge customers on a recurring basis (i.e. subscription products).
+
+This is powered by Stripe Billing on the backend and differs from our existing subscription offering in the paid [WooCommerce Subscriptions extension](https://woocommerce.com/products/woocommerce-subscriptions/).
+
+### Setup
+
+Please ensure the WooCommerce Subscriptions extension is **not activated** as this will supersede the WCPay Subscriptions functionality.
+
+Throughout these testing instructions, we will refer to your Stripe dashboard as well as your Stripe connected account. You can access these using the following links:
+
+* Stripe dashboard - https://dashboard.stripe.com
+* Stripe connected account - https://dashboard.stripe.com/YOUR_CONNECTED_ACCOUNT_ID/test/dashboard
+
 Subscription Products
 ---------------------
 
