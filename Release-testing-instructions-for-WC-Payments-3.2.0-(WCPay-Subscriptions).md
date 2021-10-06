@@ -7,7 +7,8 @@ Subscription Products
 * Change the product type to “Simple subscription”.
 * Add a product name and description.
 * Add a subscription price.
-* Publish the product.![](subscriptions-testing-images/image21.png)
+* Publish the product.
+![](subscriptions-testing-images/image21.png)
 * Navigate to **WCPay Dev** and copy the Stripe Connect account ID to your clipboard.
 * Navigate to [https://dashboard.stripe.com/](https://www.google.com/url?q=https://href.li/?https://dashboard.stripe.com/&sa=D&source=editors&ust=1633482254269000&usg=AOvVaw0reVZj_ZoSpmb6F3d7XOts)
 * Ensure you’re viewing the WCPay Dev account in test mode.
