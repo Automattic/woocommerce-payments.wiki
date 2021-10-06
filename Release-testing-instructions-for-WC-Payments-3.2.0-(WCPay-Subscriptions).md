@@ -8,6 +8,15 @@ This is powered by Stripe Billing on the backend and differs from our existing s
 
 Please ensure the WooCommerce Subscriptions extension is **not activated** as this will supersede the WCPay Subscriptions functionality.
 
+**Enable subscriptions**
+
+* Navigate to **WCPay Dev** in the WordPress admin.
+* Check the "Enable WCPay subscriptions" checkbox.
+* Click the "Submit" button.
+![](subscriptions-testing-images/image78.png)
+
+**Stripe dashboard**
+
 Throughout these testing instructions, we will refer to your Stripe dashboard as well as your Stripe connected account. You can access these using the following links:
 
 * Stripe dashboard - https://dashboard.stripe.com
