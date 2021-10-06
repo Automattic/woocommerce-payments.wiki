@@ -1,1 +1,1 @@
-Tests for non-WCPay Subscription fixes/features/improvements. 
+Placeholder page for adding instructions for WCPay 2.7.0. Please remove this line after the first test is added to this wiki page.
