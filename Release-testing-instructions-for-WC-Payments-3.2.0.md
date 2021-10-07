@@ -28,3 +28,18 @@ The currency switcher widget should be shown when WCPay is not set up or there i
 6. Pass WC Payments onboarding and enable Multi-Currency (add at least one currency except store currency).
 7. Observe that currency switcher widget is now added.
 8. Remove all the currencies except store currency. Switcher widget should not be added to the theme header.
+
+# Show currency switcher notice until customer explicitly dismisses it
+
+#### Expected outcome
+Currently, currency switcher notice is being shown to customers only once. Then geolocated currency becomes selected currency and notice isn't shown anymore due to existing logic. That might be confusing for customers if they moved out from the page too quickly or in case the customer didn't see it at first.
+It should be shown until the customer explicitly dismisses it.
+
+#### Testing instructions
+1. Open the shop on the incognito page.
+2. Observe the notice that currency was switched to a geolocated one.
+3. Reload the page with Ctrl+R / press Enter in the address bar / Close the page and open new.
+4. The notice should still show.
+5. Click Dismiss / `Use ... instead` and repeat instruction 3, now the notice shouldn't show up.
+6. Repeat instructions 1-6 in non-incognito mode. If the notice does not show up, clean the cookie.
+6. Check the simulation flow under _WooCommerce -> Settings -> Multi-Currency_. That's **Preview** button near the _Customers will be notified via store alert banner_.
