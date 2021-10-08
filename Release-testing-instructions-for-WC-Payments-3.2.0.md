@@ -43,3 +43,33 @@ It should be shown until the customer explicitly dismisses it.
 5. Click Dismiss / `Use ... instead` and repeat instruction 3, now the notice shouldn't show up.
 6. Repeat instructions 1-6 in non-incognito mode. If the notice does not show up, clean the cookie.
 6. Check the simulation flow under _WooCommerce -> Settings -> Multi-Currency_. That's **Preview** button near the _Customers will be notified via store alert banner_.
+
+# Change fee breakdown when there's only a base fee
+
+#### Expected outcome
+Fee breakdown of a transaction should not be displayed when only the base fee is applied. Also fee should be changed from "Fee" to "Base fee" when there's only a base fee. If there's more than the base fee, the breakdown should show as before.
+
+#### Testing instructions
+
+##### To test a transaction with just the base fee
+
+1. Make a purchase.
+2. Go to transaction details page.
+3. See fee breakdown with a single item.
+4. Ensure that fee title show up as "Base Fee" and a breakdown is not displayed
+
+![Screen Shot 2021-09-16 at 10 12 07 AM](https://user-images.githubusercontent.com/6216000/133638262-556eb180-171d-45d2-9ba6-d202e4a3a3a0.png)
+
+**To test transactions with multiple fees** 
+
+This flow should stay unchanged with the new changes.
+1. Make a purchase with a different currency than store's currency
+
+    i. Set store currency to US
+
+    ii. Enable giropay and/or Sofort from Payments -> Settings -> Add Payment Method 
+
+    iii. In checkout page as a buyer, change the currency to EUR and make a purchase 
+2. See that fee breakdown is still visible and fee label shows as "Fee"
+
+![Screen Shot 2021-09-16 at 10 12 21 AM](https://user-images.githubusercontent.com/6216000/133638297-32d4f695-8f38-4dda-8637-e6949b919a61.png)
