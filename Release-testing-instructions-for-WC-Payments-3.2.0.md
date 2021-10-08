@@ -73,3 +73,17 @@ This flow should stay unchanged with the new changes.
 2. See that fee breakdown is still visible and fee label shows as "Fee"
 
 ![Screen Shot 2021-09-16 at 10 12 21 AM](https://user-images.githubusercontent.com/6216000/133638297-32d4f695-8f38-4dda-8637-e6949b919a61.png)
+
+# Fix inconsistent shipping options in Google Pay payment sheet
+
+#### Expected outcome
+When a shipping method is not set, Payment Request payments popup should work the same way in product page and checkout page. Previously, checkout page allowed the purchase when a shipping method is absent while the product page payment sheet did not. 
+
+#### Testing instructions
+1. Go to WooCommerce > Settings > Shipping.
+2. Create a shipping zone for United States but don't add a shipping method
+3. Add some products.
+4. Enable Express Checkouts for Checkout and Product Page from Payment->Settings.
+5. Visit any Product page on Google Chrome.
+6. Click on Google Pay button (or Payment Request button).
+7. Ensure that user is allowed to checkout.
