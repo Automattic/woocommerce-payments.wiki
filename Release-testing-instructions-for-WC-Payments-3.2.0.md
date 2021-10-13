@@ -87,3 +87,23 @@ When a shipping method is not set, Payment Request payments popup should work th
 5. Visit any Product page on Google Chrome.
 6. Click on Google Pay button (or Payment Request button).
 7. Ensure that user is allowed to checkout.
+
+# Fix missing customer information when guests checkout using Checkout Block
+
+#### Expected outcome
+Customer information should be visible on the following places when a guest customer places an order using WooCommerce Blocks.
+
+| Payment Details | Payment Overview | Transactions List |
+|:---:|:---:|:---:|
+| ![image](https://user-images.githubusercontent.com/13835680/122941253-bf068d00-d364-11eb-8622-c5d1b1ee26bf.png) | ![image](https://user-images.githubusercontent.com/13835680/122941283-c75ec800-d364-11eb-90f4-079c0522a699.png) | ![image](https://user-images.githubusercontent.com/13835680/122941307-ccbc1280-d364-11eb-9e35-a9fc064dede3.png) |
+
+#### Testing instructions
+1. Install the [WooCommerce Blocks](https://wordpress.org/plugins/woo-gutenberg-products-block/) plugin
+2. Create a new page and add the Checkout block to that page
+3. Open up a new private browser window (or any other form of a new session)
+4. Navigate to the new block-based checkout page
+5. Fill in the required information to checkout
+6. Navigate to Payments > Transactions in wp-admin
+7. Ensure that customer information associated with the transaction is visible in the transaction list and in the transaction details.
+8. Click the order number in the transactions list to navigate to the order associated with the transaction
+9. Ensure that the customer information is present
