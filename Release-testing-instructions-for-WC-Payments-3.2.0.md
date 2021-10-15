@@ -1,3 +1,17 @@
+# Rounded shipping price
+#### Expected outcome
+The shipment should be charged correctly without rounding the price
+
+####Testing instructions
+- Deactivate the WC Subscriptions extension.
+- Enable the WCPay Subscriptions feature via the feature flag (WCPay Dev tools has a setting for this)
+- Create a flat rate shipping method that includes cents $20.10.
+- Purchase a subscription.
+- Note the subscription total (https://d.pr/i/fo69Fw)
+- View the subscription in the Stripe dashboard.
+- Note shipping amount match.
+
+
 # Prevent currency switcher to show when enabled currencies list is empty
 
 #### Expected outcome 
