@@ -11,7 +11,12 @@ Please ensure the WooCommerce Subscriptions extension is **not activated** as th
 **Enable subscriptions**
 
 * Navigate to **WCPay Dev** in the WordPress admin.
-* Check the "Enable WCPay subscriptions" checkbox.
+* Check the following checkboxes:
+    * Enable grouped settings
+    * Enable UPE checkout
+    * Add UPE additional payment methods
+    * Enable WCPay subscriptions
+* Ensure the "Enable API request redirection" checkbox is **not** checked.
 * Click the "Submit" button.
 ![](subscriptions-testing-images/image78.png)
 
@@ -405,3 +410,25 @@ See [Adding a coupon](https://docs.woocommerce.com/document/coupon-management/#a
 * Complete checkout with any testing card (e.g. 4242424242424242)
 * Navigate to My account → Subscriptions
 * Ensure the newly purchased subscription appears on this page and the details are correct.
+
+Other
+-----
+
+### Enable/disable subscriptions from the settings
+
+**Disable flow**
+* Navigate to **Payments → Settings**.
+* Scroll to the bottom of the page and expand the "Advanced settings" panel.
+* Uncheck the "Enable Subscriptions with WooCommerce Payments" checkbox.
+* Click the "Save changes" button.
+* Manually refresh the page.
+* Confirm that the "Subscriptions" item is not available under the "WooCommerce" menu.
+
+**Enable flow**
+* Navigate to **Payments → Settings**.
+* Scroll to the bottom of the page and expand the "Advanced settings" panel.
+* Check the "Enable Subscriptions with WooCommerce Payments" checkbox.
+* Click the "Save changes" button.
+* Manually refresh the page.
+* Confirm that the "Subscriptions" item is available under the "WooCommerce" menu.
+* Navigate to **WooCommerce → Subscriptions** and observe the page loads as expected.
