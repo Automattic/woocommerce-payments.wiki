@@ -432,3 +432,13 @@ Other
 * Manually refresh the page.
 * Confirm that the "Subscriptions" item is available under the "WooCommerce" menu.
 * Navigate to **WooCommerce → Subscriptions** and observe the page loads as expected.
+
+### Admin notice to warn about deactivating WC Subscriptions
+
+1. Install and activate the WC Subscriptions plugin.
+2. Make sure the WCPay Subscriptions feature is switched on via **WCPay Dev tools**. https://d.pr/HjtrhT
+3. Go to the **Plugins** admin screen.
+4. Click the link to **Deactivate** WooCommerce Subscriptions.
+5. You should be prompted with a popup notice.
+6. Clicking **Yes, deactivate WooCommerce Subscriptions** will deactivate the plugin, cancel will close the modal and subscriptions will remain active.
+![](subscriptions-testing-images/image79.png)
