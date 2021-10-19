@@ -435,7 +435,7 @@ Other
 
 ### Admin notice to warn about deactivating WC Subscriptions
 
-1. Install and activate the WC Subscriptions plugin.
+1. Install and activate the WooCommerce Subscriptions plugin.
 2. Make sure the WCPay Subscriptions feature is switched on via **WCPay Dev tools**. https://d.pr/HjtrhT
 3. Go to the **Plugins** admin screen.
 4. Click the link to **Deactivate** WooCommerce Subscriptions.
