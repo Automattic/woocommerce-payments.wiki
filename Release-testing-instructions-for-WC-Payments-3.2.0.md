@@ -121,3 +121,22 @@ Customer information should be visible on the following places when a guest cust
 7. Ensure that customer information associated with the transaction is visible in the transaction list and in the transaction details.
 8. Click the order number in the transactions list to navigate to the order associated with the transaction
 9. Ensure that the customer information is present
+
+# Fix problem where an order gets canceled being paid properly in Stripe
+
+#### Expected outcome
+Orders made with standard checkout and checkout block get processed successfully and marked as completed when making the payment. 
+
+#### Testing instructions
+1. Make a purchase with the standard checkout and paying with credit card.
+2. Go to WooCommerce - Orders
+3. Check appears as "Complete".
+4. Click on the order and check the notes shows "Order status changed from Pending payment to Completed." and its marked as Completed.
+5. Install the [WooCommerce Blocks](https://wordpress.org/plugins/woo-gutenberg-products-block/) plugin
+6. Create a new page and add the Checkout block to that page
+7. Open up a new private browser window (or any other form of a new session)
+8. Navigate to the new block-based checkout page
+9. Fill in the required information to checkout
+10. Go to WooCommerce - Orders
+11. Check appears as "Complete".
+12. Click on the order and check the notes shows "Order status changed from Pending payment to Completed." and the order marked as Completed.
