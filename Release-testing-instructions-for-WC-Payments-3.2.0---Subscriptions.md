@@ -462,3 +462,10 @@ Other
 * Make sure there is 1% recurring transaction fee.
 ![](https://camo.githubusercontent.com/827baf1e2b1257db1d618bcbdb35518ffba28e75081b0f90f33b2e569645a0f1/68747470733a2f2f642e70722f692f584d596b4c522b)
 
+### Store eligibility
+
+Make sure to test this on a store where the 'Enable Subscriptions with WooCommerce Payments' (Payments > Settings > expand 'Advanced settings') checkbox has not been disabled.
+
+If store's country (can be changed at WooCommerce > Settings) is US, Payments > Settings > expand 'Advanced settings' > 'Enable Subscriptions with WooCommerce Payments' checkbox should show up.
+Otherwise, that option should not show up.
+
