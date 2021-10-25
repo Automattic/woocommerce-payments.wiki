@@ -150,23 +150,8 @@ SEPA Direct Debit gateway should be available to be enabled for stores in suppor
 | Country | Currency | Base Fee |
 |:---|:---:|:---|
 | United States | United States (US) dollar ($) | 0.8% + 30¢ capped at $6 USD <br> +1.5% for transactions paid using an international payment method <br> +1% for conversion of currencies other than USD |
-| Canada | Canadian dollar ($) | 0.8% + $0.30 capped at $8 CAD <br> +1.5% for transactions paid using an international payment method <br> +2% for conversion of currencies other than CAD |
-| Australia | Australian dollar ($) | 0.8% + $0.30 capped at $8 AUD <br> +1.5% for transactions paid using an international payment method <br> +2% for conversion of currencies other than AUD |
-| New Zealand | New Zealand dollar ($) | 0.8% + $0.30 capped at $9 NZD <br> +1.5% for transactions paid using an international payment method <br> + +2% for conversion of currencies other than CAD |
-| Hong Kong | Hong Kong dollar ($) | 0.8% + $2.35 capped at $45 HKD <br> +1.5% for transactions paid using an international payment method <br> +2% for conversion of currencies other than HKD |
-| Singapore | Singapore dollar ($) | 0.8% + $0.50 capped at $8 SGD <br> +1.5% for transactions paid using an international payment method <br> +2% for conversion of currencies other than SGD |
-| United Kingdom | Pound sterling (£) | 1% + 20p capped at £5 |
-| Switzerland | Swiss franc (CHF) | 0.8% + CHF0.30 capped at CHF5 |
-| Poland | Polish złoty (zł) | 0.8% + 1zł capped at 22zł |
-| France | Euro | 0.8% + €0.25 capped at €5.00 |
 | Ireland | Euro | 0.8% + €0.25 capped at €5.00 |
-| Italy | Euro | 0.8% + €0.25 capped at €5.00 |
-| Portugal | Euro | 0.8% + €0.25 capped at €5.00 |
-| Spain | Euro | 0.8% + €0.25 capped at €5.00 |
 | Austria | Euro | €0.35 |
-| Belgium | Euro | €0.35 |
-| Germany | Euro | €0.35 |
-| Netherlands | Euro | €0.35 |
 
 #### Testing instructions
 * The testing instructions should be followed with each country on the table above by on-boarding new WCPay accounts
@@ -176,20 +161,25 @@ SEPA Direct Debit gateway should be available to be enabled for stores in suppor
 
 1. Setup a new JN site with WooCommerce, WooCommerce Payments & WooCommerce Payments Dev Tools
 2. Configure WooCommerce Payments Dev Tools according to this [screenshot](https://user-images.githubusercontent.com/1161872/138716306-978b2923-6d23-4ec5-88bd-3c28872b618c.png)
-3. Make sure to change the default store currency according to the country you're on-boarding
-4. Create 2 simple products with a low & high price to test SEPA capped fees. e.g. $2 & $1000
-5. Proceed with on-boarding WooCommerce Payments with each country on the table above
-6. Go to `WP-ADMIN -> Payments -> Settings -> Payments accepted on checkout -> Add payment method` and confirm that `SEPA Direct Debit` is displayed and the fees match the country you've on-boarded. [Screenshot](https://user-images.githubusercontent.com/1161872/138738675-39f16170-a15b-4e92-bdb3-3d9bab011821.png) for reference
-7. Choose `SEPA Direct Debit`, click `Add selected` & save the changes
-8. Change store currency to `Euro` under `WP-ADMIN -> WooCommerce -> Settings -> General` to enable SEPA on checkout
-9. Add the low cost ($2) product to cart
-10. Checkout with `SEPA Debit` with Test IBAN's from Stripe - https://stripe.com/docs/payments/sepa-debit/accept-a-payment#test-integration
-11. Confirm that the checkout works as expected
-12. Go to `WP-ADMIN -> Payments -> Transactions`, click on the latest transaction & confirm that Base fee is not capped and international payment fees and currency conversion fees are charged if applicable. Check references section for sample screenshots
-13. Add the higher cost ($1000) product to cart & checkout
-14. Go to `WP-ADMIN -> Payments -> Transactions`, click on the latest transaction & confirm that Base fee is capped and international payment fees and currency conversion fees are charged if applicable. Check references section for sample screenshots
+3. Proceed with on-boarding WooCommerce Payments with each country on the table above and change the default store currency according to the country you're on-boarding
+4. Go to `WP-ADMIN -> Payments -> Settings -> Payments accepted on checkout -> Add payment method` and confirm that `SEPA Direct Debit` is displayed and the fees match the country you've on-boarded. [Screenshot](https://user-images.githubusercontent.com/1161872/138738675-39f16170-a15b-4e92-bdb3-3d9bab011821.png) for reference
+5. Choose `SEPA Direct Debit`, click `Add selected` & save the changes
+6. Change store currency to `Euro` under `WP-ADMIN -> WooCommerce -> Settings -> General` to enable SEPA on checkout
+7. Create 2 simple products with a low & high price to test SEPA capped fees. e.g. €2 & €1000
+8. Add the low cost (€2) product to cart
+9. Checkout with `SEPA Debit` with Test IBAN's from [Stripe](https://stripe.com/docs/payments/sepa-debit/accept-a-payment#test-integration). Make sure to check the checkbox `Save payment information to my account for future purchases.` to test saved payment methods
+10. Confirm that the checkout works as expected
+11. Go to `WP-ADMIN -> Payments -> Transactions`, click on the latest transaction & confirm that Base fee is not capped and international payment fees and currency conversion fees are charged if applicable. Check references section for sample screenshots
+12. Add the higher cost (€1000) product to cart & checkout
+13. Go to `WP-ADMIN -> Payments -> Transactions`, click on the latest transaction & confirm that Base fee is capped and international payment fees and currency conversion fees are charged if applicable. Check references section for sample screenshots
+14. Make sure that you can purchase another product using the saved SEPA account
+15. Go to `My Account > Payment Methods`, and remove the saved SEPA account
+16. Go to `My Account > Payment Methods > Add New`, and add a SEPA account
+17. Make sure you can make a purchase with the newly added SEPA account
 
 #### References
+* SEPA Transaction with fixed base fee - Screenshot
 * SEPA Transaction without base fee capping - Screenshot
 * SEPA Transaction with base fee capping - Screenshot
-* SEPA Transaction with international payment fee & currency conversion fee - Screenshot
+* SEPA Transaction (base fee uncapped) with international payment fee & currency conversion fee - Screenshot
+* SEPA Transaction (base fee capped) with international payment fee & currency conversion fee - Screenshot
