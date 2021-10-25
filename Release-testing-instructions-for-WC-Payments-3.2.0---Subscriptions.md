@@ -461,6 +461,7 @@ Other
 * Check the transaction from Admin > Payments > Transactions > click the transaction of your purchase to open the transaction detail page.
 * Make sure there is 1% recurring transaction fee.
 ![](https://camo.githubusercontent.com/827baf1e2b1257db1d618bcbdb35518ffba28e75081b0f90f33b2e569645a0f1/68747470733a2f2f642e70722f692f584d596b4c522b)
+* Make sure calculation is correct.
 
 ### Store eligibility
 
