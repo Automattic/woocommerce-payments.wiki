@@ -442,3 +442,14 @@ Other
 5. You should be prompted with a popup notice.
 6. Clicking **Yes, deactivate WooCommerce Subscriptions** will deactivate the plugin, cancel will close the modal and subscriptions will remain active.
 ![](subscriptions-testing-images/image79.png)
+
+### Compatibility with Multi-Currency
+
+* Navigate to WooCommerce > Settings > Multi-Currency.
+* Click _Add currencies_, and then select **Canadian dollar** and **Japanese yen**.
+* Click _Update selected_ to add the currencies as _Enabled currencies_.
+* Navigate to the [product with "multiple settings" that was created in the previous steps](https://github.com/Automattic/woocommerce-payments/wiki/Release-testing-instructions-for-WC-Payments-3.2.0---Subscriptions/#create-a-subscription-product-with-multiple-settings).
+* Confirm the prices are displayed correctly on the product page.
+  * Prices are able to be verified in the _Preview_ section under WooCommerce > Settings > Multi-Currency > "Currency": https://d.pr/i/TrpjYj
+* Add the product to your cart, and verify the prices are correct in the cart.
+* Proceed to the checkout page, and verify the prices are correct on the checkout page.
