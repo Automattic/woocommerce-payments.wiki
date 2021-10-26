@@ -103,17 +103,21 @@ Subscription Products
 * As a shopper, navigate to the subscription product on the front end.
 * Click the “Sign up now” button.![](subscriptions-testing-images/image8.png)
 * Navigate to the cart.
-
 * Ensure the cart totals are correct.![](subscriptions-testing-images/image31.png)
 * Proceed to checkout.
-
 * Complete checkout with any testing card (e.g. 4242424242424242)
 * Navigate to My account → Subscriptions
 * Ensure the newly purchased subscription appears on this page and the details are correct.![](subscriptions-testing-images/image12.png)
-* Return to the WordPress admin and navigate to WooCommerce → Subscriptions.
-
+* Return to the WordPress admin and navigate to **WooCommerce → Subscriptions**.
 * Ensure a subscription appears for the recent order.
 * Click the subscription ID to navigate to the “Edit Subscription” page, ensure the subscription details here are correct.
+* Navigate to **Payments → Transactions**.
+* Ensure a transaction exists for the most recent purchase.
+![](subscriptions-testing-images/image80.png)
+* Click the transaction row to navigate to the transaction details page.
+* Ensure there is 1% recurring transaction fee.
+* Ensure the transaction details look correct and the fees add up. e.g. a 3.9% + $0.30 fee on a $20 should equal $1.08.
+![](subscriptions-testing-images/image81.png)
 
 ### Purchase a free subscription product
 
@@ -454,19 +458,9 @@ Other
 * Add the product to your cart, and verify the prices are correct in the cart.
 * Proceed to the checkout page, and verify the prices are correct on the checkout page.
 
-### Recurring Fee
-
-* Create a subscription product.
-* Purchase the subscription product.
-* Check the transaction from Admin > Payments > Transactions > click the transaction of your purchase to open the transaction detail page.
-* Make sure there is 1% recurring transaction fee.
-![](https://camo.githubusercontent.com/827baf1e2b1257db1d618bcbdb35518ffba28e75081b0f90f33b2e569645a0f1/68747470733a2f2f642e70722f692f584d596b4c522b)
-* Make sure calculation is correct.
-
 ### Store eligibility
 
 Make sure to test this on a store where the 'Enable Subscriptions with WooCommerce Payments' (Payments > Settings > expand 'Advanced settings') checkbox has not been disabled.
 
 If store's country (can be changed at WooCommerce > Settings) is US, Payments > Settings > expand 'Advanced settings' > 'Enable Subscriptions with WooCommerce Payments' checkbox should show up.
 Otherwise, that option should not show up.
-
