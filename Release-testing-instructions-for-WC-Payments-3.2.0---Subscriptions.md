@@ -74,6 +74,8 @@ Subscription Products
 
 ### Create a synchronized subscription product
 
+* Navigate to **WooCommerce → Settings → Subscriptions**
+* Check the "Synchronise renewals" checkbox and save the changes.
 * Navigate to **Products → Add new**.
 * Change the product type to “Simple subscription”.
 * Add a product name, description and price.
@@ -347,7 +349,7 @@ TBD
 ![](subscriptions-testing-images/image83.png)
 * Click "OK" in the prompt to confirm the refund.
 * Confirm the refund was successful and the order status is "Refunded".
-* Navigate to **Payments → Transactions** and confirm there is a new row for the refund, click it to view details.
+* Navigate to **Payments → Transactions** and confirm there is a new row for the refund, click it to view the details.
 * Confirm the refund was successful and the details look correct.
 ![](subscriptions-testing-images/image84.png)
 
