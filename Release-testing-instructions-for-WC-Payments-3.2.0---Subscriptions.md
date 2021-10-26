@@ -335,6 +335,22 @@ Follow steps from “Change payment method to saved card”, except:
 
 ### Change default payment method
 
+TBD
+
+### Refund a subscription
+
+* Navigate to **Payments → Transactions** and open an existing subscription transaction.
+* Click the order ID to navigate to the order details page.
+![](subscriptions-testing-images/image82.png)
+* Scroll down the page and click the "Refund" button.
+* Change the "Qty" field to "1" and click the "Refund $X via WooCommerce Payments" button.
+![](subscriptions-testing-images/image83.png)
+* Click "OK" in the prompt to confirm the refund.
+* Confirm the refund was successful and the order status is "Refunded".
+* Navigate to **Payments → Transactions** and confirm there is a new row for the refund, click it to view details.
+* Confirm the refund was successful and the details look correct.
+![](subscriptions-testing-images/image84.png)
+
 Coupons
 -------
 
