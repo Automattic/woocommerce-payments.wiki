@@ -178,11 +178,11 @@ SEPA Direct Debit gateway should be available to be enabled for stores in suppor
 17. Make sure you can make a purchase with the newly added SEPA account
 
 #### References
-* SEPA Transaction with fixed base fee - Screenshot
-* SEPA Transaction without base fee capping - Screenshot
-* SEPA Transaction with base fee capping - Screenshot
-* SEPA Transaction (base fee uncapped) with international payment fee & currency conversion fee - Screenshot
-* SEPA Transaction (base fee capped) with international payment fee & currency conversion fee - Screenshot
+* SEPA Transaction with fixed base fee - [Screenshot](https://user-images.githubusercontent.com/1161872/138818208-43ee0698-6f3f-4e77-bdd7-7d96ff0b9dbc.png)
+* SEPA Transaction without base fee capping - [Screenshot](https://user-images.githubusercontent.com/1161872/138817376-7d01fe4f-4fc4-4551-920f-988f56a5f1f6.png)
+* SEPA Transaction with base fee capping - [Screenshot](https://user-images.githubusercontent.com/1161872/138817607-c3b4cd7c-1f36-4aad-b2e0-7eb5e6b66799.png)
+* SEPA Transaction (base fee uncapped) with international payment fee & currency conversion fee - [Screenshot](https://user-images.githubusercontent.com/1161872/138815991-6c1d97da-fb52-4fbc-998c-bf5827c9a85a.png)
+* SEPA Transaction (base fee capped) with international payment fee & currency conversion fee - [Screenshot](https://user-images.githubusercontent.com/1161872/138815553-ddceb107-3c5d-487b-b2d7-a1078c2fa257.png)
 
 # Enable Bancontact UPE method
 
