@@ -107,6 +107,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 ## Checkout with normal credit card
 
 1. Make sure WooCommerce is installed and configured on the site and site has at least one simple product.
+1. Go to the Payments &raquo; Settings page, and disable the "Enable payments via saved cards" setting.
 1. Go to the store page, add a product to the cart and proceed to checkout.
 1. Fill in form details and checkout using one of the test cards (e.g. 4242 4242 4242 4242). Do not save card details.
 1. Order should be submitted successfully.
@@ -114,6 +115,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 ## Save card at checkout
 
 1. Make sure WooCommerce is installed and configured on the site and site has at least one simple product.
+1. Go to the Payments &raquo; Settings page, and make sure the "Enable payments via saved cards" setting is enabled.
 1. Go to the store page, add a product to the cart and proceed to checkout.
 1. Fill in form details and checkout using one of the test cards (e.g. 4242 4242 4242 4242). Check Save payment information checkbox.
 ![](https://cldup.com/lwiNMoKXdJ.png)
