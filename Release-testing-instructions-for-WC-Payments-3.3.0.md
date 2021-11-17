@@ -49,3 +49,22 @@ The payments made with P24, iDEAL or Bancontact need to display `N/A` in their R
 ![image](https://user-images.githubusercontent.com/2612426/140081658-14dca688-d125-43aa-a149-0d16699a9527.png)
 
 ![image](https://user-images.githubusercontent.com/2612426/140081777-df4f97f3-a58f-4ed2-9753-61d46a89955f.png)
+
+___ 
+
+# Toggle terms when saving payment methods in UPE block checkout
+#### Expected outcome
+In blocks checkout with UPE enabled, the legal mandate is shown 
+* When saving payment methods
+* When a subscription product is in cart
+
+Additionally, 
+Save payment method checkbox should not show up when a subscription product is in the cart
+
+<img width="827" alt="Screen Shot 2021-11-11 at 4 08 55 PM" src="https://user-images.githubusercontent.com/6216000/141284690-8b9494a2-5d39-41c4-9c62-4240410c7cb3.png">
+
+#### Testing instructions
+1. Enable the UPE at checkout using the WCPay Dev Tools.
+2. Add the checkout block from [WooCommerce Blocks](https://woocommerce.com/products/woocommerce-gutenberg-products-block) plugin
+3. As a customer, add a subscription product to the cart and proceed to a blocks checkout. Note that the above legal mandate is present underneath the payment fields inside the UPE and the "save payment information to my account for future purchases" checkbox is not shown.
+4. Remove any subscription products from the cart and add a regular product. Proceed to the blocks checkout and note that when the save payment checkbox is checked, the legal mandate appears. Confirm that this mandate disappears if the checkbox is unchecked
