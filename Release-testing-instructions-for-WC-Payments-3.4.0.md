@@ -37,3 +37,17 @@ add_action('wcpay_payment_fields_upe', function ($id) {
 5. Click `Save Changes`.
 6. From the customer perspective, go to the `Shop`, add some product to your cart, and go to `Checkout`.
 7. Observe the Expected outcome.
+
+
+# Fix incorrect amounts on the payment request button for zero decimal currencies
+
+#### Expected outcome
+Price shown on the payment request button for zero decimal currencies like Japanese Yen should match the actual amount of the product
+
+#### Testing instructions
+1. Add Japanese yen to the list of currencies in WooCommerce -> Settings -> Multi-currency
+2. Enable express checkout from Payments -> Settings -> Enable express checkouts
+3. As a customer, under My Account > Account Details, switch the currency to JPY and save. (Or use currency switcher widget)
+4. Go to a product page
+5. Click the payment request button
+6. Ensure that the prices shown matches the correct amount for the product
