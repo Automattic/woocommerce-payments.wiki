@@ -4,7 +4,7 @@ We have identified what we consider to be our most critical user flows within Wo
 
 These flows will continually evolve as the plugin evolves with flows updated, added or re-prioritized.
 
-See this page for testing instructions for each flow: https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows
+See also [testing instructions for each flow](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows).
 
 
 | User type | Area               | Flow Name                               | Testing instructions |
