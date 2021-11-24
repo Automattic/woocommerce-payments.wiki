@@ -37,16 +37,16 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant  | Admin              | Download transactions as CSV file          | :white_check_mark:   |
 | Merchant  | Admin              | View transaction details                   | :white_check_mark:   |
 | Merchant  | Admin              | View Deposits                              | :white_check_mark:   |
-| Shopper   | Subscriptions      | Purchase subscription product              | :white_check_mark:   |
-| Shopper   | Subscriptions      | Purchaser free trial subscription          | :white_check_mark:   |
-| Shopper   | Subscriptions      | Purchase multiple subscriptions            | :white_check_mark:   |
-| Shopper   | Subscriptions      | Renew subscription                         | :white_check_mark:   |
-| Shopper   | Subscriptions      | Change payment method to new card          | :white_check_mark:   |
-| Shopper   | Subscriptions      | Change payment method to saved card        | :white_check_mark:   |
-| Shopper   | Subscriptions      | Change default payment method              | :white_check_mark:   |
-| Shopper   | Subscriptions      | Set default payment method                 | :white_check_mark:   |
-| Merchant  | Subscriptions      | Renew subscription manually                | :white_check_mark:   |
-| Merchant  | Subscriptions      | Renew subscription automatically           | :white_check_mark:   |
+| Shopper   | WC Subscriptions integration | Purchase subscription product              | :white_check_mark:   |
+| Shopper   | WC Subscriptions integration | Purchase free trial subscription           | :white_check_mark:   |
+| Shopper   | WC Subscriptions integration | Purchase multiple subscriptions            | :white_check_mark:   |
+| Shopper   | WC Subscriptions integration | Renew subscription                         | :white_check_mark:   |
+| Shopper   | WC Subscriptions integration | Change payment method to new card          | :white_check_mark:   |
+| Shopper   | WC Subscriptions integration | Change payment method to saved card        | :white_check_mark:   |
+| Shopper   | WC Subscriptions integration | Change default payment method              | :white_check_mark:   |
+| Shopper   | WC Subscriptions integration | Set default payment method                 | :white_check_mark:   |
+| Merchant  | WC Subscriptions integration | Renew subscription manually                | :white_check_mark:   |
+| Merchant  | WC Subscriptions integration | Renew subscription automatically           | :white_check_mark:   |
 | Merchant  | WooCommerce Blocks | Create a cart page with the Cart Block     | :white_check_mark:   |
 | Merchant  | WooCommerce Blocks | Create a cart page with the Checkout Block | :white_check_mark:   |
 | Shopper   | WooCommerce Blocks | Checkout with normal credit card           | :white_check_mark:   |
