@@ -36,15 +36,50 @@ Alternatively, you can force enable using `WCPay Dev` plugin:
 * Click the "Submit" button.
 ![](subscriptions-testing-images/image78.png)
 
-If WC Pay Subscriptions is enabled, you should see a `WooCommerce > Subscriptions` menu item in the admin dashboard. 
+✅ If WC Pay Subscriptions is enabled, you should see a `WooCommerce > Subscriptions` menu item in the admin dashboard. 
 
 ### Merchant
 
 #### Create a subscription product
 
+* Navigate to **Products → Add new**.
+* Change the product type to “Simple subscription”.
+* Add a product name and description.
+* Add a subscription price.
+* Publish the product.
+![](subscriptions-testing-images/image21.png)
+
+✅ Your subscription product should be available to purchase in store (front end).
+
 #### Suspend (pause) and resume a subscription
 
+##### Suspend a subscription
+
+* Navigate to WooCommerce → Subscriptions.
+* Hover an active subscription and click the “Suspend” button.![](subscriptions-testing-images/image47.png)
+* Ensure the subscription status has transitioned to “On hold”.
+
+##### Resume a paused subscription
+
+* Navigate to WooCommerce → Subscriptions.
+* Hover over a suspended subscription and click the “Reactivate” button.
+
+![](subscriptions-testing-images/image73.png)
+
+* Ensure the subscription status has transitioned to “Active”.
+
 #### Promote subscriptions with a discount coupon (signup, one-off, or recurring)
+
+* Navigate to **Marketing → Coupons → Add coupon**.
+* Add the coupon code and description.
+* Select the desired discount type:
+  * `Recurring Product [%] Discount` to discount every renewal.
+  * `Sign Up Fee [%] Discount` to discount the sign-up fee only.
+  * `Fixed cart discount` or `Percentage discount` to discount the initial subscription order.
+* Add the coupon amount (or percentage value).
+* Publish the coupon.![](subscriptions-testing-images/image28.png)
+
+✅ As a shopper, confirm the coupon code works and shows the correct discount. (See shopper flow below.)
 
 ### Shopper
 
