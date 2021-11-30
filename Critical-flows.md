@@ -37,6 +37,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant  | Admin              | Download transactions as CSV file          | :white_check_mark:   |
 | Merchant  | Admin              | View transaction details                   | :white_check_mark:   |
 | Merchant  | Admin              | View Deposits                              | :white_check_mark:   |
+| Merchant  | Admin              | View destinations for deposits with status "Estimated" | :white_check_mark:   |
 | Merchant  | WC Pay Subscriptions | [Create a subscription product](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#create-a-subscription-product) | :white_check_mark:  |
 | Merchant  | WC Pay Subscriptions | [Suspend (pause) and resume a subscription](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#suspend-pause-and-resume-a-subscription) | :white_check_mark:   |
 | Merchant  | WC Pay Subscriptions | [Promote subscriptions with a discount coupon (signup, one-off, or recurring)](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#promote-subscriptions-with-a-discount-coupon-signup-one-off-or-recurring) | :white_check_mark:   |

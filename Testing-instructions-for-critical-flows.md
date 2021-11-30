@@ -28,6 +28,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Download transactions as CSV file](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#download-transactions-as-csv-file)
 * [View transaction details](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-transaction-details)
 * [View Deposits](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-deposits)
+* [View destinations for deposits with status "Estimated"](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-destinations-for-deposits-with-status-estimated)
 * [Dispute created notifications](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#dispute-created-notifications)
 * [Save evidence](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#save-evidence)
 * [Winning dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#winning-dispute)
@@ -285,6 +286,16 @@ Follow the steps for checkout with a normal card but using the following test ca
 1. As a Merchant, navigate to 'Payments -> Deposits'.
 3. Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.
 4. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
+
+## View destinations for deposits with status "Estimated"
+
+1. Create a new multicurrency account.
+1. Ensure the account has at least 2 payout bank accounts (e.g. CAD and USD).
+1. Make 2 test purchases on the store, one in USD and one in CAD (make sure you use testing cards in the correct currency, see the [Stripe docs](https://stripe.com/docs/testing) for currency-specific cards).
+1. Navigate to `/wp-admin/admin.php?page=wc-admin&path=/payments/deposits`
+1. Observe the "Bank account" column contains the deposit destination.
+1. Click on a deposit to view the deposit details screen.
+1. Observe the deposit destination appears in the top left under the deposit status (i.e. "Estimated")
 
 ## Dispute created notifications
 
