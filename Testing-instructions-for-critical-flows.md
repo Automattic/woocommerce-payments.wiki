@@ -66,15 +66,15 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### Multi-currency: Merchant
 
-* Multi-currency: Set up
-* Multi-currency: Add widget
-* Multi-currency: Onboarding
-* Multi-currency: Block Widget for Currency Switcher
+* [Multi-currency: Set up](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-set-up)
+* [Multi-currency: Add widget](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-set-up)
+* [Multi-currency: Onboarding](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-onboarding)
+* [Multi-currency: Block Widget for Currency Switcher](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-block-widget-for-currency-switcher)
 
 ### Multi-currency: Shopper
 
-* Multi-currency: Checkout as a guest shopper
-* Multi-currency: Checkout as a logged-in shopper
+* [Multi-currency: Checkout as a guest shopper](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-onboarding)
+* [Multi-currency: Checkout as a logged-in shopper](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-onboarding)
 
 ## Onboard via WooCommerce setup wizard
 
