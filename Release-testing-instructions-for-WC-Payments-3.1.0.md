@@ -81,7 +81,6 @@ I am able to successfully change a subscription's payment method via My Account 
 
 If the users didn't complete the MC onboarding, the action button on the note on `WooCommerce > Home` titled `Sell users in multiple currencies` should redirect the users to the Multi-currency onboarding screen. And users can complete the onboarding and set the Multi-currency parameters like enabled currencies, storefront breadcrumb switcher and auto currency switch feature from that screen.
 
-
 #### Testing instructions
 
 ##### Manual Testing:
