@@ -534,23 +534,23 @@ Repeat the instructions, but use the saved 3DS test card instead.
 
 ## Multi-currency: Set up
 
-- Go to `WooCommerce -> Home`. You will see a generic inbox notification prompting the merchant to set up multi-currency. Clicking `Set up now ` will redirect the merchant to WP Admin on the "Multi-Currency" tab on the `WooCommerce > Settings` page.
-- On the settings page, click the `Add Currencies` button. A modal should appear.
-- Verify that the search box works as expected by searching for a currency and verifying that the currency list updates only the expected currency displays. 
-- Verify that all the flags are displaying correctly.
-- Tick the `Danish Krone` option in the currency list then click `Update selected`. The UI should update and Danish Krone should now be in the list of enabled currencies.
-- Verify that currency code isn’t being duplicated in the modal and in the list.
-- Click the bin icon to the right of Danish Krone. A modal should appear. Click `Remove Currency`. Verify that Danish Krone gets removed from the list of enabled currencies.
-- Make sure there is no way to edit/delete the default currency.
+1. Go to `WooCommerce -> Home`. You will see a generic inbox notification prompting the merchant to set up multi-currency. Clicking `Set up now ` will redirect the merchant to WP Admin on the "Multi-Currency" tab on the `WooCommerce > Settings` page.
+1. On the settings page, click the `Add Currencies` button. A modal should appear.
+1. Verify that the search box works as expected by searching for a currency and verifying that the currency list updates only the expected currency displays. 
+1. Verify that all the flags are displaying correctly.
+1. Tick the `Danish Krone` option in the currency list then click `Update selected`. The UI should update and Danish Krone should now be in the list of enabled currencies.
+1. Verify that currency code isn’t being duplicated in the modal and in the list.
+1. Click the bin icon to the right of Danish Krone. A modal should appear. Click `Remove Currency`. Verify that Danish Krone gets removed from the list of enabled currencies.
+1. Make sure there is no way to edit/delete the default currency.
 
 ## Multi-currency: Add widget 
 
-- In WP Admin, click on `Appearance > Widgets`. Verify you can see "Currency Switcher" in the list of available widgets.
-- Click on the currency switcher widget and add it to the sidebar of the site. Tick both the `Display currency symbols` and `Display flags` options. 
-- Go to Settings -> General and change the default currency of the store from USD to EUR.
-- Go to Settings -> Multi-Currency. Check that the default currency is Euros, and the rates displayed for the other currencies are roughly in line with the current currency conversion rates between Euros and each currency.
-- Go to Settings -> General and change the default currency of the store back to USD.
-- Go back to the Settings -> Multi-Currency page and verify that USD is now the default currency, and the rates being displayed are now in line with the conversion rates between USD and each currency.
+1. In WP Admin, click on `Appearance > Widgets`. Verify you can see "Currency Switcher" in the list of available widgets.
+1. Click on the currency switcher widget and add it to the sidebar of the site. Tick both the `Display currency symbols` and `Display flags` options. 
+1. Go to Settings -> General and change the default currency of the store from USD to EUR.
+1. Go to Settings -> Multi-Currency. Check that the default currency is Euros, and the rates displayed for the other currencies are roughly in line with the current currency conversion rates between Euros and each currency.
+1. Go to Settings -> General and change the default currency of the store back to USD.
+1. Go back to the Settings -> Multi-Currency page and verify that USD is now the default currency, and the rates being displayed are now in line with the conversion rates between USD and each currency.
 
 ## Multi-currency: onboarding
 
@@ -562,18 +562,18 @@ If the users didn't complete the MC onboarding, the action button on the note on
 
 #### Manual Testing:
 
-- Open *WooCommerce > Home* page and click **Sell worldwide in multiple currencies** link in the **Things to do next** task list, or click the **Set up now** button in the **Sell worldwide in multiple currencies** titled note.
-- Check the currency in the description matches the store currency.
-- Follow the wizard tasks
-- Check if the button shows the right amount 
-- Check if WooCommerce Multi-Currency tab settings match with the settings you've chosen in the onboarding wizard.
-- Check if you can re-enter the onboarding wizard once you've completed the tasks.
+1. Open *WooCommerce > Home* page and click **Sell worldwide in multiple currencies** link in the **Things to do next** task list, or click the **Set up now** button in the **Sell worldwide in multiple currencies** titled note.
+1. Check the currency in the description matches the store currency.
+1. Follow the wizard tasks
+1. Check if the button shows the right amount 
+1. Check if WooCommerce Multi-Currency tab settings match with the settings you've chosen in the onboarding wizard.
+1. Check if you can re-enter the onboarding wizard once you've completed the tasks.
 
 #### Upe enabled manual testing
 
-- Enable some UPE methods to pre-add currencies to the enabled currencies list
-- Open the onboarding wizard
-- Check if those pre-added currencies available for selection, they shouldn't be on the checkbox list, they should be displayed as text above the currency selection form.
+1. Enable some UPE methods to pre-add currencies to the enabled currencies list
+1. Open the onboarding wizard
+1. Check if those pre-added currencies available for selection, they shouldn't be on the checkbox list, they should be displayed as text above the currency selection form.
 
 #### Status Reset
 
@@ -599,28 +599,28 @@ Users will have a configurable currency switcher on their widget areas, which th
 
 #### As a block widget:
 
-- Go to Appearance -> Widgets in WP Admin, add a new block to the sidebar by clicking the plus icon at the bottom of the existing sidebar widgets, and selecting Currency Switcher.
-- Click update on the top right corner of the page, then open a new tab on your site and verify that you can see the currency switcher in the sidebar.
-- Go back to Appearance -> Widgets and open the settings pane on the right. Play with toggling the various settings on/off and verify that the preview of the widget updates accordingly 
-- After making some changes, click update, then go to a page on your site and verify the currency switcher style updated accordingly.
-- Test changing the currency via the new widget that was added, and do a few quick smoke tests to make sure currency is converted as expected on the store and when purchasing a product.
+1. Go to Appearance -> Widgets in WP Admin, add a new block to the sidebar by clicking the plus icon at the bottom of the existing sidebar widgets, and selecting Currency Switcher.
+1. Click update on the top right corner of the page, then open a new tab on your site and verify that you can see the currency switcher in the sidebar.
+1. Go back to Appearance -> Widgets and open the settings pane on the right. Play with toggling the various settings on/off and verify that the preview of the widget updates accordingly 
+1. After making some changes, click update, then go to a page on your site and verify the currency switcher style updated accordingly.
+1. Test changing the currency via the new widget that was added, and do a few quick smoke tests to make sure currency is converted as expected on the store and when purchasing a product.
 
 #### As a block via the editor:
 
-- Go to Pages -> Add New and add a test page to your site. Open the block editor for the new page. Add a new block to this page and select Currency Switcher.
-- Switch to Preview mode (or save the change then go to the page on your store) and verify that you can see the currency switcher on the page where you added it.
-- Repeat the tests above (changing the options and ensuring the changes get applied) to make sure all is working as expected when the widget is added as a block on a page.
+1. Go to Pages -> Add New and add a test page to your site. Open the block editor for the new page. Add a new block to this page and select Currency Switcher.
+1. Switch to Preview mode (or save the change then go to the page on your store) and verify that you can see the currency switcher on the page where you added it.
+1. Repeat the tests above (changing the options and ensuring the changes get applied) to make sure all is working as expected when the widget is added as a block on a page.
 
 ## Multi-currency: Check out as a guest shopper
 
-- Go to the shop page on the site. Verify the currency switcher appears in the sidebar. Change the selected currency and verify that the page should reload and all items in the shop will now display in the selected currency. 
-- Test toggling the `Display currency symbol` option and verify the currency symbol no longer displays in the currency switcher list. Do the same with the `Display flags` option.
-- Add some items to the cart and go to the cart page, click `Proceed to checkout`, then click `Place order` on the checkout page. Use a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
-- Order should be completed correctly.
+1. Go to the shop page on the site. Verify the currency switcher appears in the sidebar. Change the selected currency and verify that the page should reload and all items in the shop will now display in the selected currency. 
+1. Test toggling the `Display currency symbol` option and verify the currency symbol no longer displays in the currency switcher list. Do the same with the `Display flags` option.
+1. Add some items to the cart and go to the cart page, click `Proceed to checkout`, then click `Place order` on the checkout page. Use a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
+1. Order should be completed correctly.
 
 ## Multi-currency: Checkout as a logged-in shopper
 
-- Go to the `My Account -> Account Details` page. Update the "Default currency" option, save changes.
-- Go to the shop page. Prices should be displayed in your selected currency.
-- Add some items to the cart and go to the cart page, click `Proceed to checkout`, then click `Place order` on the checkout page. Use a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
-- Order should be completed correctly.
+1. Go to the `My Account -> Account Details` page. Update the "Default currency" option, save changes.
+1. Go to the shop page. Prices should be displayed in your selected currency.
+1. Add some items to the cart and go to the cart page, click `Proceed to checkout`, then click `Place order` on the checkout page. Use a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
+1. Order should be completed correctly.
