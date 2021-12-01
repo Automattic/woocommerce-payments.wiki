@@ -540,7 +540,7 @@ Repeat the instructions, but use the saved 3DS test card instead.
 1. Verify that all the flags are displaying correctly.
 1. Tick the `Danish Krone` option in the currency list then click `Update selected`. The UI should update and Danish Krone should now be in the list of enabled currencies.
 1. Verify that currency code isn’t being duplicated in the modal and in the list.
-1. Click the bin icon to the right of Danish Krone. A modal should appear. Click `Remove Currency`. Verify that Danish Krone gets removed from the list of enabled currencies.
+1. Click the bin icon to the right of Danish Krone. Verify that Danish Krone gets removed from the list of enabled currencies.
 1. Make sure there is no way to edit/delete the default currency.
 
 ## Multi-currency: Add widget 
