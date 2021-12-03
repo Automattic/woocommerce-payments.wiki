@@ -14,6 +14,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-failures-with-various-cards)
 * [Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request)
 * [Add credit card using other payment methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-credit-card-using-other-payment-gateways)
+* [Add a new payment method to an existing subscription]()
 
 
 ### Merchant
@@ -188,6 +189,22 @@ Testing Instructions
 - Fill the other gateway Credit Card details
 - Try to submit
 - The error "Your card number is incomplete" should not show up
+
+## Test add a new payment method to an existing subscription 
+
+**Expected outcome:**
+I am able to successfully change a subscription's payment method via My Account when UPE is enabled.
+
+Testing instructions
+
+* As a Merchant, ensure UPE checkout is enabled via WCPay Dev and the WooCommerce Subscriptions plugin is installed. 
+* As a Shopper, purchase any subscription product.
+* Navigate to **My account → Subscriptions** and open the newly created subscription entry.
+* Observe 3 buttons for “Actions”. Click “Change payment” button.
+* In the second block, select “Use a new payment method” option.
+* Provide `5555555555554444` as the test card number, future expiration date, and a CVC code.
+* Click the “Change payment method” button.
+* Ensure the payment method is updated successfully.
 
 ### Checkout from Product Page
 
