@@ -206,7 +206,7 @@ Testing instructions
 * Click the “Change payment method” button.
 * Ensure the payment method is updated successfully.
 
-## Test Shipping cost changes when switching shipping methods
+## Shipping cost changes when switching shipping methods
 
 Testing instructions
 
