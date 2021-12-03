@@ -72,6 +72,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant   | Multi-currency | Block Widget for Currency Switcher | :white_check_mark:   |
 | Shopper   | Multi-currency | Checkout as a guest shopper | :white_check_mark:   |
 | Shopper   | Multi-currency | Checkout as a logged-in shopper | :white_check_mark:   |
+| Shopper   | Payment Methods| Add credit card using other payment methods |  :white_check_mark:   |
 
 
 
