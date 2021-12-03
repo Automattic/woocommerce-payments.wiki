@@ -58,6 +58,26 @@ I am able to successfully change a subscription's payment method via My Account 
 * Click the “Change payment method” button.
 * Ensure the payment method is updated successfully.
 
+# Shipping cost changes when switching shipping methods
+
+#### Testing instructions
+
+First of all you'll need at least two shipping methods for at least one shipping zone.
+
+* Go to WooCommerce > Settings > Shipping.
+* Click "Locations not covered by your other zones".
+* Click "Add shipping method" -> Select "Flat rate" in dropdown then click "Add shipping method".
+* Click "Add shipping method" -> Select "Free shipping" in dropdown then click "Add shipping method".
+* Mouse over "Flat rate" then click "Edit". set "Cost" to 20. Click "Save changes".
+* Create a simple product. Set price to 20.
+* Go to the product's page.
+* Click "Buy now" button
+* "Shipping" should cost $0 so far. Total should be $20.
+* Enter/chose a shipping address.
+* Notice "Shipping" costs $20 now. Total should be $40.
+* In Shipping Method, chose "Free shipping"
+* Shipping now should costs $0. Total should be $20.
+
 # Test dispute resolution task
 
 #### Expected outcome
