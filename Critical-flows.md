@@ -73,7 +73,8 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper   | Multi-currency | Checkout as a guest shopper | :white_check_mark:   |
 | Shopper   | Multi-currency | Checkout as a logged-in shopper | :white_check_mark:   |
 | Shopper   | Payment Methods| Add credit card using other payment methods |  :white_check_mark:   |
-
+| Shopper | Payment Methods | Add a new payment method to an existing subscription |  :white_check_mark:   |
+| Shopper | Payment Methods | Shipping cost changes when switching shipping methods |  :white_check_mark:   |
 
 
 
