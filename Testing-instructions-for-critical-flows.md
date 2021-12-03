@@ -177,7 +177,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 ## Test to add credit card using other payment gateways
 
 **Expected outcome:**
-Customer should be able to add credit cards to their account using other payment gateways without errors poping out
+Customers should be able to add credit cards to their account using other payment gateways without errors poping out (in Stripe's context)
 
 Testing Instructions
 - Have WC Payments installed and configured
