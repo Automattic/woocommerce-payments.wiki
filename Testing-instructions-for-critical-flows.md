@@ -13,6 +13,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Checkout with SCA card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-sca-card)
 * [Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-failures-with-various-cards)
 * [Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request)
+* [Add credit card using other payment methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows/_edit#test-to-add-credit-card-using-other-payment-gateways)
+
 
 ### Merchant
 
@@ -171,6 +173,21 @@ Follow the steps for checkout with a normal card but using the following test ca
 3. Add a credit card to [Chrome Payment settings](chrome://settings/payments). It can be a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and any CVV will work.
 
 > **Note:** "Payment Request" option ( Apple Pay, Google Pay, etc. ) will be disabled for subscriptions with free trial if the product isn't virtual or downloadable. This is a limitation of checkout flow and not an issue.
+
+## Test to add credit card using other payment gateways
+
+**Expected outcome:**
+Customer should be able to add credit cards to their account using other payment gateways without errors poping out
+
+Testing Instructions
+- Have WC Payments installed and configured
+- Have some other Credit Card Payment method installed and configured
+- Log in as a customer
+- Go to My account > Payment Methods
+- Click on Add Payment Method
+- Fill the other gateway Credit Card details
+- Try to submit
+- The error "Your card number is incomplete" should not show up
 
 ### Checkout from Product Page
 
