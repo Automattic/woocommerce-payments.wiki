@@ -65,3 +65,16 @@ A transaction export is immediately downloaded when no filters are used. When fi
 5. Ensure a notice appears letting you know an export will be emailed to you
 6. Confirm you receive an email containing a download link for an export containing transactions that meet the filter criteria
 7. Repeat steps 3-6 with different combinations of filters
+
+# Show the prices in the correct currency when using the "All Products" block
+
+#### Expected outcome
+The currency of the products in the All Products block should be the same as the store's currency.
+
+#### Testing instructions
+- Have the default settings for `WooCommerce -> MultiCurrency` (Automatically switch customers to their local currency)
+- Set your WooCommerce currency to a different currency than your country's (for example, if you're in Germany, set it to `$`)
+- Add your country's currency to the MultiCurrency list (for example, if you're in Germany, add `€`)
+- Create a new page. Add the "All Products" block to that page, and publish it.
+- Visit the page (on an Incognito window).
+- Note that the currency selected in the currency switcher dropdown matches the price amounts in the products grid. For example, if visiting from Germany, everything should be displayed in €.
