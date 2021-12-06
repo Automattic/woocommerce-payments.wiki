@@ -82,6 +82,10 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper | UPE | Giropay Checkout | :white_check_mark:   |
 | Shopper | UPE | Sofort Checkout | :white_check_mark:   |
 | Shopper | UPE | Toggle terms when saving payment methods | :white_check_mark:  |
+| Shopper | UPE | SEPA Direct Debit | :white_check_mark:  |
+| Shopper | UPE | Bancontact UPE method | :white_check_mark:  |
+| Shopper | UPE | P24 UPE method | :white_check_mark:  |
+| Shopper | UPE | iDeal UPE method | :white_check_mark:  |
 
 
 
