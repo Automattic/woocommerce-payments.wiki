@@ -236,7 +236,7 @@ First of all you'll need at least two shipping methods for at least one shipping
 ## Test UPE
 All of the following scenarios are to test the new UPE from Stripe. Tests require at least one regular product and one subscription product in the store.
 
-**Regular Checkout**
+#### Regular Checkout
 * Add regular product to cart and go to checkout as a guest.
 * Confirm that UPE fields are displayed.
 * Attempt submitting with missing credit card fields and confirm errors are displayed.
@@ -246,7 +246,7 @@ All of the following scenarios are to test the new UPE from Stripe. Tests requir
 * In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
 * Under transactions, confirm that the transaction details are recorded successfully. 
 
-**Saved Payment Method**
+#### Saved Payment Method
 * Add regular item to cart and go to checkout as a logged in user.
 * Confirm that UPE fields are displayed.
 * Provide complete and accurate credit card fields.
@@ -257,7 +257,7 @@ All of the following scenarios are to test the new UPE from Stripe. Tests requir
 * Back as a customer, add another item to cart and go to checkout to confirm that the saved payment method is displayed.
 * Confirm you can successfully checkout with that saved payment method.
 
-**Pay for Order Flow**
+#### Pay for Order Flow
 * Create an order from WooCommerce > Orders > New Order. Or change an existing order to 'Pending Payment'
 * Click on 'Customer Payment Page', You should see UPE form.
 * Note: There is a bug here, not related to UPE that always show the form, even when 'Use a new payment method' is not selected.
@@ -268,7 +268,7 @@ All of the following scenarios are to test the new UPE from Stripe. Tests requir
 * Set the order again to Pending Payment and test with a card that requires confirmation (4000002500003155).
 * Test without saving the payment method.
 
-**Subscription with UPE**
+#### Subscription with UPE
 * Install and enable the Subscriptions plugin.
 * Create a subscription product.
 * Add the subscription product to the cart and continue with checkout.
@@ -277,7 +277,7 @@ All of the following scenarios are to test the new UPE from Stripe. Tests requir
 * Check ability to renew now on subscription.
 * Change renewal date to be sooner if desired (min of 1 hour ahead) and confirm subscription automatically renews.
 
-**Manage Payment Methods**
+#### Manage Payment Methods
 * As a logged in user, go to My Account > Manage Payments > Add Payment Method
 * Select WooCommerce Payments, verify UPE iFrame is displayed
 * Enter all the fields, click on Add Payment Method. 
@@ -285,7 +285,7 @@ All of the following scenarios are to test the new UPE from Stripe. Tests requir
 * Check that you can checkout using the newly saved payment method. 
 * Go back to Manage Payment Methods, check that you can set the payment method as default and delete it. 
 
-**Giropay Checkout**
+#### Giropay Checkout
 * Change store currency to Euros
 * Add Giropay payment method from WooCommerce > Settings > Payments > Payment Methods
 * Add a regular product to cart
@@ -296,7 +296,7 @@ All of the following scenarios are to test the new UPE from Stripe. Tests requir
 * In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
 * Under transactions, confirm that the transaction details are recorded successfully.
 
-**Sofort Checkout**
+#### Sofort Checkout
 * Change store currency to Euros
 * Add Sofort payment method from WooCommerce > Settings > Payments > Payment Methods
 * Add a regular product to cart
