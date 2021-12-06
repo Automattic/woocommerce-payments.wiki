@@ -22,7 +22,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [UPE - Manage Payment Methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manage-payment-methods) 
 * [UPE - Giropay Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#giropay-checkout) 
 * [UPE - Sofort Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#sofort-checkout) 
-
+UPE - Toggle terms when saving payment methods
 
 ### Merchant
 
@@ -306,6 +306,24 @@ All of the following scenarios are to test the new UPE from Stripe. Tests requir
 * Confirm order complete page is shown.
 * In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
 * Under transactions, confirm that the transaction details are recorded successfully.
+
+#### Toggle terms when saving payment methods
+
+##### Expected outcome
+In blocks checkout with UPE enabled, the legal mandate is shown 
+* When saving payment methods
+* When a subscription product is in cart
+
+Additionally, 
+Save payment method checkbox should not show up when a subscription product is in the cart
+
+<img width="827" alt="Screen Shot 2021-11-11 at 4 08 55 PM" src="https://user-images.githubusercontent.com/6216000/141284690-8b9494a2-5d39-41c4-9c62-4240410c7cb3.png">
+
+#### Testing instructions
+1. Enable the UPE at checkout using the WCPay Dev Tools.
+2. Add the checkout block from [WooCommerce Blocks](https://woocommerce.com/products/woocommerce-gutenberg-products-block) plugin
+3. As a customer, add a subscription product to the cart and proceed to a blocks checkout. Note that the above legal mandate is present underneath the payment fields inside the UPE and the "save payment information to my account for future purchases" checkbox is not shown.
+4. Remove any subscription products from the cart and add a regular product. Proceed to the blocks checkout and note that when the save payment checkbox is checked, the legal mandate appears. Confirm that this mandate disappears if the checkbox is unchecked
 
 ### Checkout from Product Page
 
