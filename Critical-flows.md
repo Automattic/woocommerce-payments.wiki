@@ -28,6 +28,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant  | Order              | Partial refunds (one, several)             | :white_check_mark:   |
 | Merchant  | Order              | Refund failure                             | :white_check_mark:   |
 | Merchant  | Disputes           | Dispute created notifications              | :white_check_mark:   |
+| Merchant  | Disputes           | Update order status when disputes are created or closed              | :white_check_mark:   |
 | Merchant  | Disputes           | Save evidence                              | :white_check_mark:   |
 | Merchant  | Disputes           | Winning dispute                            | :white_check_mark:   |
 | Merchant  | Disputes           | Losing dispute                             | :white_check_mark:   |
