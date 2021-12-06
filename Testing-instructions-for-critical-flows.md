@@ -319,7 +319,7 @@ Save payment method checkbox should not show up when a subscription product is i
 
 <img width="827" alt="Screen Shot 2021-11-11 at 4 08 55 PM" src="https://user-images.githubusercontent.com/6216000/141284690-8b9494a2-5d39-41c4-9c62-4240410c7cb3.png">
 
-#### Testing instructions
+Testing instructions
 1. Enable the UPE at checkout using the WCPay Dev Tools.
 2. Add the checkout block from [WooCommerce Blocks](https://woocommerce.com/products/woocommerce-gutenberg-products-block) plugin
 3. As a customer, add a subscription product to the cart and proceed to a blocks checkout. Note that the above legal mandate is present underneath the payment fields inside the UPE and the "save payment information to my account for future purchases" checkbox is not shown.
