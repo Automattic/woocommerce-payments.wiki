@@ -52,20 +52,6 @@ Price shown on the payment request button for zero decimal currencies like Japan
 5. Click the payment request button
 6. Ensure that the prices shown matches the correct amount for the product
 
-# Initiate transactions export in server via download button
-
-#### Expected outcome
-A transaction export is immediately downloaded when no filters are used. When filters are used, a notification indicating the transaction export will be emailed appears, and an email containing the export download link is sent.
-
-#### Testing instructions
-1. Via WP-Admin go to Payments > Transactions
-2. Click the download link: https://cloudup.com/ccse5g7T_wc
-3. Ensure a CSV containing the transactions listed in the table view immediately downloads
-4. Select any filter (i.e. before December 1st) and click the download link again
-5. Ensure a notice appears letting you know an export will be emailed to you
-6. Confirm you receive an email containing a download link for an export containing transactions that meet the filter criteria
-7. Repeat steps 3-6 with different combinations of filters
-
 # Show the prices in the correct currency when using the "All Products" block
 
 #### Expected outcome
