@@ -325,6 +325,136 @@ Testing instructions
 3. As a customer, add a subscription product to the cart and proceed to a blocks checkout. Note that the above legal mandate is present underneath the payment fields inside the UPE and the "save payment information to my account for future purchases" checkbox is not shown.
 4. Remove any subscription products from the cart and add a regular product. Proceed to the blocks checkout and note that when the save payment checkbox is checked, the legal mandate appears. Confirm that this mandate disappears if the checkbox is unchecked
 
+## SEPA Direct Debit
+**Expected Outcome**
+SEPA Direct Debit gateway should be available to be enabled for stores in supported countries, gateway fees are displayed and calculated correctly on checkout.
+
+**SEPA Direct Debit supported countries & fee structure**
+
+| Country | Currency | Base Fee |
+|:---|:---:|:---|
+| United States | United States (US) dollar ($) | 0.8% + 30¢ capped at $6 USD <br> +1.5% for transactions paid using an international payment method <br> +1% for conversion of currencies other than USD |
+| Ireland | Euro | 0.8% + €0.25 capped at €5.00 |
+| Austria | Euro | €0.35 |
+
+#### Testing instructions
+* The testing instructions should be followed with each country on the table above by on-boarding new WCPay accounts
+* If SEPA Debit is not displayed on checkout, reach out to us and we'll enable SEPA for your test accounts
+
+-----
+
+1. Setup a new JN site with WooCommerce, WooCommerce Payments & WooCommerce Payments Dev Tools
+2. Proceed with on-boarding WooCommerce Payments with each country on the table above and change the default store currency according to the country you're on-boarding
+3. Go to `WP-ADMIN -> Payments -> Settings -> Payments accepted on checkout -> Add payment method` and confirm that `SEPA Direct Debit` is displayed and the fees match the country you've on-boarded. [Screenshot](https://user-images.githubusercontent.com/1161872/138738675-39f16170-a15b-4e92-bdb3-3d9bab011821.png) for reference
+4. Choose `SEPA Direct Debit`, click `Add selected` & save the changes
+5. Change store currency to `Euro` under `WP-ADMIN -> WooCommerce -> Settings -> General` to enable SEPA on checkout
+6. Create 2 simple products with a low & high price to test SEPA capped fees. e.g. €2 & €1000
+7. Add the low cost (€2) product to cart
+8. Checkout with `SEPA Debit` with Test IBAN's from [Stripe](https://stripe.com/docs/payments/sepa-debit/accept-a-payment#test-integration). Make sure to check the checkbox `Save payment information to my account for future purchases.` to test saved payment methods
+10. Confirm that the checkout works as expected
+11. Go to `WP-ADMIN -> Payments -> Transactions`, click on the latest transaction & confirm that Base fee is not capped and international payment fees and currency conversion fees are charged if applicable. Check references section for sample screenshots
+12. Add the higher cost (€1000) product to cart & checkout
+13. Go to `WP-ADMIN -> Payments -> Transactions`, click on the latest transaction & confirm that Base fee is capped and international payment fees and currency conversion fees are charged if applicable. Check references section for sample screenshots
+14. Make sure that you can purchase another product using the saved SEPA account
+15. Go to `My Account > Payment Methods`, and remove the saved SEPA account
+16. Go to `My Account > Payment Methods > Add New`, and add a SEPA account
+17. Make sure you can make a purchase with the newly added SEPA account
+
+#### References
+* SEPA Transaction with fixed base fee - [Screenshot](https://user-images.githubusercontent.com/1161872/138818208-43ee0698-6f3f-4e77-bdd7-7d96ff0b9dbc.png)
+* SEPA Transaction without base fee capping - [Screenshot](https://user-images.githubusercontent.com/1161872/138817376-7d01fe4f-4fc4-4551-920f-988f56a5f1f6.png)
+* SEPA Transaction with base fee capping - [Screenshot](https://user-images.githubusercontent.com/1161872/138817607-c3b4cd7c-1f36-4aad-b2e0-7eb5e6b66799.png)
+* SEPA Transaction (base fee uncapped) with international payment fee & currency conversion fee - [Screenshot](https://user-images.githubusercontent.com/1161872/138815991-6c1d97da-fb52-4fbc-998c-bf5827c9a85a.png)
+* SEPA Transaction (base fee capped) with international payment fee & currency conversion fee - [Screenshot](https://user-images.githubusercontent.com/1161872/138815553-ddceb107-3c5d-487b-b2d7-a1078c2fa257.png)
+
+## Bancontact UPE method
+
+**Expected outcome**
+Enable ability to add Bancontact UPE method for merchants.
+
+#### Testing instructions
+
+* If EUR is your default currency, navigate to WooCommerce > Settings > General and change the currency to USD.
+* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
+* Navigate to Payments > Settings.
+* Click _Add payment method_, verify Bancontact is in the modal, along with its icon.
+* Select Bancontact, a notice should appear stating that Euros are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
+* Verify Bancontact and its logo are now in the _Payment methods_ area.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, Bancontact should not appear.
+* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, Bancontact should appear.
+* Select Bancontact.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the Bancontact logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to Payments > Settings, then click the trash can icon to delete Bancontact. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify Bancontact is no longer in the list of _Payment methods_.
+
+## P24 UPE method
+
+#### Expected outcome
+Enable ability to add P24 UPE method for merchants.
+
+#### Testing instructions
+* If Polish zloty is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove PLN as a currency.
+* Navigate to Payments > Settings.
+* Click _Add payment method_, verify P24 is in the modal, along with its icon.
+* Select P24, a notice should appear stating that PLN are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
+* Verify PLN and its logo are now in the _Payment methods_ area.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify PLN is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR or PLN, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, P24 should not appear.
+* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, P24 should appear.
+* Switch your currency to PLN, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, P24 should appear.
+* Select P24.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the P24 logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to Payments > Settings, then click the trash can icon to delete P24. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify P24 is no longer in the list of _Payment methods_.
+
+## iDeal UPE method
+
+#### Expected outcome
+Enable ability to add iDeal UPE method for merchants.
+
+#### Testing instructions
+* Under dev tools the boxes for _Enable grouped settings_, _Enable UPE checkout_, and _Add UPE additional payment methods_ need to be checked.
+* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
+* Navigate to Payments > Settings.
+* Click _Add payment method_, verify iDEAL is in the modal, along with its icon.
+* Select iDEAL, a notice should appear stating that EUR are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
+* Verify iDEAL and its logo are now in the _Payment methods_ area.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, iDEAL should not appear.
+* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, iDEAL should appear.
+* Select iDEAL.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the iDEAL logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to Payments > Settings, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify iDEAL is no longer in the list of _Payment methods_.
+
 ### Checkout from Product Page
 
 1. Go to product page and select product options (quantity and other params if required by product).
