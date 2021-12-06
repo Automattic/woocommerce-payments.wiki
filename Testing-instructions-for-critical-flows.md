@@ -22,7 +22,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [UPE - Manage Payment Methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manage-payment-methods) 
 * [UPE - Giropay Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#giropay-checkout) 
 * [UPE - Sofort Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#sofort-checkout) 
-UPE - Toggle terms when saving payment methods
+* [UPE - Toggle terms when saving payment methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#toggle-terms-when-saving-payment-methods)
 
 ### Merchant
 
