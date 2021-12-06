@@ -44,6 +44,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [View Deposits](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-deposits)
 * [View destinations for deposits with status "Estimated"](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-destinations-for-deposits-with-status-estimated)
 * [Dispute created notifications](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#dispute-created-notifications)
+* Add order notes and update order status when disputes are created or closed
 * [Save evidence](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#save-evidence)
 * [Winning dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#winning-dispute)
 * [Losing dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#losing-dispute)
@@ -603,6 +604,36 @@ Enable ability to add iDeal UPE method for merchants.
 3. Ensure the email properly states the order total in 'The disputed charge is for ... USD. This amount, plus a $15.00 USD ...'.
 4. Ensure the 'View and respond' link from the email is properly opening.
 5. Ensure the links (Order and Transaction ID) on the dispute overview page are opening.
+
+## Add order notes and update order status when disputes are created or closed
+
+#### Expected outcome
+
+- An order note is created when:
+  - A dispute is created
+  - A dispute is closed
+  - Dispute funds have been withdrawn
+  - Dispute funds have been reinstated
+- An orders status is changed to:
+  - `on-hold` when a dispute is created
+  - `completed` when a dispute is closed and the dispute is not a loss
+  - `refunded` when a dispute is closed and the dispute is a loss
+
+Testing Instructions
+
+* Purchase a product using a [dispute-specific test card](https://stripe.com/docs/testing#disputes)
+* Navigate to the order page as admin (WooCommerce > Orders)
+* Ensure the order has been set to `on-hold` and there is an order note indicating a dispute was created and that links to the correct dispute page
+* Using the dispute link in the order note, navigate to the dispute page and make sure everything looks good
+* Accept the dispute
+* Navigate back to the order page as admin
+* Ensure there is a new order note indicating the dispute was closed and the order has an appropriate status
+* Repeat steps 1-4 above
+* This time Challenge the dispute, being sure to include the string winning_evidence in the Additional Information field
+* Again, navigate to the order page and confirm the order status (`completed`) and note
+* Repeat steps 1-4 once more
+* Again, Challenge the dispute, being sure to include the string losing_evidence in the Additional Information field
+* Again, navigate to the order page and confirm the order status (`refunded`) and note
 
 ## Save evidence
 
