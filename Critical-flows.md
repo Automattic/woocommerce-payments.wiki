@@ -75,7 +75,13 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper   | Payment Methods| Add credit card using other payment methods |  :white_check_mark:   |
 | Shopper | Payment Methods | Add a new payment method to an existing subscription |  :white_check_mark:   |
 | Shopper | Payment Methods | Shipping cost changes when switching shipping methods |  :white_check_mark:   |
-
+| Shopper | UPE | Regular Checkout |  :white_check_mark:   |
+| Shopper | UPE | Saved Payment Method|  :white_check_mark:   |
+| Shopper | UPE | Pay for Order Flow |  :white_check_mark:   |
+| Shopper | UPE | Manage Payment Methods |  :white_check_mark:   |
+| Shopper | UPE | Giropay Checkout | :white_check_mark:   |
+| Shopper | UPE | Sofort Checkout | :white_check_mark:   |
+| Shopper | UPE | Toggle terms when saving payment methods | :white_check_mark:  |
 
 
 
