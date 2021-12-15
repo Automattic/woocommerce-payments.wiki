@@ -26,7 +26,7 @@ WC Pay Subscriptions should be enabled by default for stores with a USA address 
 
 Alternatively, you can force enable using `WCPay Dev` plugin:
 
-* Navigate to `WCPay Dev`**` in the WordPress admin.
+* Navigate to `WCPay Dev` in the WordPress admin.
 * Check the following checkboxes:
     * Enable grouped settings
     * Enable UPE checkout
