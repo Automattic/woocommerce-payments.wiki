@@ -34,4 +34,3 @@ The following tests will require syncing accounts with larger numbers of transac
 * Ensure no confirmation window appears
 * Ensure a notice appears letting you know an export will be emailed to you
 * Confirm you receive an email containing a download link for an export containing transactions that meet the criteria
-
