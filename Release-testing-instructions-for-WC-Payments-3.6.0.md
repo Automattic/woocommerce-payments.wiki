@@ -23,3 +23,17 @@ When the total number of WCPay transactions is less than or equal to the number 
 
 ##### Endpoint Exports (> 10000 Transactions)
 As there are currently no test accounts containing `> 10000` transactions, it's not possible to test this case.
+
+# Fix for unable to checkout using Google Pay when logged in
+
+#### Notes
+- This issue is ideal for exploratory testing to ensure there are no other scenarios for GPay saved cards which cause user to not be able to checkout.
+
+#### Expected outcome
+Able to checkout using Google Pay.
+
+#### Testing instructions
+1. Log into https://pay.google.com/
+2. Make sure the card saved is missing the billing address name which is optional in Google Pay but mandatory in WooCommerce
+3. Attempt to purchase a product via the branded "G Pay" button.
+
