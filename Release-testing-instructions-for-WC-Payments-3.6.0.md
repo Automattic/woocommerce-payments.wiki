@@ -16,7 +16,7 @@ When the total number of WCPay transactions is less than or equal to the number 
 * Ensure a CSV containing the transactions listed in the table view immediately downloads
 
 ##### Endpoint Exports (< 10000 Transactions)
-* Access the following JN test site: https://civilian-partridge.jurassic.ninja/wp-admin (details on retrieving the password will be provided by release lead)
+* Access the following JN test site: https://civilian-partridge.jurassic.ninja/wp-admin (login details will be provided by release lead)
 * Via WP-Admin go to Payments > Transactions
 * Expand the number of rows in the list to 100, then click the download button
 * Ensure a notification appears indicating an export will be emailed to the email address associated with the WCPay connected account.
