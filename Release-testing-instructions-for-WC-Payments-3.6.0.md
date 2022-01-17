@@ -71,8 +71,7 @@ A payment of $15.00 USD was successfully charged using WooCommerce Payments (ch_
 * Make an order, as a new customer using a 3D Secure card, such as: 4000000000003220
 * Approve the 3D Secure Transaction to complete the order.
 * Verify that the order completes successfully and the order confirmation screen is shown
-* Go to WC Admin, check the order and ensure it has a note which says the payment was successfully authorized/charged using WooCommerce Payments
-* Check that the order is refundable by clicking 'Refund' and verifying the 'Refund $X.XX using WooCommerce Payments' button appears.
-* Go to Transactions, ensure a transaction appears which corresponds to this order (it should have the order ID present)
+* Go to WP Admin, locate the order on the Orders page, and check that the order is refundable by clicking 'Refund' and verifying the 'Refund $X.XX using WooCommerce Payments' button appears.
+* Go to `Payments > Transactions`, ensure a transaction appears which corresponds to this order (it should have the order ID present)
 
 Please repeat this test a few times, as the issue we have fixed in this version of WCPay was intermittent and didn't happen every time an order was made.
