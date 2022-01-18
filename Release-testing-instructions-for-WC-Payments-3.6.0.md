@@ -75,3 +75,26 @@ A payment of $15.00 USD was successfully charged using WooCommerce Payments (ch_
 * Go to `Payments > Transactions`, ensure a transaction appears which corresponds to this order (it should have the order ID present)
 
 Please repeat this test a few times, as the issue we have fixed in this version of WCPay was intermittent and didn't happen every time an order was made.
+
+# Minimum Subscription Product price warning and checkout notice
+
+#### Notes
+
+In this release, we've introduced better UX around minimum subscription transaction amounts.
+
+ - For this test, please ensure the WooCommerce Subscriptions extension is _not_ active. The Subscriptions with WooCommerce Payments feature should be enabled under Payments > Settings > Advanced Settings
+
+#### Expected outcomes
+
+ - When creating a new subscription product you should be presented with a warning when entering a price that doesn't meet the minimum recurring transaction limit (e.g. $0.20).
+ - When purchasing a subscription product on the checkout, if the subscription total is less than the minimum amount allowed for the connected store, the customer will now see an error on the checkout.
+
+#### Testing instructions
+1. Make sure WooCommerce Subscriptions plugin is deactivated.
+2. Enable Subscriptions with WooCommerce Payments setting found under Payments > Settings > Advanced Settings and then save the settings.
+3. Go to Products > Add New to create a new Product and set the Product Type set to Simple Subscription
+4. In the Subscription price ($) field, enter `0.20`.
+5. Below the price field you should see a new warning mentioning that this price is below the minimum recurring amount allowed.
+6. Keep `0.20` as the Subscriptions price, give the product a name, set the product to be virtual, set the Tax Status to "none", and Publish (create) the product.
+7. Add this Subscription product to your cart along with another non-subscription product and complete the checkout.
+8. Because the subscription being created total doesn't meet the minimum recurring transaction amount, you should see an error on the checkout.
