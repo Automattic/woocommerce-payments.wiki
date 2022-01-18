@@ -98,3 +98,23 @@ In this release, we've introduced better UX around minimum subscription transact
 6. Keep `0.20` as the Subscriptions price, give the product a name, set the product to be virtual, set the Tax Status to "none", and Publish (create) the product.
 7. Add this Subscription product to your cart along with another non-subscription product and complete the checkout.
 8. Because the subscription being created total doesn't meet the minimum recurring transaction amount, you should see an error on the checkout.
+
+# Pagination for Disputes table
+
+#### Notes
+
+Summary information and pagination controls have been added to the Disputes table. (screenshot below)
+
+<img width="1562" alt="Screen Shot 2021-12-26 at 19 20 18" src="https://user-images.githubusercontent.com/1553182/147416887-a66a8395-472d-4518-a5c8-1e6466024e84.png">
+
+#### Expected outcome
+
+When there are more disputes than can be displayed on a single page in the table, pagination controls appear that let one view the remaining disputes. The controls should include: previous and next page buttons, go to page field, rows per page dropdown, and total disputes count.
+
+#### Testing instructions
+
+1. Add a number of orders with disputes greater than the rows per page defined for the disputes table. This number is by default set to 25. Alternatively, you can use the `per_page` query parameter to set a smaller number eg. `http://localhost:8082/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fdisputes&paged=1&per_page=10`
+2. You can use [Stripe's test cards to pay for the orders](https://stripe.com/docs/testing#disputes). Using one of these cards will generate a dispute after the order is paid.
+3. Observe that the pagination controls appear at the bottom of the table.
+4. Check that the pagination controls work as expected (navigate to next/ prev page, go to page number, select rows per page)
+5. Observe that the total number of Disputes is displayed at the bottom of the table
