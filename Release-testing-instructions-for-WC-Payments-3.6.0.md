@@ -118,3 +118,14 @@ When there are more disputes than can be displayed on a single page in the table
 3. Observe that the pagination controls appear at the bottom of the table.
 4. Check that the pagination controls work as expected (navigate to next/ prev page, go to page number, select rows per page)
 5. Observe that the total number of Disputes is displayed at the bottom of the table
+
+# Fix for "Fees" column values are different in the downloaded CSV file for the transaction table
+
+#### Expected outcome
+In Transactions list, the "Fees" column in the downloaded CSV file shows the same amount as the "Fees" column in the table.
+
+#### Testing instructions
+1. Go to frontend and purchase some products with WooCommerce payments.
+2. Go to WP admin, Payments->Transactions.
+3. Click on download icon.
+4. Observe that "Fees" column values are the same in the downloaded CSV file and in the table.
