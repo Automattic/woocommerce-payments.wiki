@@ -29,6 +29,28 @@ BECS Direct Debit gateway should be available to be enabled for stores in Austra
 19. Verify that the name and the logo in the modal are correct ([screenshot](https://user-images.githubusercontent.com/7670276/150126381-3d8b761f-9c82-4224-b748-db4136ffcd9f.png)), then click `Remove` and `Save changes`.
 20. Verify BECS Direct Debit is no longer in enabled the list of Payment methods.
 
+# Introduce Advance filters on the disputes page
+### Expected outcome
+The data in the Disputes list can be filtered by applying filters from the `Advanced filters` drop-down.
+
+#### Testing instructions
+**Prerequisites**
+You need some disputes data to be shown in the table. To do so you can create a number of orders in test mode and pay for them using one of [Stripes's testing cards](https://stripe.com/docs/testing#disputes) i.e: `4000000000000259`
+
+1. Visit **Payments -> Disputes** page.
+2. You should see a dropdown labeled as **Show** and then select **Advanced filters** from the drop-down.
+3. Make sure you have more than 30 disputes in the table to validate the pagination.
+4. Make sure you get the desired result with the Disputed on data filter.
+5. Make sure you get the desired result with the Status filter.
+6. Make sure you get the desired result with the Match filter in combination with Disputed on date and Status.
+7. Make sure table summary data (total count of rows for selected filters) and pagination of the table are working as expected.
+8. Make sure the disputes page is working as expected without applying advanced filters.
+
+Note: For **match** filter 
+- selecting **All** - will fetch results with **AND** operator among applied filters.
+- selecting **Any** - will fetch results with **OR** operator among applied filters.
+
+
 # Introduce sorting on Disputes page
 ### Expected outcome
 The data in the Disputes list can be sorted in ascending / descending order by clicking on one of this columns: `Disputed on`, `Amount`, `Respond by`. By default, the list is sorted by `Disputed on` column, in descending order.
