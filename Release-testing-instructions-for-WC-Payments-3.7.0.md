@@ -13,16 +13,17 @@ BECS Direct Debit gateway should be available to be enabled for stores in Austra
 6. On the store, add an item to your cart, and go to checkout.
 7. Verify your currency **is not** `AUD`, BECS should not appear under Popular payment methods.
 8. Switch your currency to `AUD`, BECS should be available under Popular payment methods. [Screenshot](https://user-images.githubusercontent.com/7670276/150123855-07fecba0-19f9-415c-95b2-464c19d211e2.png)
-9. Make 3 purchases using the following accounts numbers and 000000 as BSB. (Do one purchase over $500 to test capped feed)
+9. Make 3 purchases using the following accounts numbers and 000000 as BSB.
 - `000123456` - [Order notes screenshot](https://user-images.githubusercontent.com/7670276/150123846-197e499f-feda-4a16-8481-ad2337dfc53c.png)
 - `111111113` - [Order notes screenshot](https://user-images.githubusercontent.com/7670276/150123851-f73c2bb8-c24d-4f1a-8318-ee857b87eb26.png)
 - `922222227` (have a 3 minutes delay) - [Order notes screenshot](https://user-images.githubusercontent.com/7670276/150123854-2bb83d42-309a-40ca-9866-3787d3ee3d21.png)
-10. Go to `WP-ADMIN -> WooCommerce -> Orders`.
-11. Open the first order (with account number 000123456).
-12. Click `Refund`, and then increase the line item in your order to 1.
-13. Click `Refund via WooCommerce Payments`, verify your refund is completed.
-14. Confirm that the orders notes match the ones on the screenshots above in `9. Order notes screenshot`.
-15. Go to `WP-ADMIN -> Payments -> Transactions`, you should see your `Payment` and `Payment refund` listed for your order, verify both have the Direct Debit logo. [Screenshot](https://user-images.githubusercontent.com/7670276/150123859-00addae8-5ae1-4f37-bb83-fdddcc2514d7.png)
+10. Use the 1st account number again to do a purchase over $500 to test capped fees.
+11. Go to `WP-ADMIN -> WooCommerce -> Orders`.
+12. Open the first order (with account number 000123456).
+13. Click `Refund`, and then increase the line item in your order to 1.
+14. Click `Refund via WooCommerce Payments`, verify your refund is completed.
+15. Confirm that the orders notes match the ones on the screenshots above in `9. Order notes screenshot`.
+16. Go to `WP-ADMIN -> Payments -> Transactions`, you should see your `Payment` and `Payment refund` listed for your order, verify both have the Direct Debit logo. [Screenshot](https://user-images.githubusercontent.com/7670276/150123859-00addae8-5ae1-4f37-bb83-fdddcc2514d7.png)
 17. Click on the Payment, then verify the Payment method both at the top and bottom are correctly formatted. [Screenshot](https://user-images.githubusercontent.com/7670276/150123862-86f777a4-7ea3-402d-b6c6-3bc31e1b41a9.png)
 18. Go to `WP-ADMIN -> Payments -> Settings`, then uncheck `BECS Direct Debit`.
 19. Verify that the name and the logo in the modal are correct ([screenshot](https://user-images.githubusercontent.com/7670276/150126381-3d8b761f-9c82-4224-b748-db4136ffcd9f.png)), then click `Remove` and `Save changes`.
