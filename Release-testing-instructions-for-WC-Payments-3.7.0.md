@@ -28,3 +28,16 @@ BECS Direct Debit gateway should be available to be enabled for stores in Austra
 18. Go to `WP-ADMIN -> Payments -> Settings`, then uncheck `BECS Direct Debit`.
 19. Verify that the name and the logo in the modal are correct ([screenshot](https://user-images.githubusercontent.com/7670276/150126381-3d8b761f-9c82-4224-b748-db4136ffcd9f.png)), then click `Remove` and `Save changes`.
 20. Verify BECS Direct Debit is no longer in enabled the list of Payment methods.
+
+# Introduce sorting on Disputes page
+### Expected outcome
+The data in the Disputes list can be sorted in ascending / descending order by clicking on one of this columns: `Disputed on`, `Amount`, `Respond by`. By default, the list is sorted by `Disputed on` column, in descending order.
+
+#### Testing instructions
+**Prerequisites**
+You need some disputes data to be shown in the table. To do so you can create a number of orders in test mode and pay for them using one of [Stripes's testing cards](https://stripe.com/docs/testing#disputes) i.e: `4000000000000259`
+
+1. Go to `WP-ADMIN -> Payments -> Disputes`.
+2. Check that the Disputes list is sorted by `Disputed on` column in descending order.
+3. Click on any of sortable columns.
+4. Verify that the available data is sorted accordingly.
