@@ -63,3 +63,42 @@ You need some disputes data to be shown in the table. To do so you can create a 
 2. Check that the Disputes list is sorted by `Disputed on` column in descending order.
 3. Click on any of sortable columns.
 4. Verify that the available data is sorted accordingly.
+
+# Introduce Safe Mode banner
+### Expected outcome
+
+Safe Mode banner for IDC (Identity crisis) issue with the WooCommerce Payments customization should display for both admins and non-admins in the WP-Admin area. 
+
+#### Testing instructions
+
+As an admin, see the full banner:
+
+1. Download the zip file, install, and activate this plugin `Jetpack Debug Helper` https://github.com/Automattic/jetpack-debug-helper
+2. In wp-admin, click the `Jetpack Debug` menu item.
+3. Enable the Identity Crisis Simulation Utility.
+4. Navigate to wp-admin -> Jetpack Debug -> IDC Simulator
+5. Enable the IDC simulation (you can enter a spoof url if you’d like, or just use the default spoof url, which is `https://example.org”.
+6. Click “Send Remote Request” button in the IDC Simulator. OR visit some pages under Payments menu such as Overview, Transactions, Deposits, etc.
+7. **Verify: The IDC/Safe Mode should be detected, and the UI should be displayed 0 [screenshot](https://user-images.githubusercontent.com/10045087/150748570-d4923a84-340a-43ac-bb1e-28251ee15f57.png)** 
+8. Click the link in `Or decide later and stay in Safe mode`, which is in the bottom of the banner.
+9. **Verify: Orange button with text `WooCommerce Payments Safe Mode` displays in the admin bar - [screenshot](https://user-images.githubusercontent.com/10045087/151482571-634c68d8-e6f6-405d-b2b8-fa142aae91e4.png)**. 
+10. Click this orange button.
+11. **Verify: See the banner again**. 
+12. Visit wp-admin -> Payments -> Overview.
+13. **Verify: See a notice asking to take action for Safe Mode. - [screenshot](https://user-images.githubusercontent.com/10045087/150748570-d4923a84-340a-43ac-bb1e-28251ee15f57.png)** 
+14. Click the link in this notice. 
+15. **Verify: the link destination is site.com/wp-admin/admin.php?page=wc-settings&tab=checkout&section=woocommerce_payments, and the Safe Mode banner continues to display.**
+16. Go to wp-admin > Plugins > Add New, install and activate "Jetpack".
+17. **Verify: In wp-admin > Jetpack, it displays the banner with Jetpack logo and text. But other pages continue to display the banner with WooCommerce Payments info.**
+
+As an author, see another banner: 
+
+1. Create a new user with the author role.
+2. Log into this account.
+3. **Verify: See the Safe Mode banner with the content asking to contact admins - [screenshot](https://user-images.githubusercontent.com/10045087/150748586-4c69a3ea-9735-46cb-8fdf-e6156f231214.png)**
+
+As an admin, take action: 
+
+1. Log in the site again as an admin.
+2. See the banner, and click either black buttons.
+3. **Verify: see a successful banner or an error message. [success](https://user-images.githubusercontent.com/10045087/150748657-6f18c5da-d943-43ed-98ca-992ccede4317.png) - [error](https://user-images.githubusercontent.com/68396823/151358884-06815672-40e7-4ff5-a1fd-6300476b37ae.png)**. Note: seeing an error is OK as we're using the IDC simulator.
