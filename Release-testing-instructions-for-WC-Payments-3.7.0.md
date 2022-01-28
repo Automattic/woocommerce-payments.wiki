@@ -79,7 +79,7 @@ As an admin, see the full banner:
 4. Navigate to wp-admin -> Jetpack Debug -> IDC Simulator
 5. Enable the IDC simulation (you can enter a spoof url if you’d like, or just use the default spoof url, which is `https://example.org”.
 6. Click “Send Remote Request” button in the IDC Simulator. OR visit some pages under Payments menu such as Overview, Transactions, Deposits, etc.
-7. **Verify: The IDC/Safe Mode should be detected, and the UI should be displayed 0 [screenshot](https://user-images.githubusercontent.com/10045087/150748570-d4923a84-340a-43ac-bb1e-28251ee15f57.png)** 
+7. **Verify: The IDC/Safe Mode should be detected, and the UI should be displayed - [screenshot](https://user-images.githubusercontent.com/10045087/150748634-a1af896a-4bc5-4308-8ab4-99269d4651af.png)** 
 8. Click the link in `Or decide later and stay in Safe mode`, which is in the bottom of the banner.
 9. **Verify: Orange button with text `WooCommerce Payments Safe Mode` displays in the admin bar - [screenshot](https://user-images.githubusercontent.com/10045087/151482571-634c68d8-e6f6-405d-b2b8-fa142aae91e4.png)**. 
 10. Click this orange button.
