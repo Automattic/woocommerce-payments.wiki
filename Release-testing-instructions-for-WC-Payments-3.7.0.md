@@ -73,7 +73,7 @@ Safe Mode banner for IDC (Identity crisis) issue with the WooCommerce Payments c
 
 As an admin, see the full banner:
 
-1. Download the zip file, install, and activate this plugin `Jetpack Debug Helper` https://github.com/Automattic/jetpack-debug-helper
+1. Download the zip file, install, and activate this plugin `Jetpack Debug Tools` https://github.com/Automattic/jetpack-debug-helper . If there is any error related to the plugin header, goes to site.com/wp-admin/plugins and reactivate it.
 2. In wp-admin, click the `Jetpack Debug` menu item.
 3. Enable the Identity Crisis Simulation Utility.
 4. Navigate to wp-admin -> Jetpack Debug -> IDC Simulator
