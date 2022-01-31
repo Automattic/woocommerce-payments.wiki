@@ -23,6 +23,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [UPE - Giropay Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#giropay-checkout) 
 * [UPE - Sofort Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#sofort-checkout) 
 * [UPE - Toggle terms when saving payment methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#toggle-terms-when-saving-payment-methods)
+* [UPE - Checkout with blocks] (https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-blocks)
 * [UPE - SEPA Direct Debit](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#sepa-direct-debit)
 * [UPE - Bancontact method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#bancontact-upe-method)
 * [UPE - P24 method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#p24-upe-method)
