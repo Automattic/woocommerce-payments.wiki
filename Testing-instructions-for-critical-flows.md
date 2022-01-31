@@ -330,6 +330,19 @@ Testing instructions
 3. As a customer, add a subscription product to the cart and proceed to a blocks checkout. Note that the above legal mandate is present underneath the payment fields inside the UPE and the "save payment information to my account for future purchases" checkbox is not shown.
 4. Remove any subscription products from the cart and add a regular product. Proceed to the blocks checkout and note that when the save payment checkbox is checked, the legal mandate appears. Confirm that this mandate disappears if the checkbox is unchecked
 
+#### Checkout with Blocks
+
+##### Expected outcome
+In blocks checkout with UPE enabled, able to checkout
+
+Testing instructions
+1. Enable the UPE at checkout using the WCPay Dev Tools.
+2. Add the checkout block from [WooCommerce Blocks](https://woocommerce.com/products/woocommerce-gutenberg-products-block) plugin
+3. As a customer, add a regular product and a subscription product to the cart and proceed to a blocks checkout. 
+4. Provide complete and accurate credit card fields and checkout.
+5. Confirm order complete page is shown.
+6. In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully. Under transactions, confirm that the transaction details are recorded successfully. 
+
 ## SEPA Direct Debit
 **Expected Outcome**
 SEPA Direct Debit gateway should be available to be enabled for stores in supported countries, gateway fees are displayed and calculated correctly on checkout.
