@@ -92,6 +92,24 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Multi-currency: Checkout as a guest shopper](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-onboarding)
 * [Multi-currency: Checkout as a logged-in shopper](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-onboarding)
 
+### Multi site flows
+#### Set up multisite and install plugins
+1. Add a new site to your multisite network following this guide: PbPjnJ-1x-p2.
+2. Install the required plugins like WooCommerce and WooCommerce Payments at a network level.
+    1. Go to the network dashboard by selecting `My Sites` -> `Network Admin` -> `Dashboard`.
+     ![Markup 2022-01-31 at 15 00 50](https://user-images.githubusercontent.com/68396823/151774051-90450f6d-c82f-4b12-b41d-f0d22c58849c.png)
+    2. From here, select the `Plugins` sub menu and upload the plugin zip to install a plugin at a network level.
+     ![Markup 2022-01-31 at 15 04 38](https://user-images.githubusercontent.com/68396823/151774069-b7a08ea2-acec-41dd-857b-53a750b0542c.png)
+    3. In the plugin listing page, you'll be able to see `Network` at the bottom of the plugin.
+     ![Markup 2022-01-31 at 15 13 45](https://user-images.githubusercontent.com/68396823/151774089-b9be2a29-646c-4708-a910-ff734ae7cf0d.png)
+
+#### Manual plugin installation 
+- Follow the [manual plugin installation steps](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation-and-setup) listed for the single site flow.
+
+
+#### Checkout with normal credit card
+- Follow the [checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card) listed for the single site flow.
+
 ## Onboard via WooCommerce setup wizard
 
 _Note: this flow downloads and installs the latest plugin version from WordPress.org._
