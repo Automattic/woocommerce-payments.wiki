@@ -95,6 +95,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ### Multi site flows
 #### Set up multisite and install plugins
 1. Add a new site to your multisite network following this guide: PbPjnJ-1x-p2.
+   1. Please request a multi site to be created for you if you don't have access to `specialops` on JN.
 2. Install the required plugins like WooCommerce and WooCommerce Payments at a network level.
     1. Go to the network dashboard by selecting `My Sites` -> `Network Admin` -> `Dashboard`.
      ![Markup 2022-01-31 at 15 00 50](https://user-images.githubusercontent.com/68396823/151774051-90450f6d-c82f-4b12-b41d-f0d22c58849c.png)
