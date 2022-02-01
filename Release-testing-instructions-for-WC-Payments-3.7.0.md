@@ -65,7 +65,7 @@ You need some disputes data to be shown in the table. To do so you can create a 
 4. Verify that the available data is sorted accordingly.
 
 
-# Add Currency Field to Disputes Export
+# Add currency field to Disputes export
 ### Expected outcome
 Dispute export CSV file has a column containing currency. 
 
