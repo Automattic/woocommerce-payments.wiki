@@ -64,6 +64,19 @@ You need some disputes data to be shown in the table. To do so you can create a 
 3. Click on any of sortable columns.
 4. Verify that the available data is sorted accordingly.
 
+
+# Add Currency Field to Disputes Export
+### Expected outcome
+Dispute export CSV file has a column containing currency. 
+
+#### Testing instructions
+**Prerequisites**
+You need some disputes data to be shown in the table. To do so you can create a number of orders in test mode and pay for them using one of [Stripes's testing cards](https://stripe.com/docs/testing#disputes) i.e: `4000000000000259`
+
+1. Go to `WP-ADMIN -> Payments -> Disputes`.
+2. Click the "Download" button.
+3. Verify that the downloaded CSV file contains the currency field. 
+
 # Introduce Safe Mode banner
 ### Expected outcome
 
