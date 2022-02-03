@@ -1,3 +1,43 @@
+# EPS gateway in UPE
+#### Expected outcome
+EPS gateway should be available in UPE to be enabled for stores in the list below, gateway fees are displayed and calculated correctly on checkout.
+
+#### Fee structure
+* United States: 1.8% + $0.30 with 1.5% international fee and 1% for currency conversion
+* Canada: 1.8% + C$0.30 with 1.5% international fee and 2% for currency conversion
+* UK: 1.6% + 20p
+* Australia: 1.8% + A$0.30 with 1.5% international fee and 2% for currency conversion
+* New Zealand: 1.8% + NZ$0.30 with 1.5% international fee and 2% for currency conversion
+* European countries (Ireland, France, Italy, Spain, Portugal, Germany, Austria, Netherlands, Belgium): 1.8% + €0.25
+* Poland: 1.8% + 1.00zl
+* Switzerland: 2.9% + CHF0.30
+* Singapore: 1.8% + S$0.50 with 1.5% international fee and 2% for currency conversion
+* Hong Kong: 1.8% +HK$2.35 with 1.5% international fee and 2% for currency conversion
+
+#### Testing instructions
+* Under dev tools the boxes for _Enable grouped settings_, _Enable UPE checkout_, and _Add UPE additional payment methods_ need to be checked.
+* If EUR is your default currency, navigate to WooCommerce > Settings > General and change the currency to USD.
+* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
+* Navigate to Payments > Settings.
+* Find _Payments accepted on checkout_, verify EPS is in the list, along with its icon.
+* Select EPS and click _Save changes_, verify that changes were saved.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, EPS should not appear.
+* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, EPS should appear.
+* Select EPS.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the Bancontact logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to Payments > Settings, then click the trash can icon to delete EPS. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify EPS is no longer in enabled the list of _Payment methods_.
+
 # BECS Direct Debit
 #### Expected Outcome
 BECS Direct Debit gateway should be available to be enabled for stores in Australia, gateway fees are displayed and calculated correctly on checkout.
