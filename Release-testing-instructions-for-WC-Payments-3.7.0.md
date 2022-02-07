@@ -219,3 +219,5 @@ Testing will require you to enable UPE first. Do this by using the "Enable the n
 * Saved SEPA - successful payment
 * Giropay - successful payment
 * Giropay - failed payment
+
+For a full sanity testing, it's a good idea to see if the remaining UPE methods are not breaking due with the new changes — Bancontact, iDEAL, Sofort, and Przelewy24.
