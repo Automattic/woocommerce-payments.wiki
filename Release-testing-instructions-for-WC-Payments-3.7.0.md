@@ -168,6 +168,17 @@ As an admin, take action:
 2. See the banner, and click either black buttons.
 3. **Verify: see a successful banner or an error message. [success](https://user-images.githubusercontent.com/10045087/150748657-6f18c5da-d943-43ed-98ca-992ccede4317.png) - [error](https://user-images.githubusercontent.com/68396823/151358884-06815672-40e7-4ff5-a1fd-6300476b37ae.png)**. Note: seeing an error is OK as we're using the IDC simulator.
 
+# Shortcode checkout
+### Expected outcome
+In the shortcode version of the checkout page, everything in the UI works well and the checkout flow works as expected.
+
+#### Testing instructions
+
+1. Go to wp-admin > Pages > Checkout. Add the `shortcode` block and use `[woocommerce_checkout]` as the shortcode.
+2. Go to `shop` and add some products to the cart.
+3. Go to the `checkout` page. Verify that everything on the checkout page looks and works perfectly.
+4. Place an order and make sure there is no error in the UI as well as in the whole order placement process.
+
 # Bumped tested up to versions for WC and WP
 #### Expected outcome
 All flows should work as intended till the newly supported versions of WooCommerce(`6.2.0-rc.1`) and WordPress(`5.9`)
