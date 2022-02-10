@@ -1,0 +1,1 @@
+Placeholder page for adding instructions for WCPay 3.8.0
