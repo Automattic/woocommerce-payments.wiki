@@ -64,3 +64,53 @@ There may be delay in reflecting the correct result but the delay time should no
 7. Make sure that "WooCommerce Payments" and "WooCommerce" are active.
 8. Upload and activate the testing zip file for this week.
 9. Expectation: `options.woocommerce_is_active` is switched to `true`.
+
+# Cache UPE intents for reuse
+
+When UPE is enabled, new payment or setup intents are created on each load of the Checkout page. This results in a high number of abandoned intents, potentially wasting network resources. This change fixes this behavior by caching the newly created intent in the session. Once cached, it is then reused in the next mounting of UPE. 
+
+#### Expected outcome
+
+Reloading the Checkout page does not lead to the creation of new intent.
+
+#### Testing instructions
+
+Testing will require you to enable UPE first. Do this by using the "Enable the new Stripe checkout experience" option on the Settings page. Update the store currency as per the payment methods you want to test. Eg. Giropay, iDEAL, etc. will require Euro as the store currency.
+
+##### Payment Intent
+
+* Create a new order in the front-end.
+* Open Network tab in browser's dev tools, and visit the Checkout page.
+* On this page, notice an XHR call to `create_payment_intent`.
+* Reload the page. No fresh XHR call to `create_payment_intent` should be observed.
+* Complete the payment. The cached intent should be removed. Verify this by visiting the Checkout page again and observing an XHR call to `create_payment_intent`.
+* Also check if the cached intent is removed when a payment fails. When any of the following is used, reloading the Checkout page should generate a fresh XHR call to `create_payment_intent`:
+  * a [credit card that is immediately declined](https://stripe.com/docs/testing#cards-responses)
+  * a [card that requires further authentication](https://stripe.com/docs/testing#regulatory-cards) and eventually the transaction fails
+  * a redirection payment method (e.g. Giropay, SEPA, iDEAL, Sofort, etc.) and eventually the transaction fails
+  * a saved payment method that fails
+
+**FYI:** The intent id retrieved from cache or received as a response from `create_payment_intent` is used only when a new payment method is used. Using saved cards (successfully) will create a new intent on the server, resulting in the UPE intent being abandoned.
+
+##### Setup Intent
+
+* Open Network tab in browser's dev tools, and visit My account → Payment methods → Add payment method.
+* On this page, notice an XHR call to `init_setup_intent`.
+* Reload the page. No fresh XHR call to `init_setup_intent` should be observed.
+* Add a new payment method.
+* The cached intent should be removed after successfully adding a new PM.
+* Go back to the "Add payment method" page. A fresh XHR call to `init_setup_intent` will confirm that the previously cached intent was removed.
+
+##### Example Scenarios
+
+* New card - successful payment
+* New card - declined
+* New card - authentication failed
+* Saved card - successful payment
+* Saved card - authentication failed
+* New SEPA - successful payment
+* Saved SEPA - successful payment
+* Giropay - successful payment
+* Giropay - failed payment
+
+For a full sanity testing, it's a good idea to see if the remaining UPE methods are not breaking due with the new changes — Bancontact, iDEAL, Sofort, and Przelewy24.
