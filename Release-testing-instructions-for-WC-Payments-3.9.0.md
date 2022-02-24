@@ -6,7 +6,7 @@ There is a `Preview a printed receipt` link under the `Receipt Details` tab of t
 
 #### Testing instructions
 
-1. Enable Card Readers in admin menu by following instructions in this PR
+1. Enable Card Readers in admin menu by following instructions in [this PR](https://github.com/Automattic/woocommerce-payments/pull/3410)
 2. Go to `Payments -> Card Readers -> Receipt details`
 3. Modify any of available settings. Note that logo is not available to be previewed yet.
 4. Click on Preview a printed receipt link
