@@ -114,3 +114,88 @@ Testing will require you to enable UPE first. Do this by using the "Enable the n
 * Giropay - failed payment
 
 For a full sanity testing, it's a good idea to see if the remaining UPE methods are not breaking due with the new changes — Bancontact, iDEAL, Sofort, and Przelewy24.
+
+# Changes to how order status and notes are set within the plugin
+
+There was an internal refactor that changed how the order statuses were changed and how notes were applied with those changes.
+
+#### Expected outcome
+
+Specific notes should be added to orders based upon how the order was moved to a certain status.
+
+#### Testing instructions
+
+_Successful order:_
+* Add item to cart and check out with test card.
+* View order in admin.
+* Order should be Processing or Completed, depending on if the product is virtual and downloadable.
+* Order should have 3 notes:
+  * _A payment of TOTAL was started using WooCommerce Payments (INTENT_ID)._ (Will not show if using a saved card.)
+  * _Order status changed from Pending payment to Processing._ 
+  * _A payment of TOTAL was successfully charged using WooCommerce Payments (CHARGE_ID)._ Total is the order total, and Charge_Id will be a link to the transaction details page.
+
+_Failed order:_
+* Add item to cart and check out with `4000000000000002` as your test card.
+* Order will fail.
+* View order in admin.
+* Order should be in Failed status.
+* Order should have 3 notes:
+  *  _A payment of TOTAL was started using WooCommerce Payments (INTENT_ID)._
+  * _Order status changed from Pending payment to Failed._ 
+  * _A payment of TOTAL failed using WooCommerce Payments (INTENT_ID)._ Total is the order total, and Intent_Id will be a link to the transaction details page.
+
+_Pending order:_
+* Go to Payments > Settings and enable Bancontact as a payment method.
+* Add item to cart and go to checkout page.
+* Update your currency to Euro via MC widget.
+* Select _Use a new payment method_, and then select Bancontact.
+* Click _Place order_, but do not complete the order on the next page.
+* View order in admin.
+* Order should be in Pending payment status.
+* Order should have 1 note:
+  * _A payment of TOTAL was started using WooCommerce Payments (INTENT_ID)._
+
+_On-hold order:_
+* Go to Payments > Settings and then the _Transactions and deposits_ section.
+* Enable the _Issue an authorization on checkout, and capture later_ setting.
+* Add item to cart and check out with test card.
+* View order in admin.
+* Order should be in On Hold status.
+* Order should have 3 notes:
+  *  _A payment of TOTAL was started using WooCommerce Payments (INTENT_ID)._
+  * _Order status changed from Pending payment to On hold._ 
+  * _A payment of TOTAL was authorized using WooCommerce Payments (INTENT_ID)._ Total is the order total, and Intent_Id will be a link to the transaction details page.
+
+_Capture authorized payment:_
+* Using previous order, go to _Order actions_ at the top right of the order in the admin.
+* Choose _Capture charge_ and either click the right arrow or _Update_.
+* Order should be Processing or Completed, depending on if the product is virtual and downloadable.
+* Order should have 2 new notes:
+  * _Order status changed from On hold to Processing._ 
+  * _A payment of TOTAL was successfully charged using WooCommerce Payments (CHARGE_ID)._ Total is the order total, and Charge_Id will be a link to the transaction details page.
+
+_Cancel authorized payment:_
+* Add item to cart and check out with test card.
+* View order in admin.
+* Order should be in On Hold status.
+* Choose _Cancel authorization_ and either click the right arrow or _Update_.
+* Order should be in Cancelled status.
+* Order should have 2 notes:
+  * _Order status changed from On hold to Cancelled._ 
+  * _Payment authorization was successfully cancelled._
+
+_Capture authorization failure:_
+* Enable below snippet in your store, either through theme or Code Snippets.
+* Add item to cart and check out with test card.
+* View order in admin.
+* Order should be in On Hold status.
+* Choose _Capture charge_ and either click the right arrow or _Update_.
+* Order should remain in On hold status.
+* Order should have 1 new note:
+  * _A capture of TOTAL failed to complete using WooCommerce Payments (false_id). Error: No such payment_intent: 'false_id'_
+
+```
+add_filter( 'woocommerce_order_get_transaction_id', function() {
+	return 'false_id';
+});
+```
