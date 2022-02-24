@@ -199,3 +199,18 @@ add_filter( 'woocommerce_order_get_transaction_id', function() {
 	return 'false_id';
 });
 ```
+
+# Fix report emailed for deposit transactions
+
+There was a bug that would send all transactions whenever an email download was sent in regards to transactions related to deposits.
+
+#### Expected outcome
+
+The file in the email should only include transactions related to the selected deposit.
+
+#### Testing instructions
+
+* Go to Payments > Deposits and choose a deposit that has more than one transaction. This can be a pending/estimated deposit.
+* After the page loads, add `&per_page=1` to the url in the address bar and hit return/enter.
+* There should now be one transaction showing per page, and now you can click the _Download_ button at the top right of the list to trigger the email download.
+* You should receive an email with a csv file with the transactions related to the deposit that was chosen.
