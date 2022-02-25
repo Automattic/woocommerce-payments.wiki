@@ -108,7 +108,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 - Follow the [manual plugin installation steps](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation-and-setup) listed for the single site flow.
 
 
-#### Checkout with normal credit card
+#### Checkout with a normal credit card
 - Follow the [checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card) listed for the single site flow.
 
 ## Onboard via WooCommerce setup wizard
