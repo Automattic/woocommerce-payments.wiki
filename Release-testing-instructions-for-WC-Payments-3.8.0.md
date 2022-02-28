@@ -214,3 +214,68 @@ The file in the email should only include transactions related to the selected d
 * After the page loads, add `&per_page=1` to the url in the address bar and hit return/enter.
 * There should now be one transaction showing per page, and now you can click the _Download_ button at the top right of the list to trigger the email download.
 * You should receive an email with a csv file with the transactions related to the deposit that was chosen.
+
+# Capital testing instructions
+
+Some context first, Stripe lends you money (advance amount), with a price of a fee (fee amount), that you should pay in 18 months, and it has 60 day terms that you should pay it back. The minimum payment that you should pay back in 60 days is `(advance amount + fee amount) / 9` and even you reach the paydown amount in the middle of the 60 day period, Stripe continues to charge the payback until the loan is fully paid back. If you don't reach the minimum, Stripe calls you to find solutions. More information can be found at https://stripe.com/docs/capital/faqs.
+
+To test this feature, you need to request a loan offer for your connected Stripe account from @sigma-team. The UI won't have anything different, unless you get an active loan. Please include your stripe account ID `acct_xxx` when requesting the loan offer, this way it'll be faster to process. When you have an active loan offer, you won't get another one, the one needs to be expired, or fully paid off when requesting a new one. 
+
+You can request to change the parameters of a loan offer like below from the team: 
+
+Advance Amount: 1000 USD (The money you'll see in your balance after your loan offer application is approved)
+Fee Amount: 100 USD (The money you agreed to pay extra when paying back the loan, like an interest rate)
+Withhold rate: 15% (When you sell something, this percent of the total sale will be cut for the loan paydown)
+
+## Testing e-mail features
+1. When a loan is created, check if you've received the initial loan offer email. 
+2. When you click the "View your offer" button, you should be redirected to Stripe's loan application form via your store website.
+   1. Check if when you're already logged in, you directly go to the Capital application page.
+   2. Check if when you're not logged in, you first see the login form, and with the correct credentials, you are redirected to the Capital application page.
+3. When you click the "Unsubscribe" link on the e-mail, you get a confirmation message. 
+   1. When you request another offer from @sigma-team after you unsubscribed, check you're not getting any emails.
+   2. You can ask for subscribing back to Capital e-mails by pinging @sigma-team with the request.
+4. Check if the loan you asked from @sigma-team matches the content on the e-mail.
+5. Check if the email contains the statement indicating WCPay 3.8.0 is the required minimum WCPay version to apply for a loan.
+6. Check if the design matches with the below screenshot and it doesn't contain any typo.
+
+## Testing payouts
+1. Click "View your offer" button on the email and on the redirected page, fill out the form. 
+2. Note the amount that you are offered, the fee you will pay when the loan is accepted, and the withhold rate on the application summary page (where you check 3-4 checkboxes on the application).
+3. Ask @sigma-team to approve your loan offer and pay out the amount. 
+4. When it is approved, you'll get an e-mail from Stripe, saying that your loan is approved and paid out. 
+5. After you receive that e-mail, go to **WP-Admin > Payments > Overview** screen and you should see the loan summary card and an inbox note telling your loan is approved.
+6. The `View transactions` link on the loan summary card should send you to the **Payments > Transactions** page, with the active loan added as an advanced filter.
+7. The `View all loans` button on the summary card should send you to the **Payments > Capital** page.
+8. The `View loan details` button on the inbox note should send you to the **Payments > Capital** page.
+9. Check the loan summary box, if it contains the right values that you've applied for.
+10. Check the inbox note if it contains the right amount that you've applied for. 
+11. Go to your Payments > Transactions screen, and you should see the `Loan dispersement` item in your transactions list. The row should not be clickable, since it doesn't contain any details.
+12. If the paydown transaction row isn't there, check back after 5 minutes from the time the loan got approved.
+
+## Testing pay downs
+1. Go to your store and sell some items.
+2. After the payment, go to WP Admin > Payments > Transactions screen. 
+3. You should be able to see the charge row related to that order. 
+4. And also you should see a paydown transaction titled `Loan repayment` having the same order ID with the related charge (Like the payout transaction, it may have a 5 minute delay)
+5. The row should be clickable, and it'll take you to the main transaction screen. 
+6. It should show the loan paydown amount on the transaction details overview box above the transaction timeline
+7. It should display the paydown item as a timeline item in the timeline, saying "XXX $ will be subtracted from a future deposit" if the deposit date is unknown (manual deposits), or the next deposit date if its automatic.
+8. Check the loan summary box in Payments > Overview screen if it reflects the repayments you've made.
+
+## Testing Capital page
+1. The `Payments > Capital` page should be hidden by default, will get visible once you have an active loan, or previously had one.
+2. The page should show a similar overview box for the active loan on top. The `View transactions` link should redirect you to the **Payments > Transactions** page with the active loan filtered.
+3. Check the displayed amounts if they present the correct current status.
+4. The page should also list all the loans you have/had until now, check if they show the correct values and are exportable.
+
+## Testing transaction page filters
+1. After you have an active loan, or had at least one fully paid loan, go to the transaction screen.
+2. On the filters above, there should be two loan related type filters, "Loan repayment", and "Loan dispersement", when you select one of those, the related transactions should be filtered.
+3. There's a new "Loan" named advanced filter, it should display all the loan related repayment and dispersement transactions of a specific loan. And it should show `| Active` after the active loan, and `| Paid in full` on the past fully paid loans. No expired, canceled, or rejected loan offers should be displayed.
+
+## Testing loan completion
+1. You can request from @sigma-team to fully pay down your "active and paid out loan". Or you can create dummy sales that its withhold amount covers the entire loan debt. 
+2. After your loan is fully paid down, you should get an email from Stripe confirming that the loan is fully paid down. 
+3. And after you receive that message, the loan summary box and the inbox note should disappear from the Payments > Overview screen.
+4. Check if the transaction screen loan filter option for the current loan has changed the suffix from `| Active` to `| Paid in full`
