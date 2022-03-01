@@ -246,7 +246,6 @@ Withhold rate: 15% (When you sell something, this percent of the total sale will
 4. When it is approved, you'll get an e-mail from Stripe, saying that your loan is approved and paid out. 
 5. After you receive that e-mail, go to **WP-Admin > Payments > Overview** screen and you should see the loan summary card and an inbox note telling your loan is approved.
 6. The `View transactions` link on the loan summary card should send you to the **Payments > Transactions** page, with the active loan added as an advanced filter.
-7. The `View all loans` button on the summary card should send you to the **Payments > Capital** page.
 8. The `View loan details` button on the inbox note should send you to the **Payments > Capital** page.
 9. Check the loan summary box, if it contains the right values that you've applied for.
 10. Check the inbox note if it contains the right amount that you've applied for. 
