@@ -24,7 +24,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [UPE - Sofort Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#sofort-checkout) 
 * [UPE - Toggle terms when saving payment methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#toggle-terms-when-saving-payment-methods)
 * [UPE - Checkout with blocks](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-blocks)
-* [UPE - SEPA Direct Debit](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#sepa-direct-debit)
 * [UPE - Bancontact method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#bancontact-upe-method)
 * [UPE - P24 method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#p24-upe-method)
 * [UPE - iDeal method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#ideal-upe-method)
@@ -362,48 +361,6 @@ Testing instructions
 4. Provide complete and accurate credit card fields and checkout.
 5. Confirm order complete page is shown.
 6. In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully. Under transactions, confirm that the transaction details are recorded successfully. 
-
-## SEPA Direct Debit
-**Expected Outcome**
-SEPA Direct Debit gateway should be available to be enabled for stores in supported countries, gateway fees are displayed and calculated correctly on checkout.
-
-**SEPA Direct Debit supported countries & fee structure**
-
-| Country | Currency | Base Fee |
-|:---|:---:|:---|
-| United States | United States (US) dollar ($) | 0.8% + 30¢ capped at $6 USD <br> +1.5% for transactions paid using an international payment method <br> +1% for conversion of currencies other than USD |
-| Ireland | Euro | 0.8% + €0.25 capped at €5.00 |
-| Austria | Euro | €0.35 |
-
-#### Testing instructions
-* The testing instructions should be followed with each country on the table above by on-boarding new WCPay accounts
-* If SEPA Debit is not displayed on checkout, reach out to us and we'll enable SEPA for your test accounts
-
------
-
-1. Setup a new JN site with WooCommerce, WooCommerce Payments & WooCommerce Payments Dev Tools
-2. Proceed with on-boarding WooCommerce Payments with each country on the table above and change the default store currency according to the country you're on-boarding
-3. Go to `WP-ADMIN -> Payments -> Settings -> Payments accepted on checkout -> Add payment method` and confirm that `SEPA Direct Debit` is displayed and the fees match the country you've on-boarded. [Screenshot](https://user-images.githubusercontent.com/1161872/138738675-39f16170-a15b-4e92-bdb3-3d9bab011821.png) for reference
-4. Choose `SEPA Direct Debit`, click `Add selected` & save the changes
-5. Change store currency to `Euro` under `WP-ADMIN -> WooCommerce -> Settings -> General` to enable SEPA on checkout
-6. Create 2 simple products with a low & high price to test SEPA capped fees. e.g. €2 & €1000
-7. Add the low cost (€2) product to cart
-8. Checkout with `SEPA Debit` with Test IBAN's from [Stripe](https://stripe.com/docs/payments/sepa-debit/accept-a-payment#test-integration). Make sure to check the checkbox `Save payment information to my account for future purchases.` to test saved payment methods
-10. Confirm that the checkout works as expected
-11. Go to `WP-ADMIN -> Payments -> Transactions`, click on the latest transaction & confirm that Base fee is not capped and international payment fees and currency conversion fees are charged if applicable. Check references section for sample screenshots
-12. Add the higher cost (€1000) product to cart & checkout
-13. Go to `WP-ADMIN -> Payments -> Transactions`, click on the latest transaction & confirm that Base fee is capped and international payment fees and currency conversion fees are charged if applicable. Check references section for sample screenshots
-14. Make sure that you can purchase another product using the saved SEPA account
-15. Go to `My Account > Payment Methods`, and remove the saved SEPA account
-16. Go to `My Account > Payment Methods > Add New`, and add a SEPA account
-17. Make sure you can make a purchase with the newly added SEPA account
-
-#### References
-* SEPA Transaction with fixed base fee - [Screenshot](https://user-images.githubusercontent.com/1161872/138818208-43ee0698-6f3f-4e77-bdd7-7d96ff0b9dbc.png)
-* SEPA Transaction without base fee capping - [Screenshot](https://user-images.githubusercontent.com/1161872/138817376-7d01fe4f-4fc4-4551-920f-988f56a5f1f6.png)
-* SEPA Transaction with base fee capping - [Screenshot](https://user-images.githubusercontent.com/1161872/138817607-c3b4cd7c-1f36-4aad-b2e0-7eb5e6b66799.png)
-* SEPA Transaction (base fee uncapped) with international payment fee & currency conversion fee - [Screenshot](https://user-images.githubusercontent.com/1161872/138815991-6c1d97da-fb52-4fbc-998c-bf5827c9a85a.png)
-* SEPA Transaction (base fee capped) with international payment fee & currency conversion fee - [Screenshot](https://user-images.githubusercontent.com/1161872/138815553-ddceb107-3c5d-487b-b2d7-a1078c2fa257.png)
 
 ## Bancontact UPE method
 
