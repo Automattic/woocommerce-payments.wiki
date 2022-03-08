@@ -28,3 +28,19 @@ Once a connected account is created, then there is a multi currency inbox note.
 3. Acknowledge that there is NOT a multi currency note in the inbox
 4. Set up your WCPay account
 5. Acknowledge that there is now a multi currency note in the inbox
+
+# Send transaction download emails to the admin requesting them.
+
+#### Expected outcome
+
+When choosing to download transactions and the list needs to be emailed, the email address used to send the link to will be the email address of the current logged in admin.
+
+#### Testing instructions
+
+1. Go to Payments > Transactions.
+1. After the page loads, if you have enough transactions to have a page 2, you're good. Else add `&per_page=1` to the url in the address bar and hit return/enter.
+1. You can now click the _Download_ button at the top right of the list to trigger the email download.
+1. A snackbar notification should show in the lower left corner with the email address of the user that requested the download.
+1. Check your email to confirm the email was received.
+1. Create a new user with the Administrator role.
+1. Complete steps 1-5 with the new user.
