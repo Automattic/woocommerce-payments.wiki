@@ -53,7 +53,7 @@ The plugin will fetch failed webhook events in case WCPay server can not send th
 
 #### Testing instructions
 
-Test the simple case. 
+Test the simple case (as the server change has not been merged yet).
 
 1. Go to your-site.com/wp-admin/tools.php?page=action-scheduler&status=pending
 2. Look for `wcpay_webhook_fetch_events`, and run it.
