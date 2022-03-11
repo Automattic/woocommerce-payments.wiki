@@ -44,3 +44,17 @@ When choosing to download transactions and the list needs to be emailed, the ema
 1. Check your email to confirm the email was received.
 1. Create a new user with the Administrator role.
 1. Complete steps 1-5 with the new user.
+
+# Webhook Reliability: Fetch failed events. 
+
+#### Expected outcome
+
+The plugin will fetch failed webhook events in case WCPay server can not send these events to the site properly (due to Jetpack IDC error, or simply an unexpected error when processing webhook by the plugin.
+
+#### Testing instructions
+
+Test the simple case. 
+
+1. Go to your-site.com/wp-admin/tools.php?page=action-scheduler&status=pending
+2. Look for `wcpay_webhook_fetch_events`, and run it.
+3. Expectation: this event runs without any error. 
