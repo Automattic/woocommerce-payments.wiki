@@ -58,3 +58,19 @@ Test the simple case (as the server change has not been merged yet).
 1. Go to your-site.com/wp-admin/tools.php?page=action-scheduler&status=pending
 2. Look for `wcpay_webhook_fetch_events`, and run it.
 3. Expectation: this event runs without any error. 
+
+# Shortened customer bank statement is in the settings.
+
+#### Expected outcome
+
+There's a new setting in the WooCommerce Payments settings page, which should only be visible if it's enabled through a new checkbox.
+
+#### Testing instructions
+
+1. Go to the WooCommerce Payments settings.
+2. You should see a new unticked checkbox `Add customer order number to the bank statement` below the regular bank statement.
+3. Tick it and the `Shortened customer bank statement` field should appear.
+4. Type in something and save.
+5. Play with some values in the `Shortened customer bank statement` field. Validation should work the same way as for the regular bank statement, except for the field max length, that is 10.
+6. Untick `Add customer order number to the bank statement` and `Shortened customer bank statement` field should disappear.
+7. `Full bank statement` should work as usual.
