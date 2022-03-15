@@ -74,3 +74,19 @@ There's a new setting in the WooCommerce Payments settings page, which should on
 5. Play with some values in the `Shortened customer bank statement` field. Validation should work the same way as for the regular bank statement, except for the field max length, that is 10.
 6. Untick `Add customer order number to the bank statement` and `Shortened customer bank statement` field should disappear.
 7. `Full bank statement` should work as usual.
+
+# Fix for failed order updated when multiple orders submitted in UPE 
+
+#### Expected outcome
+
+Using UPE, when an order fails and the order is resubmitted with a change that causes WooCommerce to generate a new order id, we have 2 orders with the same payment intent. When the payment is successful, it should correctly update the latest successful order and not the older failed order.
+
+#### Testing instructions
+
+- As a merchant, make sure you have UPE enabled and card checkbox is on.
+- As a merchant, create coupon with 1 limit usage.
+- As a shopper, buy some products, add to the cart and go to checkout.
+- Enter coupon into the input and use 4000000000009995 that should fail with insufficient funds.
+- After that, enter a valid card and do successful checkout. (coupon will get removed and order total will change)
+- As a merchant, check the Orders page in the admin dashboard, the older failed order should still be failed and the newer order should be updated with the successful payment state.
+
