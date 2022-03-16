@@ -90,3 +90,17 @@ Using UPE, when an order fails and the order is resubmitted with a change that c
 - After that, enter a valid card and do successful checkout. (coupon will get removed and order total will change)
 - As a merchant, check the Orders page in the admin dashboard, the older failed order should still be failed and the newer order should be updated with the successful payment state.
 
+# Fix Printed receipt endpoint throws error when called from Jetpack API
+
+#### Expected outcome
+
+No 500 error thrown when the endpoint is called from Jetpack API,
+
+#### Testing instructions
+
+1. Be sure that you have at least one IPP payment available in your test store. Follow instructions [in this PR](https://github.com/Automattic/woocommerce-payments/pull/3433) to learn how to do it.
+2. Make a GET request to `payment/readers/receipts/<payment_intent_id>` through Jetpack API i.e. where payment_intent_id is the one you created in previous step. Please find [here](https://github.com/Automattic/woocommerce-payments/pull/pdjVC1-o4-p2) instructions to use WP.COM API developer console to do it.
+3. Check that there are no errors in the response.
+4. Check that the printed receipt HTML is present in the json response. Please refer to the [issue](https://github.com/Automattic/woocommerce-payments/issues/3900) for more details
+
+
