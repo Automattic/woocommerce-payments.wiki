@@ -2,7 +2,7 @@
 |-----------|--------------------|----------------------------------------------------------------------------------|----------------------|
 | Merchant  | Onboarding         | Onboard via WooCommerce setup wizard                                             | :white_check_mark:   |
 | Merchant  | Admin              | Check pages: Overview, Deposits, Transactions, Disputes, Settings.               | :white_check_mark:   |
-| Merchant  | Admin              | Execute manual subscription renewal.                                             | :white_check_mark:   |
+| Merchant  | Admin              | [Execute manual subscription renewal](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-manually).                                             | :white_check_mark:   |
 | Shopper   | Checkout           | Checkout on classic checkout.                                                    | :white_check_mark:   |
 | Shopper   | Checkout           | Checkout on block checkout.                                                      | :white_check_mark:   |
 | Shopper   | Checkout           | Checkout with UPE on classic checkout.                                           | :white_check_mark:   |
