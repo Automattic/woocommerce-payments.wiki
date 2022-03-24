@@ -746,7 +746,7 @@ After completing steps from 'Set default payment method' change payment method a
 To test this. You'll need [Subscriptions Pro](https://woocommerce.com/products/woocommerce-subscriptions/)
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
-3. Enable 'Accept Manual Renewals', ' Turn off Automatic Payments ' and click 'Save changes' button on page bottom.
+3. Enable 'Accept Manual Renewals', enable 'Accept Early Renewal Payments' and ' Turn off Automatic Payments ' and click 'Save changes' button on page bottom.
 4. As a Shopper add the subscription product to the cart and complete checkout.
 5. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
 6. Ensure 'Payment' states 'Via Manual Renewal'.
