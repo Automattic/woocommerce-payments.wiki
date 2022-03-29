@@ -4,3 +4,4 @@ Welcome to the woocommerce-payments wiki!
 * [Critical flows](https://github.com/Automattic/woocommerce-payments/wiki/Critical-flows)
 * [Release specific testing instructions](https://github.com/Automattic/woocommerce-payments/wiki/Release-testing-instructions)
 * [Release Smoke Test](https://github.com/Automattic/woocommerce-payments/wiki/Release-Smoke-Test)
+* [Testing Instructions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows)
