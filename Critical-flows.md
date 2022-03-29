@@ -70,6 +70,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper   | WooCommerce Blocks | ~Purchaser free trial subscription~        | --                   |
 | Shopper   | WooCommerce Blocks | ~Purchase multiple subscriptions~          | --                   |
 | Merchant   | Multi-currency | Set up | :white_check_mark:   |
+| Merchant   | Multi-currency | Edit | :white_check_mark:     |
 | Merchant   | Multi-currency | Add widget | :white_check_mark:   |
 | Merchant   | Multi-currency | Onboarding | :white_check_mark:   |
 | Merchant   | Multi-currency | Block Widget for Currency Switcher | :white_check_mark:   |
