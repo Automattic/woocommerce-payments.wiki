@@ -82,6 +82,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ### Multi-currency: Merchant
 
 * [Multi-currency: Set up](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-set-up)
+* [Multi-currency: Edit](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-edit)
 * [Multi-currency: Add widget](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-set-up)
 * [Multi-currency: Onboarding](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-onboarding)
 * [Multi-currency: Block Widget for Currency Switcher](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-block-widget-for-currency-switcher)
@@ -850,6 +851,12 @@ Repeat the instructions, but use the saved 3DS test card instead.
 1. Verify that currency code isn’t being duplicated in the modal and in the list.
 1. Click the bin icon to the right of Danish Krone. Verify that Danish Krone gets removed from the list of enabled currencies.
 1. Make sure there is no way to edit/delete the default currency.
+
+## Multi-currency: Edit
+1. As a Merchant go to WooCommerce > Settings > Multi-Currency, and then click manage for one of the currencies
+1. Change any setting
+1. Save
+1. You should see no error or blank page in this process
 
 ## Multi-currency: Add widget 
 
