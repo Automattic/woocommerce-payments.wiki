@@ -853,7 +853,7 @@ Repeat the instructions, but use the saved 3DS test card instead.
 1. Make sure there is no way to edit/delete the default currency.
 
 ## Multi-currency: Edit
-1. As a Merchant go to WooCommerce > Settings > Multi-Currency, and then click manage for one of the currencies
+1. As a Merchant go to WooCommerce > Settings > Multi-Currency, and then click manage for one of the currencies (You may need to add more than one currency to see manage)
 1. Change any setting
 1. Save
 1. You should see no error or blank page in this process
