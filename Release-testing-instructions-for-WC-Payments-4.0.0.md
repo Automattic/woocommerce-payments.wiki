@@ -2,7 +2,7 @@
 
 #### Expected outcome
 
-We currently collect level 3 data for payments captured via terminal (in-person payments). This is no longer required. This change aims to exclude level 3 data while capturing a terminal payment.
+We currently collect level 3 data for payments captured via terminal (in-person payments). This is no longer required. This change aims to exclude level 3 data while capturing a terminal payment (capture later payment being unaffected).
 
 #### Testing instructions
 
