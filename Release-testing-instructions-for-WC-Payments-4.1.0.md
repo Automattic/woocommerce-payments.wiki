@@ -20,3 +20,81 @@ In admin panel, `WooCommerce Payments -> Express checkout` we need to add an opt
 * the order should be completed without errors
 
 Note: The link payment method type only supports USD currency.
+
+## VAT invoices for processing fees
+
+Some merchants need an invoice for the processing fees we charge them for using our platform, even if we don’t collect taxes on them. Stripe doesn’t offer these invoices for express accounts, so we want to enable merchants to download such invoices without our manual intervention. 
+
+To do so, we have added a new Documents page in WooCommerce Payments — which allows merchants to be notified of and access platform-generated documents —, and the actual VAT invoices — which include the merchant's tax-related data, and the fee data based on the transactions they processed.
+
+Both of these features are only enabled for merchants from Switzerland, Austria, Belgium, Switzerland, Germany, Spain, France, the UK, Ireland, Italy, Netherlands, Poland, and Portugal.
+
+### Testing instructions
+
+Before running the tests outlined here:
+1. Make sure you are using an account from one of the countries listed above
+1. Reach out to @shendz and request an invoice to be created for your account. Please include your Stripe account ID in the request
+
+#### Documents page
+
+1. Check that a new "Documents" link is available under the "Payments" menu
+    1. If using an account from a country other than the listed above, make sure the menu is not displayed and switch to an account from a supported country
+1. Click on that link and make sure the Documents page is loaded
+    1. If your invoice hasn't been created yet, you should see a "No data to display" notice
+    1. If your invoice has already been created, you should see it listed in this page
+        1. Check that its type is "VAT Invoice" and its description is "VAT invoice for May 1, 2022 to May 31, 2022"
+1. Select the "Advanced filters" option under the "Show" dropdown
+1. Make sure the "Date" and "Type" filters are working correctly
+
+#### Providing VAT details and downloading an invoice
+
+1. Once your invoice is created, go to the "Documents" page
+1. Click on the "Download" link next to the invoice
+1. Make sure a "VAT details" modal opens up with a form
+1. Click on the "I’m registered for a VAT number" checkbox and check that a new input shows up with the country prefix already filled
+1. Provide an invalid VAT number, like 1234567890, and click on "Continue"
+1. Make sure the "The provided VAT number failed validation" error message is displayed
+1. Update the VAT number to a valid one and click on "Continue"
+    1. Here's some valid VAT numbers for some countries:
+        1. GB: 177596254 (VIRGIN GALACTIC LTD)
+        1. IE: 6388047V (GOOGLE IRELAND LIMITED)
+        1. CH: 116.281.710 MWST (Groupe TVA, Nestlé S.A.)
+1. Check that the first step of the form was completed, and the second step has "Business name" and "Address" pre-filled with the information from the VAT number provided
+    1. Some countries, like Switzerland, do not provide the company name and address as part of the VAT check. In such cases the fields on the second step should be blank
+1. Provide a "Business name" and "Address" and click on "Confirm"
+    1. If the form had some pre-filled values, feel free to edit or keep them
+    1. Once this form is submitted, all invoices will be generated with the values provided here. It's not possible to resubmit the VAT details for an account
+1. Make sure the modal closes after the form is submitted, and a new tab opens with the invoice
+1. Check that the invoice tab automatically opens the print dialog
+1. Save the invoice as PDF and check that it matches the example below
+    1. Depending on the browser, the invoice may have a header or footer, which can usually be disabled on the print dialog before saving the file
+    1. If no transactions have been processed for your account, you should see a "No transactions were processed during this period" message in the invoice instead of the values in the example
+    1. If transactions have been settled in multiple currencies, the invoice should list one line item and total per currency
+    1. Make sure that the information provided in the "VAT details" form is used in the invoice under "Provided to"
+
+<details>
+ <summary>Example invoice</summary>
+ <img width="901" alt="example-invoice" src="https://user-images.githubusercontent.com/7714042/165765406-4690d178-e113-4bfc-8670-cb2b92e7d7d0.png">
+</details>
+
+#### Stored VAT details
+
+1. After going through the previous steps, close the invoice tab
+1. Click on the "Download" button for the invoice and make sure it opens without asking for the VAT details
+1. Close the invoice tab again, and refresh the "Documents" page
+1. Click on the "Download" button for the invoice and make sure it opens without asking for the VAT details
+
+#### Invoice notification
+
+1. Once your invoice has been created, you should receive an email notifying you about it
+1. Open that email and check that it matches the template and copy provided below
+1. Click on the "Documents dashboard" link from the email and make sure it takes you to the "Document" page
+1. Click on the "View report" button and make sure the invoice is generated
+1. Click on the "unsubscribe from future notifications about VAT Invoice documents" link and make sure you've been unsubscribed successfully
+1. After unsubscribing, ask @shendz to create another invoice for your account and make sure you receive no emails about it
+1. Check that the new invoice shows up in the "Documents" page
+
+<details>
+ <summary>Example notification</summary>
+ <img width="1105" alt="example-email" src="https://user-images.githubusercontent.com/7714042/165766210-b5590b80-0829-4041-aded-4cec5a25070b.png">
+</details>
