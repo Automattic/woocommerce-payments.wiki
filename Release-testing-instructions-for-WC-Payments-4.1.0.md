@@ -30,7 +30,7 @@ Some merchants need an invoice for the processing fees we charge them for using 
 
 To do so, we have added a new Documents page in WooCommerce Payments — which allows merchants to be notified of and access platform-generated documents —, and the actual VAT invoices — which include the merchant's tax-related data, and the fee data based on the transactions they processed.
 
-Both of these features are only enabled for merchants from Switzerland, Austria, Belgium, Switzerland, Germany, Spain, France, the UK, Ireland, Italy, Netherlands, Poland, and Portugal.
+Both of these features are only enabled for merchants from Austria, Belgium, Switzerland, Germany, Spain, France, the UK, Ireland, Italy, Netherlands, Poland, and Portugal.
 
 ### Testing instructions
 
