@@ -18,6 +18,9 @@ In admin panel, `WooCommerce Payments -> Express checkout` we need to add an opt
 * a pop-up should be shown to type the pin ( 0 0 0 0 0 0 for tests )
 * all checkout billing fields should be completed
 * the order should be completed without errors
+* check transaction list and transaction details page. The Link icon should be displayed as payment method.
+![](https://user-images.githubusercontent.com/12542046/163197046-84cc7b1f-69d5-441b-afb7-2a17afe92af0.png)
+
 
 Note: The link payment method type only supports USD currency.
 
