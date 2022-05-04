@@ -1,6 +1,6 @@
 ## Test Stripe Link payment method
 
-A new payment method ( [Stripe Link](https://stripe.com/docs/payments/link/accept-a-payment) ) is added. 
+A new payment method ( [Stripe Link](https://stripe.com/docs/payments/link/accept-a-payment), this link might not be available for everyone but it's not necessary to follow the testing instructions below ) is added. 
 
 In admin panel, `WooCommerce Payments -> Express checkout` we need to add an option to enable Stripe Link Payment method.
 
@@ -9,6 +9,7 @@ In admin panel, `WooCommerce Payments -> Express checkout` we need to add an opt
 **Testing instructions**
 
 * go to `WooCommerce Payments`
+* If `Enable the new WooCommerce Payments checkout experience` and `Enable in your store` button shows on, enable one of the additional payment method.
 * check Credit card payment method -> Link payment method should be shown under express checkout section
 * uncheck Credit card payment method -> Link payment method should NOT be shown under express checkout section
 * enable Link payment method
