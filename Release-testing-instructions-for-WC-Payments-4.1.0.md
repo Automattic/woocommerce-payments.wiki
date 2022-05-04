@@ -62,6 +62,7 @@ Before running the tests outlined here:
         1. GB: 177596254 (VIRGIN GALACTIC LTD)
         1. IE: 6388047V (GOOGLE IRELAND LIMITED)
         1. CH: 116.281.710 MWST (Groupe TVA, Nestlé S.A.)
+        1. FR: 92542014428 (SAS NESTLE FRANCE)
 1. Check that the first step of the form was completed, and the second step has "Business name" and "Address" pre-filled with the information from the VAT number provided
     1. Some countries, like Switzerland, do not provide the company name and address as part of the VAT check. In such cases the fields on the second step should be blank
 1. Provide a "Business name" and "Address" and click on "Confirm"
