@@ -83,9 +83,9 @@ Before running the tests outlined here:
 #### Stored VAT details
 
 1. After going through the previous steps, close the invoice tab
-1. Click on the "Download" button for the invoice and make sure it opens without asking for the VAT details
-1. Close the invoice tab again, and refresh the "Documents" page
-1. Click on the "Download" button for the invoice and make sure it opens without asking for the VAT details
+2. Click on the "Download" button for the invoice and make sure it opens without asking for the VAT details
+3. Close the invoice tab again, and refresh the "Documents" page
+4. Click on the "Download" button for the invoice and make sure it opens without asking for the VAT details
 
 #### Invoice notification
 
@@ -100,4 +100,51 @@ Before running the tests outlined here:
 <details>
  <summary>Example notification</summary>
  <img width="1105" alt="example-email" src="https://user-images.githubusercontent.com/7714042/165766210-b5590b80-0829-4041-aded-4cec5a25070b.png">
+</details>
+
+***
+
+## Test UPE payment form appearance on Classic & WC Blocks checkout
+
+### On Classic Checkout
+
+1. Enable UPE checkout using Dev Tools.
+2. Add any product to cart and go to Classic Checkout.
+3. Confirm that fonts & input element styles on the checkout page matches the UPE payment form. (Refer screenshots section below)
+4. Try changing the theme to a different one and confirm that the new styles are added to the UPE payment form. (Refer screenshots section below)
+
+### On WC Blocks Checkout**
+
+1. Enable UPE checkout using Dev Tools.
+2. Install `WooCommerce Blocks` and setup a page for Block Checkout. 
+3. Add any product to cart and go to Block Checkout.
+4. Confirm that fonts & input element styles on the block checkout page matches the UPE payment form. (Refer screenshots section below)
+5. Try changing the theme to a different one and confirm that the new styles are added to the block checkout UPE payment form. (Refer screenshots section below)
+
+
+<details>
+ <summary>Screenshots</summary>
+
+ ### On Storefront theme:
+
+ ![Storefront - Classic Checkout](https://camo.githubusercontent.com/1e74a8d16ad0aedf895db0c7cde458297e31a119968fc40e8411db8ebab682dd/68747470733a2f2f63646e2d7374642e64726f706c722e6e65742f66696c65732f6163635f313130343230362f777a31355547)
+
+ ![Storefront - Blocks Checkout](https://camo.githubusercontent.com/a1c31833aee6292cd44c48342590e9639f4bf5d66c97483da4aefaf9ccc86e41/68747470733a2f2f63646e2d7374642e64726f706c722e6e65742f66696c65732f6163635f313130343230362f4d55336b7444)
+
+ ***
+
+ ### On Twenty Twenty-One theme:
+
+ ![Twenty Twenty-One - Classic Checkout](https://camo.githubusercontent.com/af13af159911c5c0404496d21e3e4281b2fdeb7bf772fc17bcbe25dd6a67160d/68747470733a2f2f63646e2d7374642e64726f706c722e6e65742f66696c65732f6163635f313130343230362f6a3065746550)
+
+ ![Twenty Twenty-One - Blocks Checkout](https://camo.githubusercontent.com/1b2c1288fa67cd91c703890946098a73c3ac3ae300a7804cebe60a05a03e44f2/68747470733a2f2f63646e2d7374642e64726f706c722e6e65742f66696c65732f6163635f313130343230362f6d7235666377)
+
+ ***
+
+ ### On Deli theme:
+
+ ![Deli - Classic Checkout](https://camo.githubusercontent.com/ce4188cbf6f59592c1af3269e25858ffce5976350cdf34f350230be399b5d7bd/68747470733a2f2f63646e2d7374642e64726f706c722e6e65742f66696c65732f6163635f313130343230362f4f4e6f4f526e)
+
+ ![Deli - Block Checkout](https://camo.githubusercontent.com/a38154b7a8a20b6ab2518870aa74f019d4930e74d4ac0e02071f7e86bcc83f9c/68747470733a2f2f63646e2d7374642e64726f706c722e6e65742f66696c65732f6163635f313130343230362f543649556732)
+
 </details>
