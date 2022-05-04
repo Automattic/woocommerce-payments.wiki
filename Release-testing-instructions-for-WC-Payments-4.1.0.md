@@ -113,7 +113,7 @@ Before running the tests outlined here:
 3. Confirm that fonts & input element styles on the checkout page matches the UPE payment form. (Refer screenshots section below)
 4. Try changing the theme to a different one and confirm that the new styles are added to the UPE payment form. (Refer screenshots section below)
 
-### On WC Blocks Checkout**
+### On WC Blocks Checkout
 
 1. Enable UPE checkout using Dev Tools.
 2. Install `WooCommerce Blocks` and setup a page for Block Checkout. 
