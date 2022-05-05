@@ -150,3 +150,19 @@ Before running the tests outlined here:
  ![Deli - Block Checkout](https://camo.githubusercontent.com/a38154b7a8a20b6ab2518870aa74f019d4930e74d4ac0e02071f7e86bcc83f9c/68747470733a2f2f63646e2d7374642e64726f706c722e6e65742f66696c65732f6163635f313130343230362f543649556732)
 
 </details>
+
+## Remove the color fields and icon on receipt settings page
+
+We are removing Stripe specific branding options from the Card Readers page.
+
+### Testing instructions:
+
+1. Go to Payments > Card Readers > Receipt Details
+1. Check that the icon upload and color picker controllers are no longer present
+1. Check that the text below Branding section is updated.
+1. Check that settings can be updated/saved without errors
+
+### Screenshots
+
+![](https://user-images.githubusercontent.com/1553182/164744171-c8f9f736-789d-4976-8b50-d8d1918a5134.png)
+
