@@ -203,7 +203,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 1. Enable **Payment Request** under **Payment > Settings** page and save settings.
 ![Payment Request settings](https://cldup.com/_zRYyA57dE.png)
 2. Ensure that the store is accessible via public HTTPS URL (e.g. with Jurassic Ninja).
-3. Add a credit card to [Chrome Payment settings](chrome://settings/payments). It can be a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and any CVV will work.
+3. Add a real valid credit card to [Chrome Payment settings](chrome://settings/payments). Test card used to work but no longer. See https://github.com/Automattic/woocommerce-payments/issues/4092.
 
 > **Note:** "Payment Request" option ( Apple Pay, Google Pay, etc. ) will be disabled for subscriptions with free trial if the product isn't virtual or downloadable. This is a limitation of checkout flow and not an issue.
 
