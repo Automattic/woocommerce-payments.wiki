@@ -150,3 +150,22 @@ Usage of this [plugin](https://wordpress.org/plugins/wordpress-beta-tester/) is 
 * Make sure to test [Critical Flows](https://github.com/Automattic/woocommerce-payments/wiki/Critical-flows) with WordPress 6.0 installed.
 * Make sure to preform testing with the default theme, which is still _TwentyTwentytTwo_
 
+### Fix: invalid_request_error for payment_intents caused by level3 data unit_cost is negative value for discount 
+We are fixing an error thrown by the Stripe API. This error happened when a payment_intent included a negative unit_cost in the line_items level3 data. The level3 data is a set of additional information related to the transaction, that gets embedded in the payload that we send to Stripe to create a Payment Intent. Among others, it includes information about the line_items of the transaction.
+
+It is important to note that the level3 data is meant to be processed by the card provider. It is not something that the merchant is necessarily interested in. As a matter of fact, there is no place in the WP Admin where the merchant could check the level3 data associated to a transaction. Furthermore, the Payment Intent is retried in case there is a failure, discarding the level3 data.
+
+With those considerations in mind, we should test that there are no regression during the checkout process, caused by this fix. This change should be transparent to both the merchants and the customers. I think that the testing of this issue is mostly covered by the [critical flows](https://github.com/Automattic/woocommerce-payments/wiki/Critical-flows) testing. But we can include one more testing scenario, please check below.
+
+
+**Testing instructions**
+
+**Prerequisites**
+* Fresh JN site with WC Payments set up & onboarded and products created
+
+**Then**
+* Go to WP Admin > Products > Add New
+* Fill the product details, setting a **negative amount** in the Regular Price field, and Publish the product.
+* Visit the store and make an order with some products, including the product created in previous step. Note that the total amount of the order needs to be greater than 0.5 to be able to checkout
+* Proceed to place the order
+* Confirm that the order is created correctly
