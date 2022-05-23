@@ -910,6 +910,8 @@ DELETE FROM wp_options where option_name like '%multi_currency%'
 
 Users will have a configurable currency switcher on their widget areas, which they can style and hide/show features as they want. They can have multiple widgets with different settings.
 
+ℹ️ Known issue: Flags icons (emojis) are not supported on every device. For example Windows will render the country code instead.
+
 ### Testing instructions
 
 #### As a block widget:
