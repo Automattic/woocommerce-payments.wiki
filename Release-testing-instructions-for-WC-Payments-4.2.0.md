@@ -181,3 +181,229 @@ With those considerations in mind, we should test that there are no regression d
 * Expectation: see two different options `buggy` and `slow` for the first question.
 * Submit the form by clicking "Send feedback" button. 
 * Report if there is any issue when submitting the form, make sure to include test site URLs in the report.
+
+### E2E environment setup & workflow optimizations
+
+As part of previous optimizations to E2E environment setup to improve performance, a check against the environment variable $CI (which will always return true if ran inside GitHub actions) was added to prevent spinning up a server instance inside GitHub actions.
+
+**Testing instructions**
+
+* On GitHub actions, trigger a new workflow against this branch. If any job fails, try re-running the failed tests and it should go away. There is still some flakiness present with the tests.
+* Confirm whether the workflow makes uses of cache. If using cache [these](https://d.pr/i/RO90K6+) steps would be skipped. If cache is not present, the skipped steps will run. Reference job - https://github.com/Automattic/woocommerce-payments/runs/6494575098?check_suite_focus=true
+* Confirm test suite speed. With cache it should be around 13 minutes. Without cache it would be around 23 minutes.
+* Confirm that the server instance is not created for tests on WCPay repo.
+
+### Handle partly restricted account status
+
+New account status has been introduced that tells the end customer that some payment methods or deposits has been disabled. This PR handles the new status and show correct message to the end user.
+
+<img width="1104" alt="Screenshot 2022-05-20 at 17 39 22" src="https://user-images.githubusercontent.com/5311119/169551784-37e3714e-5509-40fd-b97e-da368a07774e.png">
+
+#### Testing instructions
+
+- Make sure that you one of the payment methods doesn't have all necessary documents. The best way to achieve this is to submit for new payment method and stop it at the middle of setup.
+- On your ~status~ overview page you should see a message that says that some payment methods or deposits has been disabled.
+
+If you'd like to simulate the new status, you can apply this snippet locally:
+
+```diff
+diff --git a/includes/class-wc-payments-account.php b/includes/class-wc-payments-account.php
+index 196858fb7..a39b50e36 100644
+--- a/includes/class-wc-payments-account.php
++++ b/includes/class-wc-payments-account.php
+@@ -186,6 +186,8 @@ class WC_Payments_Account {
+                        ];
+                }
+ 
++               $account['status'] = 'restricted_partially';
++
+                return [
+                        'email'               => $account['email'] ?? '',
+                        'country'             => $account['country'] ?? 'US',
+```
+
+-------------------
+
+### UPE Survey Enhancement
+
+Goal: require a more detail with UPE disablement survey submissions.
+
+**Acceptance criteria**
+
+Stripe is requesting more details to our feedback, can we request that folks supply examples, logs, or relevant site details to help us troubleshoot and pass this back to Stripe?
+
+Split "slow or buggy" into two separate checkboxes - one for "It is slow" and one for "It is buggy" (these are different things we want to track separately)
+Change "Comments (Optional)" label to say "Please provide additional details to help us improve the experience"
+System status report (ideally entire report)
+
+
+| When loading SSR  | After finishing to load SSR |
+| ------------- | ------------- |
+| ![loading](https://user-images.githubusercontent.com/10045087/168769617-34b49187-c77d-40e0-bbc7-c9a92258b982.png) | ![loaded](https://user-images.githubusercontent.com/10045087/168769641-af6ac183-e2bd-445e-9dfb-7cd1c0abfd52.png)|
+
+
+
+#### Testing instructions
+
+* Go to WP Admin > Payments > Settings. If UPE (new WooCommerce Payments checkout experience) is not enabled, turn it on.
+* Disable it.
+* See the new form of sending feedback. 
+* Expectation: the system status report field displays, and it's possible to edit this field.
+* Expectation: see two different options `buggy` and `slow` for the first question.
+* Submit the form by clicking "Send feedback" button. 
+
+There are more testing steps that require private info: 2c6e9-pb
+
+### Fix invalid_request_error when level3 line_items contain a negative unit cost
+
+Fixes `invalid_request_error` when a payment_intent is created with level3 data. If the order contains a product that has a negative price, Stripe throws an error: `Invalid non-negative integer`.
+
+The fix proposed would be to check if there is a `line_item` in the order with a negative price when the level3 data is calculated. When that is the case, we map the data in a different way:
+
+1. Map the calculated `unit_cost` as `discount_amount`. We have to take the absolute value since Stripe only supports positive values
+2. The `unit_cost` is set to 0
+
+#### Testing instructions
+
+
+1. Go to WP Admin > Products > Add New
+2. Fill the product details, setting a negative amount in the Regular Price field, and Publish the product.
+3. Create an order with some products, including the product created in previous step. Note that the total amount of the order needs to be greater than 0 to be able to check out.
+4. Proceed to checkout and pay the order.
+5. Check that the order is processed correctly.
+6. In the Stripe Dashboard, check that the created payment contains the level3 data. Please check that the `line_items` are correct. The product with a negative price should show a `unit_cost` of 0 and the `discount_amount` should match the absolute value of the product price.
+
+**Expected level3 data in Stripe's dashboard for the payment**
+
+<img width="1190" alt="Screen Shot 2022-05-10 at 12 22 02" src="https://user-images.githubusercontent.com/1553182/167607890-eab8e263-3d69-4d24-9f28-5930a7ebba28.png">
+
+### Allow merchant to set store logo on Platform Checkout settings
+
+Add a new file field on Platform Checkout settings that updates merchant store logo.
+
+**Testing instructions**
+
+* Access WCPay settings.
+* On Platform Checkout, click on `Customize`.
+* On Store logo section, click `Upload custom logo`.
+* After upload finish, click `Save changes`.
+* Reload the page, it should be persisted.
+
+### Add exception handling to prevent fatal errors when fetching payment methods on the checkout block
+
+Prevent fatal errors when fetching payment methods on the checkout block
+
+<table>
+<tr>
+<td>Before</td>
+<td>After</td>
+</tr>
+<tr>
+<td>
+<img src="https://user-images.githubusercontent.com/16882226/169186238-c36a001a-6530-43dc-a6e1-51da97959184.png" alt="Before" />
+</td>
+<td>
+<img src="https://user-images.githubusercontent.com/16882226/169187115-a8d9b854-0fe0-49ad-956a-b40abf06baa1.png" alt="After" />
+</td>
+</tr>
+</table>
+
+#### Testing instructions
+
+<!--
+Testing instructions: How should this be tested and how can a reviewer test the end-user functionality? Are there known issues that you plan to address in a future PR? Are there any side effects that readers should be aware of?
+-->
+
+<!--
+Add as many details as possible to help others reproduce the issue and test the fix.
+"Before / After" screenshots can also be very helpful when the change is visual.
+-->
+
+To be able to reproduce this bug you will need to suspend your account:
+* Open your account's RC
+* Go to the "WooCommerce Payments" section and search for the "Account tool" subsection
+* On the dropdown select "Hard Block Account" and then click on "Apply Account Action"
+* Clear your account cache on WCPay Dev
+
+After suspending your account, you will need to publish a page using the Checkout Block:
+* Install the "WooCommerce Blocks" plugin in case you don't have it installed yet
+* Create a new page accessing "Pages > Add new"
+* Type `/` in the editor and search by "checkout"
+* Add the "Checkout" block and publish the new page
+
+On the store:
+* Add a product to your cart
+* Access the page that you have just created
+* You should see the following error
+
+<img src="https://user-images.githubusercontent.com/16882226/169186238-c36a001a-6530-43dc-a6e1-51da97959184.png" alt="Before" />
+
+In case it doesn't show the error, try to clear the WooCommerce Payments cache
+
+### Update payment gateway method description
+
+Update payment gateway method description to display the full copy with T&C and Privacy Policy.
+
+#### Testing instructions
+
+* Go to `Woocommerce > Settings`
+* Go to `Payments` tab
+* Observe that the WCPay description is
+
+`Payments made simple, with no monthly fees – designed exclusively for WooCommerce stores. Accept credit cards, debit cards, and other popular payment methods.`
+
+`By using WooCommerce Payments you agree to be bound by our Terms of Service and acknowledge that you have read our Privacy Policy`
+
+
+### Update payment method id order meta after checkout
+
+When we create an account through the platform checkout experience (i.e. when a customer ticks **Save my information for faster checkouts**) the payment method ID sent to the server (and thus saved to the order) is a platform payment method. This caused issues, such as the merchant not being able to refund the order used to create the platform checkout account because the payment method in the order meta is not available to the merchant account.
+
+#### Testing instructions
+
+1. Make sure you have a platform checkout website, a merchant store.
+2. Add an item to the cart and go to the **Checkout** page.
+3. Use an email address that does not have a platform checkout account associated with it yet.
+4. Fill in the customer information and make sure you **tick _Save my information for faster checkouts_**.
+5. Add a valid phone number.
+6. Click **Place order** to complete the payment.
+7. Open wp-admin and go to **WooCommerce > Orders** and find the order you just placed.
+8. Try to refund the order.
+9. The refund should succeed.
+
+- Repeat the process, but this time **do not tick _Save my information for faster checkouts_** to make sure refunds for normal refunds still work.
+- Disable the Platform Checkout Experience on the merchant store, make an order, and make sure refunds still work.
+- Create a new merchant store that hasn't been gated into the Platform Checkout Experience, make an order, and make sure refunds still work.
+
+### Register draft order status hooks to stores with platform checkout enabled
+
+"Pending payment" order is created in the merchant store before an order is placed when Platform Checkout is used
+
+#### Testing instructions
+
+* Have an existing Platform Checkout account
+* Add item to cart and go to checkout on merchant store
+* Authenticate with WooPay and get redirected to hosted checkout, but don't complete checkout
+* Go to order list in merchant admin and find an associated order has been created with "Pending payment" as the status
+
+### Modify the pointer content on the "Add new product" page when WCS is not active
+
+Modify the pointer content found on the "Add new product" page when WooCommerce Subscriptions is not active.
+
+#### Testing instructions
+
+**Scenario 1:** WCS is active (no change)
+ 
+1. Have a WordPress website with WooCommerce Payments installed. WooCommerce Subscriptions **should be installed and activated.**
+2. Navigate to `/wp-admin/post-new.php?post_type=product&select_subscription=true&subscription_pointers=true`
+3. Observe, the content in the pointer is "The WooCommerce Subscriptions extension adds two new subscription product types - Simple subscription and Variable subscription."
+
+<img width="384" alt="Screen Shot 2022-05-18 at 1 52 35 pm" src="https://user-images.githubusercontent.com/1527164/168953992-84f84cf2-54fd-4787-bbd5-890ae7f4af08.png">
+
+**Scenario 2:** WCS is not active
+
+1. Have a WordPress website with WooCommerce Payments installed. WooCommerce Subscriptions **should not be installed or activated.**
+2. Navigate to `/wp-admin/post-new.php?post_type=product&select_subscription=true&subscription_pointers=true`
+3. Observe, the content in the pointer is "WooCommerce Payments adds two new subscription product types - Simple subscription and Variable subscription."
+
+<img width="360" alt="Screen Shot 2022-05-18 at 1 53 30 pm" src="https://user-images.githubusercontent.com/1527164/168954061-c77685b6-c401-4abb-94ac-9e3af22a5755.png">
