@@ -169,3 +169,15 @@ With those considerations in mind, we should test that there are no regression d
 * Visit the store and make an order with some products, including the product created in previous step. Note that the total amount of the order needs to be greater than 0.5 to be able to checkout
 * Proceed to place the order
 * Confirm that the order is created correctly
+
+### UPE Survey Enhancements 
+
+**Testing instructions**
+
+* Go to WP Admin > Payments > Settings. If UPE (new WooCommerce Payments checkout experience) is not enabled, turn it on.
+* Disable it.
+* See a new form of sending feedback. 
+* Expectation: the system status report field displays, and it's possible to edit this field.
+* Expectation: see two different options `buggy` and `slow` for the first question.
+* Submit the form by clicking "Send feedback" button. 
+* Report if there is any issue when submitting the form, make sure to include test site URLs in the report.
