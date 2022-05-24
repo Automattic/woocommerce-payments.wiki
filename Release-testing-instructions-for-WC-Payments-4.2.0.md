@@ -17,30 +17,30 @@ We don't have to send empty values for these fields.
 
 ![image](https://user-images.githubusercontent.com/15913573/168641822-ffc908dc-764b-494c-812b-ba408dd0be6e.png)
 
-### Add - Show WooPay Specific info on success page when customer paid with WooPay
-Adds WooPay specific info on success page when a customer pays via WooPay
+### Add - Show Platform checkout Specific info on success page when customer paid with Platform Checkout
+Adds Platform Checkout specific info on success page when a customer pays via Platform Checkout
 **Testing instructions**
-**With WooPay**
-- Checkout this PR branch on WooPay site
+**With Platform Checkout**
+- Checkout this PR branch on Platform Checkout site
 - Checkout [this branch](https://github.com/Automattic/woocommerce-payments/pull/4232) of WC Payments on Merchant site
 - As a shopper go to the merchant site
 - Add any product to the cart
-- Checkout using WooPay
+- Checkout using Platform Checkout
 - Make sure that the page looks like the [figma file](nYQk2pgXqovhnWpl5HSffP-fi-3514%3A142245)
-- A WooPay logo and last 4 digits should show 
+- A Platform Checkout logo and last 4 digits should show 
 - A green notice should show on top of the page
 - As a Merchant go to the order edit page
-- Make sure the WooPay logo and card last 4 shows up like bellow
+- Make sure the Platform Checkout logo and card last 4 shows up like bellow
 <img width="818" alt="Screen Shot 2022-05-05 at 11 41 59 AM" src="https://user-images.githubusercontent.com/6342964/166948716-4d776ad5-0c0e-471f-802a-3d8e1364c446.png">
 
-**Without WooPay**
-- As a shopper go to the merchant store and buy any product but checkout **without** WooPay
-- The WooPay info should not show up in the success page nor on the admin area
+**Without Platform Checkout*
+- As a shopper go to the merchant store and buy any product but checkout **without** Platform Checkout
+- The Platform Checkout info should not show up in the success page nor on the admin area
 - No errors should show up
 
 **Other Payment methods**
 - As a shopper got to the merchant store and buy any product and checkout with other payment method. Like Boleto, OXXO, etc
-- The WooPay info should not show up in the success page nor on the admin area
+- The Platform Checkout info should not show up in the success page nor on the admin area
 - No errors should show up
 
 ### Fix - Change type parameter with transaction_type for transactions url
@@ -383,7 +383,7 @@ When we create an account through the platform checkout experience (i.e. when a 
 
 * Have an existing Platform Checkout account
 * Add item to cart and go to checkout on merchant store
-* Authenticate with WooPay and get redirected to hosted checkout, but don't complete checkout
+* Authenticate with Platform Checkout and get redirected to hosted checkout, but don't complete checkout
 * Go to order list in merchant admin and find an associated order has been created with "Pending payment" as the status
 
 ### Modify the pointer content on the "Add new product" page when WCS is not active
