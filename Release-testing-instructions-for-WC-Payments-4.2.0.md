@@ -182,17 +182,6 @@ With those considerations in mind, we should test that there are no regression d
 * Submit the form by clicking "Send feedback" button. 
 * Report if there is any issue when submitting the form, make sure to include test site URLs in the report.
 
-### E2E environment setup & workflow optimizations
-
-As part of previous optimizations to E2E environment setup to improve performance, a check against the environment variable $CI (which will always return true if ran inside GitHub actions) was added to prevent spinning up a server instance inside GitHub actions.
-
-**Testing instructions**
-
-* On GitHub actions, trigger a new workflow against this branch. If any job fails, try re-running the failed tests and it should go away. There is still some flakiness present with the tests.
-* Confirm whether the workflow makes uses of cache. If using cache [these](https://d.pr/i/RO90K6+) steps would be skipped. If cache is not present, the skipped steps will run. Reference job - https://github.com/Automattic/woocommerce-payments/runs/6494575098?check_suite_focus=true
-* Confirm test suite speed. With cache it should be around 13 minutes. Without cache it would be around 23 minutes.
-* Confirm that the server instance is not created for tests on WCPay repo.
-
 ### Handle partly restricted account status
 
 New account status has been introduced that tells the end customer that some payment methods or deposits has been disabled. This PR handles the new status and show correct message to the end user.
