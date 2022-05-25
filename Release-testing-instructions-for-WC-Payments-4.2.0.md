@@ -7,7 +7,7 @@ We don't have to send empty values for these fields.
 * set an empty value for email -> an error should be displayed and the save button disabled
 * set an empty value for phone number -> an error should be displayed and the save button disabled
 
-### Add - Fee details to order notes for successful payments.
+### Fee details to order notes for successful payments.
 
 **Testing instructions**
 * Try multiple cases of generating payments: only base fee, with capped fee (SEPA Debit), with international cards, with FX, with discount, etc.
