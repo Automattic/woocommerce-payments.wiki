@@ -21,7 +21,7 @@ Test that credit card loader element works as before and no changes observed in
 This test requires WooCommerce Subscriptions installed and active, and Storefront theme.
 
 ##### Prerequisite - set up payments, subscription product, and multi-currency
-1. Onboard WooCommerce Paynments and install and activate WC Subscriptions. 
+1. Onboard WooCommerce Payments and install and activate WC Subscriptions. 
 1. Publish a subscription product: 
   - Go to WooCommerce admin dashboard, click `Products > Add New` in sidebar.
   - Type a product name e.g. `Coffee Subscription`.
