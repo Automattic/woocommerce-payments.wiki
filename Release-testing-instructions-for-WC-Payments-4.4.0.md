@@ -17,7 +17,7 @@ Test that credit card loader element works as before and no changes observed in
  - Any other pages showing payment form.
  - On different [popular themes](https://storeleads.app/reports/woocommerce#themes)
 
-# Test multicurrency subscription renewal, switch and re-subscribe [PR](https://github.com/Automattic/woocommerce-payments/pull/4228)
+# Test multicurrency subscription renewal, switch and re-subscribe ([related pull request](https://github.com/Automattic/woocommerce-payments/pull/4228))
 This test requires WooCommerce Subscriptions installed and active, and Storefront theme.
 
 ##### Prerequisite - set up payments, subscription product, and multi-currency
