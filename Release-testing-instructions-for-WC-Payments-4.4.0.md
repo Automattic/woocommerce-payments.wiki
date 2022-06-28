@@ -17,14 +17,16 @@ Test that credit card loader element works as before and no changes observed in
  - Any other pages showing payment form.
  - On different [popular themes](https://href.li/?https://storeleads.app/reports/woocommerce#themes)
 
-# Test multicurrency subscription renewal, switch and re-subscribe
+# Test multicurrency subscription renewal, switch and re-subscribe (#4228)
 This test requires WooCommerce Subscriptions installed and active.
 
 ##### Prerequisite - set up payments, subscription product, and multi-currency
 1. Onboard WCPay and install and activate WC Subscriptions. 
 1. Publish a subscription product: 
-   - Recommend a short renewal term, as we'll be testing renewals.
+  - detailed steps TBC
+  - Recommend a short renewal term, as we'll be testing renewals.
 1. [Set up multi currency.](https://woocommerce.com/document/payments/currencies/multi-currency-setup/) Needs to be activated in Woo settings and WCPay, and currency switcher for customer.
+  - detailed steps TBC
 
 ##### Test multicurrency subscription renewal
 1. Complete prerequisite setup above.
