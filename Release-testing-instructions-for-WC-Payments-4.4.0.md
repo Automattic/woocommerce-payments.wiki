@@ -22,13 +22,13 @@ This test requires WooCommerce Subscriptions installed and active, and Storefron
 
 ##### Prerequisite - set up payments, subscription product, and multi-currency
 1. Onboard WooCommerce Payments and install and activate WC Subscriptions. 
-1. Publish a subscription product: 
+2. Publish a subscription product: 
   - Go to WooCommerce admin dashboard, click `Products > Add New` in sidebar.
   - Type a product name e.g. `Coffee Subscription`.
   - Scroll down to `Product data` box and select `Simple subscription` from `Product type` dropdown.
   - Enter a price e.g. `20` in `Subscription price ($)` field.
   - Select a renewal term, e.g. `every` `day`.
-1. [Set up multi currency.](https://woocommerce.com/document/payments/currencies/multi-currency-setup/) Needs to be activated in Woo settings and WCPay, and a currency switcher displayed for customer on store front end.
+3. [Set up multi currency.](https://woocommerce.com/document/payments/currencies/multi-currency-setup/) Needs to be activated in Woo settings and WCPay, and a currency switcher displayed for customer on store front end.
   - In WooCommerce admin dashboard, go to `Payments > Settings`.
   - Click `Multi-currency` tab.
   - Click `Add currencies` and add one or more additional currencies, e.g. Yen, Euro etc.
@@ -49,7 +49,7 @@ You should now have a subscription product in your store that shoppers can purch
 ##### Test multicurrency subscription switch
 1. Complete prerequisite setup above.
 1. In `WooCommerce > Settings > Subscriptions`, enable both `Allow switching` options. (See below pic)
-3. Set up subscription products that [subscriber can switch between (aka upgrade/downgrade)](https://woocommerce.com/document/subscriptions/switching-guide/). Easiest way is setting up a variable subscription product with 2 or more levels (e.g. `Basic | Pro` attribute). Can also switch between grouped products.
+3. Set up subscription products that [subscriber can switch between (aka upgrade/downgrade)](https://woocommerce.com/document/subscriptions/switching-guide/). Easiest way is setting up a variable subscription product with 2 or more levels (e.g. `Basic | Pro` attribute). Can also switch between [grouped products](https://woocommerce.com/document/managing-products/#adding-a-grouped-product).
 4. As shopper, subscribe to the switchable subscription product.
 5. Go to `My account`, click `Subscriptions`.
 7. Click switchable subscription to view details/options.
