@@ -15,18 +15,28 @@ Test that credit card loader element works as before and no changes observed in
  - Blocks Checkout
  - Subscription Payment
  - Any other pages showing payment form.
- - On different [popular themes](https://href.li/?https://storeleads.app/reports/woocommerce#themes)
+ - On different [popular themes](https://storeleads.app/reports/woocommerce#themes)
 
-# Test multicurrency subscription renewal, switch and re-subscribe (#4228)
-This test requires WooCommerce Subscriptions installed and active.
+# Test multicurrency subscription renewal, switch and re-subscribe [PR](https://github.com/Automattic/woocommerce-payments/pull/4228)
+This test requires WooCommerce Subscriptions installed and active, and Storefront theme.
 
 ##### Prerequisite - set up payments, subscription product, and multi-currency
-1. Onboard WCPay and install and activate WC Subscriptions. 
+1. Onboard WooCommerce Paynments and install and activate WC Subscriptions. 
 1. Publish a subscription product: 
-  - detailed steps TBC
-  - Recommend a short renewal term, as we'll be testing renewals.
-1. [Set up multi currency.](https://woocommerce.com/document/payments/currencies/multi-currency-setup/) Needs to be activated in Woo settings and WCPay, and currency switcher for customer.
-  - detailed steps TBC
+  - Go to WooCommerce admin dashboard, click `Products > Add New` in sidebar.
+  - Type a product name e.g. `Coffee Subscription`.
+  - Scroll down to `Product data` box and select `Simple subscription` from `Product type` dropdown.
+  - Enter a price e.g. `20` in `Subscription price ($)` field.
+  - Select a renewal term, e.g. `every` `day`.
+1. [Set up multi currency.](https://woocommerce.com/document/payments/currencies/multi-currency-setup/) Needs to be activated in Woo settings and WCPay, and a currency switcher displayed for customer on store front end.
+  - In WooCommerce admin dashboard, go to `Payments > Settings`.
+  - Click `Multi-currency` tab.
+  - Click `Add currencies` and add one or more additional currencies, e.g. Yen, Euro etc.
+  - Scroll down to `Store settings`.
+  - Ensure `Add a currency switcher to the Storefront theme on breadcrumb section.`.
+  - Click `Save changes`.
+
+You should now have a subscription product in your store that shoppers can purchase in their chosen currency.
 
 ##### Test multicurrency subscription renewal
 1. Complete prerequisite setup above.
@@ -34,7 +44,7 @@ This test requires WooCommerce Subscriptions installed and active.
 1. Go to subscription in admin dashboard.
 1. Select action `Create pending renewal order`, click `Update`.
 1. As customer, go to `My account`, click `Subscriptions`, scroll down to `Related orders`.
-1. Click `Pay`. Confirm correct currency is used for renewal order.
+1. Click `Pay`. Confirm correct (customer) currency is displayed in checkout.
 
 ##### Test multicurrency subscription switch
 1. Complete prerequisite setup above.
@@ -43,7 +53,7 @@ This test requires WooCommerce Subscriptions installed and active.
 4. As shopper, subscribe to the switchable subscription product.
 5. Go to `My account`, click `Subscriptions`.
 7. Click switchable subscription to view details/options.
-1. Click `Resubscribe`. Confirm correct currency is used for switch order.
+1. Click `Resubscribe`. Confirm correct (customer) currency is displayed in checkout.
 
 <img width="754" alt="Screen Shot 2022-06-14 at 11 15 26 AM" src="https://user-images.githubusercontent.com/4167300/173462568-b92c1669-c701-4a44-8f5b-f35df8be4c84.png">
 
@@ -54,4 +64,4 @@ This test requires WooCommerce Subscriptions installed and active.
 1. Click `Cancel` for the subscription. Subscription should now be cancelled, so shopper can resubscribe.
 1. As customer, go to `My account`, click `Subscriptions`
 3. Click `Resubscribe`. Refer to [docs](https://woocommerce.com/document/subscriptions/resubscribe/) for details - resubscribing is a kind of renewal. 
-4. Confirm correct currency is used for resubscribe order.
+4. Confirm correct (customer) currency is displayed in checkout.
