@@ -50,7 +50,22 @@ You should now have a subscription product in your store that shoppers can purch
 1. Complete prerequisite setup above.
 1. In `WooCommerce > Settings > Subscriptions`, enable both `Allow switching` options. (See below pic)
 3. Set up subscription products that [subscriber can switch between (aka upgrade/downgrade)](https://woocommerce.com/document/subscriptions/switching-guide/). Easiest way is setting up a variable subscription product with 2 or more levels (e.g. `Basic | Pro` attribute). Can also switch between [grouped products](https://woocommerce.com/document/managing-products/#adding-a-grouped-product).
-4. As shopper, subscribe to the switchable subscription product.
+   - Click on `Products > Add new` in WooCommerce admin dashboard sidebar.
+   - Type a product name e.g. `Coffee Subscription`.
+   - Scroll down to `Product data` box and select `Variable subscription` from `Product type` dropdown.
+   - Click `Attributes`.
+   - Click `Add` next to `Custom product attribute` dropdown.
+   - Type `Level` in `Name:` box.
+   - Type `Basic | Regular | Pro` in `Value(s)` box. 
+   - Check `Used for variations` checkbox.
+   - Click `Save attributes`.
+   - Click `Variations`.
+   - Select `Create variations from all attributes` from dropdown and click `Go`. Click `OK` in `Are you sure…` modal to continue. Click `OK` in `3 variations added` modal.
+   - Click disclosure triangle (on right) in first variation and add a price in `Subscription price ($)` field.
+   - Repeat for all variations.
+   - Click `Save changes`.
+   - Scroll up to top of page and click `Publish` on right to publish the variable subscription product.
+4. As shopper, subscribe to one of the variation products.
 5. Go to `My account`, click `Subscriptions`.
 7. Click switchable subscription to view details/options.
 1. Click `Upgrade or Downgrade`. Select a variation to switch to and click `Switch subscription`. Confirm correct (customer) currency is displayed in checkout.
