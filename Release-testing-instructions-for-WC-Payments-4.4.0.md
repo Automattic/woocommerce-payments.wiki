@@ -53,7 +53,7 @@ You should now have a subscription product in your store that shoppers can purch
 4. As shopper, subscribe to the switchable subscription product.
 5. Go to `My account`, click `Subscriptions`.
 7. Click switchable subscription to view details/options.
-1. Click `Resubscribe`. Confirm correct (customer) currency is displayed in checkout.
+1. Click `Upgrade or Downgrade`. Select a variation to switch to and click `Switch subscription`. Confirm correct (customer) currency is displayed in checkout.
 
 <img width="754" alt="Screen Shot 2022-06-14 at 11 15 26 AM" src="https://user-images.githubusercontent.com/4167300/173462568-b92c1669-c701-4a44-8f5b-f35df8be4c84.png">
 
