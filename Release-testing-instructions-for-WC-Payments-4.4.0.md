@@ -126,10 +126,13 @@ The user will will now be directed to a table that will all disputes (Won, lost,
 
 <img width="1845" alt="Screen Shot 2022-06-30 at 12 02 29 pm" src="https://user-images.githubusercontent.com/8490476/176576867-27ed916b-67ff-4c6d-90f2-70a5727ea6f8.png">
 
+# Authenticated server-controlled links handler
 
-
-
-
-
-
-
+1. Navigate to `{your_site}/wp-admin/admin.php?wcpay-link-handler&type=invalid_type`
+    - Make sure you're redirected to the overview page and an error notice is displayed
+    ![image](https://user-images.githubusercontent.com/7714042/176971158-643c4d17-d0c8-4864-a7e8-f96e0072a66e.png)
+2. Navigate to `{your_site}/wp-admin/admin.php?wcpay-link-handler&type=login_link`
+    - Make sure you're redirected to Stripe's express dashboard
+3. Open `{your_site}/wp-admin/admin.php?wcpay-link-handler&type=login_link` in an incognito tab
+    - Check that you're prompted for the admin's credentials
+    - Enter the credentials and make sure that you're redirected to the express dashboard
