@@ -1,4 +1,4 @@
-# Test Payment Request pop-ups
+# Validate Pricing display on Payment Request pop-ups
 
 - In WooCommerce > Settings > Tax, set up tax rate with and without shipping tax
 - Set up different combinations of the Tax options  
