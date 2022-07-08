@@ -601,7 +601,7 @@ Enable ability to add iDeal UPE method for merchants.
 ## Download disputes as CSV file
 
 1. As a Merchant, navigate to 'Payments -> Disputes'.
-2. Apply some fiter and date sorting to the disputes list.
+2. Apply some filter and date sorting to the disputes list.
 3. Note the 'Download' element in the deposits list: ![](https://user-images.githubusercontent.com/28830738/177963246-3696f143-30ab-4d1d-b222-687ba33beb98.png)
 4. Click it and open the created file.
 5. Ensure the document entries are matching the list contents.
