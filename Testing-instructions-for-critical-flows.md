@@ -41,8 +41,11 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Search transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#search-transactions)
 * [Download transactions as CSV file](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#download-transactions-as-csv-file)
 * [View transaction details](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-transaction-details)
-* [View Deposits](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-deposits)
+* [View deposits](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-deposits)
+* [Download deposits as CSV file](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows/_edit#download-deposits-as-csv-file)
 * [View destinations for deposits with status "Estimated"](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-destinations-for-deposits-with-status-estimated)
+* [View deposits](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-deposits)
+* [Download disputes as CSV file](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows/_edit#download-disputes-as-csv-file)
 * [Dispute created notifications](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#dispute-created-notifications)
 * [Add order notes and update order status when disputes are created or closed](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-order-notes-and-update-order-status-when-disputes-are-created-or-closed)
 * [Save evidence](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#save-evidence)
@@ -572,11 +575,19 @@ Enable ability to add iDeal UPE method for merchants.
 4. Ensure the timeline contains similar entries.
 5. Ensure the data (order total, fees, dates, and card number) are matching between all 3 blocks.
 
-## View Deposits
+## View deposits
 
 1. As a Merchant, navigate to 'Payments -> Deposits'.
 3. Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.
 4. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
+
+## Download deposits as CSV file
+
+1. As a Merchant, navigate to 'Payments -> Deposits'.
+2. Apply date sorting to the deposits list.
+3. Note the 'Download' element in the deposits list: ![](https://user-images.githubusercontent.com/28830738/177962638-f3f8953f-6a7e-45a8-8e8b-823c6c0f9422.png)
+4. Click it and open the created file.
+5. Ensure the document entries are matching the list contents.
 
 ## View destinations for deposits with status "Estimated"
 
@@ -587,6 +598,14 @@ Enable ability to add iDeal UPE method for merchants.
 1. Observe the "Bank account" column contains the deposit destination.
 1. Click on a deposit to view the deposit details screen.
 1. Observe the deposit destination appears in the top left under the deposit status (i.e. "Estimated")
+
+## Download disputes as CSV file
+
+1. As a Merchant, navigate to 'Payments -> Disputes'.
+2. Apply some fiter and date sorting to the disputes list.
+3. Note the 'Download' element in the deposits list: ![](https://user-images.githubusercontent.com/28830738/177963246-3696f143-30ab-4d1d-b222-687ba33beb98.png)
+4. Click it and open the created file.
+5. Ensure the document entries are matching the list contents.
 
 ## Dispute created notifications
 
