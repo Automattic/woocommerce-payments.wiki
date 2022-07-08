@@ -44,7 +44,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [View deposits](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-deposits)
 * [Download deposits as CSV file](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows/_edit#download-deposits-as-csv-file)
 * [View destinations for deposits with status "Estimated"](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-destinations-for-deposits-with-status-estimated)
-* [View deposits](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-deposits)
 * [Download disputes as CSV file](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows/_edit#download-disputes-as-csv-file)
 * [Dispute created notifications](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#dispute-created-notifications)
 * [Add order notes and update order status when disputes are created or closed](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-order-notes-and-update-order-status-when-disputes-are-created-or-closed)
