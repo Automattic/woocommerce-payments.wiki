@@ -10,7 +10,7 @@
 
 # Validate explicit currency format in admin
 
-- Go to **WooCommerce > Settings** scroll to **Currency Options** and config it like:
+- Go to **WooCommerce > Settings**, scroll to **Currency Options** and configure it like this:
   - **Currency**: `United States (US) dollar ($)`
   - **Currency position**: `Left`
   - **Thousand separator**: `,`
