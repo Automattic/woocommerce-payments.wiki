@@ -32,3 +32,12 @@
 |-|-|-|-|
 | **WooCommerce > Orders** `Total` | $1,234.56 | P1,234.56 | €1,234.56 |
 | **Payments > Transactions** `Amount (tooltip for not USD)` | $1,234.56 | P1,234.56 | €1,234.56 |
+
+# Validate Customer Currency Filters work as expected.
+
+* Add at least one extra currency in **WooCommerce > Settings > Multi Currency**. For example, if `USD` is the store currency, add `EUR` and `GPB` as well and save the change.
+* Place an order in the store using each currency that is supported.
+* Go to **Payments > Transactions**. 
+* Verify that all of the orders you made have a corresponding entry in the transactions table.
+* On the `Show` dropdown, select `Advanced Filters`. Add the `Customer Currency` filter, use the `Is` filter, and filter by currency. When filtered, only orders which were placed in the selected currency should display in the transactions list.
+* Also test with the `Is Not` filter. When this is selected, only orders **NOT** placed in the selected currency should appear in the transactions list.
