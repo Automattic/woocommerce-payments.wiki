@@ -578,14 +578,6 @@ Enable ability to add iDeal UPE method for merchants.
 3. Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.
 4. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
 
-## Download deposits as CSV file
-
-1. As a Merchant, navigate to 'Payments -> Deposits'.
-2. Apply date sorting to the deposits list.
-3. Note the 'Download' element in the deposits list: ![](https://user-images.githubusercontent.com/28830738/177962638-f3f8953f-6a7e-45a8-8e8b-823c6c0f9422.png)
-4. Click it and open the created file.
-5. Ensure the document entries are matching the list contents.
-
 ## View destinations for deposits with status "Estimated"
 
 1. Create a new multicurrency account.
@@ -595,14 +587,6 @@ Enable ability to add iDeal UPE method for merchants.
 1. Observe the "Bank account" column contains the deposit destination.
 1. Click on a deposit to view the deposit details screen.
 1. Observe the deposit destination appears in the top left under the deposit status (i.e. "Estimated")
-
-## Download disputes as CSV file
-
-1. As a Merchant, navigate to 'Payments -> Disputes'.
-2. Apply some filter and date sorting to the disputes list.
-3. Note the 'Download' element in the deposits list: ![](https://user-images.githubusercontent.com/28830738/177963246-3696f143-30ab-4d1d-b222-687ba33beb98.png)
-4. Click it and open the created file.
-5. Ensure the document entries are matching the list contents.
 
 ## Dispute created notifications
 
