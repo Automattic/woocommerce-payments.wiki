@@ -28,7 +28,6 @@ Alternatively, you can force enable using `WCPay Dev` plugin:
 
 * Navigate to `WCPay Dev` in the WordPress admin.
 * Check the following checkboxes:
-    * Enable grouped settings
     * Enable UPE checkout
     * Add UPE additional payment methods
     * Enable WCPay subscriptions
