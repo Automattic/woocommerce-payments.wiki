@@ -41,3 +41,9 @@
 * Verify that all of the orders you made have a corresponding entry in the transactions table.
 * On the `Show` dropdown, select `Advanced Filters`. Add the `Customer Currency` filter, use the `Is` filter, and filter by currency. When filtered, only orders which were placed in the selected currency should display in the transactions list.
 * Also test with the `Is Not` filter. When this is selected, only orders **NOT** placed in the selected currency should appear in the transactions list.
+
+# Make adding fee details to order notes async
+
+- Follow the normal checkout flow and look at the order details screen in the WooCommerce tab.
+- Go to Tools > Scheduled actions > search for this job with `wcpay_add_fee_breakdown_to_order_notes` and select Run for running the action.
+- Ensure there is a separate order note added to the order with `Fee details`. 
