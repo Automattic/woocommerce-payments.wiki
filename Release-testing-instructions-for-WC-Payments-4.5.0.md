@@ -47,3 +47,9 @@
 - Follow the normal checkout flow and look at the order details screen in the WooCommerce tab.
 - Go to Tools > Scheduled actions > search for this job with `wcpay_add_fee_breakdown_to_order_notes` and select Run for running the action.
 - Ensure there is a separate order note added to the order with `Fee details`. 
+
+# Make updating saved payment methods async
+
+- Follow the normal checkout flow using a saved payment method.
+- Ensure there is a scheduled action created as `wcpay_update_saved_payment_method` in Scheduled Actions (Tools > Scheduled Actions)
+- Run the action and ensure there are no errors, additionally check logs to ensure a `POST wcpay/payment_methods/{{payment_method}}` call was made.
