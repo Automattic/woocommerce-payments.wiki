@@ -53,3 +53,34 @@
 - Follow the normal checkout flow using a saved payment method.
 - Ensure there is a scheduled action created as `wcpay_update_saved_payment_method` in Scheduled Actions (Tools > Scheduled Actions)
 - Run the action and ensure there are no errors, additionally check logs to ensure a `POST wcpay/payment_methods/{{payment_method}}` call was made.
+
+# Validate multicurrency shipping tax conversion
+**WooCommerce > Settings**
+- **General**
+  - Enable tax rates and calculations
+  - **Currency**: `United States (US) dollar $`
+- **Shipping > Everywhere > Flat Rate**
+  - **Tax status**: `Taxable`
+  - **Cost**: `5`
+- **Multi-currency > Euro**
+  - **Exchange rate**: `Manual`
+  - **Manual rate**: `0.91`
+  - **Price rounding**: `1.00 (recommended)`
+  - **Charm pricing**: `none`
+- **Tax**
+  - **Tax options**
+    - **Prices entered with tax**: `No, I will enter prices exclusive of tax `
+    - **Display prices during cart and checkout**: `Excluding tax`
+  - **Standard rates**
+
+| Country Code | State code | Postcode / ZIP | City | Rate % | Tax name | Priority | Compound | Shipping |
+|- |- |- |- |- |- |- |- |- |
+| * | * | * | * | 10.0 | Tax | 1 | ☐ | ☑ |
+
+- Add a shipping taxable product to your cart and go there.
+- Switch currency to EUR.
+- Flat rate shipping should be `5,00 €`.
+- Tax should be `0,50 €`.
+- Check that shipping and shipping taxes also work as expected with:
+  - Subscriptions
+  - Advanced shipping rates cost, using formulas like `10 + [fee percent="10" min_fee="5"]`.
