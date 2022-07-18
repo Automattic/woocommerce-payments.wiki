@@ -84,3 +84,11 @@
 - Check that shipping and shipping taxes also work as expected with:
   - Subscriptions
   - Advanced shipping rates cost, using formulas like `10 + [fee percent="10" min_fee="5"]`.
+
+# Redirect to payment intent id on transaction detail screen
+
+- Perform an order on your test shop
+- Go to **WooCommerce > Orders** and open the order that you have made
+- Click on the Payment Intent ID link (Which starts with "pi_")
+- The "id" query param on the URL should start with "ch_" and then redirect to the "pi_" equivalent
+- It should load the transaction details after the redirect
