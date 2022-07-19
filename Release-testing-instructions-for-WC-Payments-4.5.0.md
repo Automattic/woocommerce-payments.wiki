@@ -52,7 +52,7 @@
 
 - Follow the normal checkout flow using a saved payment method.
 - Ensure there is a scheduled action created as `wcpay_update_saved_payment_method` in Scheduled Actions (Tools > Scheduled Actions)
-- Run the action and ensure there are no errors, additionally check logs to ensure a `POST wcpay/payment_methods/{{payment_method}}` call was made.
+- Run the action and ensure there are no errors. Additionally check logs to ensure a `POST wcpay/payment_methods/{{payment_method}}` call was made (check WP-Admin > WooCommerce > Status > Logs and there should be a log for WooCommerce Payments with today's date)
 
 # Validate multicurrency shipping tax conversion
 **WooCommerce > Settings**
