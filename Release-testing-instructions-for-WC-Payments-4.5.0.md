@@ -92,3 +92,13 @@
 - Click on the Payment Intent ID link (Which starts with "pi_")
 - The "id" query param on the URL should start with "ch_" and then redirect to the "pi_" equivalent
 - It should load the transaction details after the redirect
+
+# Test support for filtering customer currency in analytics
+
+- With Multi Currency enabled, make an order on your test store in a currency other than the store default.
+- Make another order on your test store using the default currency.
+- Wait 5 minutes (the cache may need time to update).
+- Go to `Analytics > Orders`, verify you can see the `Customer currency` dropdown. Verify that the dropdown contains the store default currency, and the currency you just used as options.
+- Test that the filter works as expected by selecting each option and verifying the data looks as expected.
+    - If a currency is selected, you should only be able to see orders made in that particular currency, and the summary total values should reflect this.
+    - If 'All currencies' is selected, all orders should be displayed, regardless of the currency that was used.
