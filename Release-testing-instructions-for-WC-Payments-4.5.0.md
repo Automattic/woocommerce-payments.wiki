@@ -77,7 +77,8 @@
 |- |- |- |- |- |- |- |- |- |
 | * | * | * | * | 10.0 | Tax | 1 | ☐ | ☑ |
 
-- Add a shipping taxable product to your cart and go there.
+- Update a product and set `Tax Status` to `Shipping only`.
+- Add it to the cart and go there.
 - Switch currency to EUR.
 - Flat rate shipping should be `5,00 €`.
 - Tax should be `0,50 €`.
