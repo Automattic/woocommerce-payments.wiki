@@ -103,3 +103,4 @@
 - Test that the filter works as expected by selecting each option and verifying the data looks as expected.
     - If a currency is selected, you should only be able to see orders made in that particular currency, and the summary total values should reflect this.
     - If 'All currencies' is selected, all orders should be displayed, regardless of the currency that was used.
+- Test that the table of orders can not be sorted by the Customer Currency field.
