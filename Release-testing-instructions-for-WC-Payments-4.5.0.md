@@ -113,6 +113,8 @@ Note: There may be some data lagginess caused by server delays when testing the 
 1. Complete a second purchase using a different disputed payment method (card: 4000000000001976)
 1. Go to **Payments → Overview**.
 1. Confirm that the `Things to do` task list is visible and includes a task with the description: "2 disputed payment need your response".
+1. Go to **WooCommerce → Home**.
+1. Confirm that the task list is visible and includes a task with the description: "2 disputed payment need your response" is shown here too.
 1. Clicking the task item should send you to the **Payments → Disputes** screen filtered by disputes needing a response. 
 
 <img width="958" alt="Screen Shot 2022-07-22 at 3 15 04 pm" src="https://user-images.githubusercontent.com/8490476/180368533-400f7075-c237-4e24-992a-1a20c04b8e97.png">
