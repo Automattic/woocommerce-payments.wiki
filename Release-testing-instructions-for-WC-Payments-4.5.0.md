@@ -107,6 +107,20 @@
 
 # Ensure the Payments → Overview task list is visible when a disputed transaction is awaiting response
 
-- Create a disputed transaction by purchasing any product using the card number `4000000000000259`. WCPay must be in dev/test mode.
-- Go to **Payments → Overview**.
-- Confirm that the `Things to do` task list is visible and includes a task with the description: "1 disputed payment needs your response".
+Note: There may be some data lagginess caused by server delays when testing the following flows, we'll attempt to improve this in a future release.
+
+1. Purchase a product through the frontend checkout flow using a disputed payment method. eg (card: 4000000000000259)
+1. Complete a second purchase using a different disputed payment method (card: 4000000000001976)
+1. Go to **Payments → Overview**.
+1. Confirm that the `Things to do` task list is visible and includes a task with the description: "2 disputed payment need your response".
+1. Clicking the task item should send you to the **Payments → Disputes** screen filtered by disputes needing a response. 
+
+<img width="958" alt="Screen Shot 2022-07-22 at 3 15 04 pm" src="https://user-images.githubusercontent.com/8490476/180368533-400f7075-c237-4e24-992a-1a20c04b8e97.png">
+
+<img width="1480" alt="Screen Shot 2022-07-22 at 3 24 34 pm" src="https://user-images.githubusercontent.com/8490476/180368855-33a6f888-a799-4f88-865e-be19549d9a64.png">
+
+1. Click on one of the disputes.
+1. Accept the dispute by clicking **Accept** dispute. When prompted click **Ok**.
+1. Navigate back to the **Payments → Overview** screen and confirm the task has updated to indicate only 1 dispute needs a response.
+
+<img width="720" alt="Screen Shot 2022-07-22 at 3 28 19 pm" src="https://user-images.githubusercontent.com/8490476/180369228-bf8f37a7-0767-46bc-8f9d-b6efb811d029.png">
