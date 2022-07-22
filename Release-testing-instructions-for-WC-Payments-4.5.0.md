@@ -107,14 +107,11 @@
 
 # Test support for filtering customer currency in analytics
 
-- With Multi Currency enabled, make an order on your test store in a currency other than the store default.
-- Make another order on your test store using the default currency.
-- Wait 5 minutes (the cache may need time to update).
-- Go to `Analytics > Orders`, verify you can see the `Customer currency` dropdown. Verify that the dropdown contains the store default currency, and the currency you just used as options.
-- Test that the filter works as expected by selecting each option and verifying the data looks as expected.
-    - If a currency is selected, you should only be able to see orders made in that particular currency, and the summary total values should reflect this.
-    - If 'All currencies' is selected, all orders should be displayed, regardless of the currency that was used.
-- Test that the table of orders can not be sorted by the Customer Currency field.
+- With Multi-Currency enabled, make a few orders on your store in various currencies.
+- Wait 5 minutes for the cache to update after making the final order.
+- Go to `Analytics > Orders`. Verify the page loads. Select the `Advanced filters` option on the `Show` dropdown. Add a single `Customer currency` filter and verify that the orders are filtered correctly to only display those made in that currency, and the totals add up and look sensible.
+- Now add another `Customer currency` filter and verify that it now displays orders made in either currency.
+- Repeat the same tests, this time using the `Is not` filter to ensure only orders NOT placed in a certain currency appear.
 
 # Ensure the Payments → Overview task list is visible when a disputed transaction is awaiting response
 
