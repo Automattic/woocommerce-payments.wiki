@@ -137,3 +137,54 @@ Note: There may be some data lagginess caused by server delays when testing the 
 1. Navigate back to the **Payments → Overview** screen and confirm the task has updated to indicate only 1 dispute needs a response.
 
 <img width="720" alt="Screen Shot 2022-07-22 at 3 28 19 pm" src="https://user-images.githubusercontent.com/8490476/180369228-bf8f37a7-0767-46bc-8f9d-b6efb811d029.png">
+
+# Validate Multi-Currency compatibility with Points & Rewards plugin
+
+You'll need [WooCommerce Points and Rewards](https://woocommerce.com/products/woocommerce-points-and-rewards/) plugin.
+
+**WooCommerce**
+- **Settings**
+  - **General**
+    - **Currency**: `United States (US) dollar $`
+    - **Number of decimals**: `2`
+  - **Multi-currency**
+    - **Euro** (€ EUR) 
+      - **Exchange rate**: `Manual`
+      - **Manual rate**: `0.91`
+      - **Price rounding**: `1.00 (recommended)`
+      - **Charm pricing**: `none`
+    - **Icelandic króna** (kr. ISK)
+      - **Exchange rate**: `Manual`
+      - **Manual rate**: `133.16
+      - **Price rounding**: `1.00 (recommended)`
+      - **Charm pricing**: `none`
+  - **Points & Rewards**
+    - **Earn Points Conversion Rate**: `1`  **Points  =  $**: `1`
+    - **Earn Points Rounding Mode**: `Round to nearest integer`
+    - **Redemption Conversion Rate**: `10`  **Points  =  $**: `1`
+
+**Store**
+- Add a `$99 USD` product to cart and go there.
+- The `Complete your order and earn X Points...` message should match:
+  - **USD**: `99`
+  - **EUR**:  `100`
+  - **ISK**: `99`
+- Place an order to obtain 99 points.
+- Add any product to cart and go there.
+- The `Use X Points for a Y discount...` message should match:
+  - **USD**: `99 Points for a $9.90`
+  - **EUR**: `100 Points for a 9,01 €` Yes, it shows more points, but It's something from the plugin rounding behavior. Not related with the compatibility.
+  - **ISK**: `99 Points for a 1.318 kr.`
+- Set up`Points earned` in a product
+  - For a value of `20` it should reward with `20 points` no matter which currency is selected.
+  - For a value of `100%` or `50%` the reward should match the converted numbers mentioned previously.
+- Being in the cart press `Apply Discount`
+- `Points redemption` in cart totals should match the previously shown discount.
+- Remove it, and apply again but in the checkout page.
+- Should be applied correctly too.
+
+#### Screenshots
+
+| USD | EUR | ISK |
+| - | - | - |
+|<img width="803" alt="Screenshot 2022-07-21 at 12 52 33" src="https://user-images.githubusercontent.com/7670276/180197308-00d11835-d5ae-46be-aa86-4c6a3589cb4a.png">|<img width="806" alt="Screenshot 2022-07-21 at 12 52 53" src="https://user-images.githubusercontent.com/7670276/180197310-0e50c809-c3d2-4daa-b15c-74abe84d7459.png">|<img width="803" alt="Screenshot 2022-07-21 at 12 53 04" src="https://user-images.githubusercontent.com/7670276/180197314-55b02660-69e7-4591-b974-27a045dc5cbf.png">|
