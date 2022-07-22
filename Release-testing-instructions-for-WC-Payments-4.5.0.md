@@ -86,7 +86,7 @@
   - Subscriptions
   - Advanced shipping rates cost, using formulas like `10 + [fee percent="10" min_fee="5"]`.
 
-# Redirect to payment intent id on transaction detail screen
+# Use the PaymentIntent ID in the Transaction Details URL instead of the Charge ID
 
 - Perform an order on your test shop
 - **Transactions List**
