@@ -89,10 +89,21 @@
 # Redirect to payment intent id on transaction detail screen
 
 - Perform an order on your test shop
-- Go to **WooCommerce > Orders** and open the order that you have made
-- Click on the Payment Intent ID link (Which starts with "pi_")
-- The "id" query param on the URL should start with "ch_" and then redirect to the "pi_" equivalent
-- It should load the transaction details after the redirect
+- **Transactions List**
+  - Open **Payments > Transactions**
+  - Click on the transaction that you have just made
+  - It should have a `pi_` identifier on the URL and load the transaction details without a redirect
+- **Order details**
+  - Open **WooCommerce > Orders**
+  - Open on the order that you have just made
+  - **Order details box (1)**
+    - Click on the Payment Intent id link
+    - It should have a `pi_` identifier on the URL and load the transaction details without a redirect
+  - **Order notes box (2)** 
+    - Click on the Payment Intent id link 
+    - It should have a `pi_` identifier on the URL and load the transaction details without a redirect
+
+![image](https://user-images.githubusercontent.com/16882226/180241245-f3b8f5a2-0066-4513-a33b-bc17d21f1c2e.png)
 
 # Test support for filtering customer currency in analytics
 
