@@ -104,3 +104,9 @@
     - If a currency is selected, you should only be able to see orders made in that particular currency, and the summary total values should reflect this.
     - If 'All currencies' is selected, all orders should be displayed, regardless of the currency that was used.
 - Test that the table of orders can not be sorted by the Customer Currency field.
+
+# Ensure the Payments → Overview task list is visible when a disputed transaction is awaiting response
+
+- Create a disputed transaction by purchasing any product using the card number `4000000000000259`. WCPay must be in dev/test mode.
+- Go to **Payments → Overview**.
+- Confirm that the `Things to do` task list is visible and includes a task with the description: "1 disputed payment needs your response".
