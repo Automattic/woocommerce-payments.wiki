@@ -185,3 +185,18 @@ You'll need [WooCommerce Points and Rewards](https://woocommerce.com/products/wo
 | USD | EUR | ISK |
 | - | - | - |
 |<img width="803" alt="Screenshot 2022-07-21 at 12 52 33" src="https://user-images.githubusercontent.com/7670276/180197308-00d11835-d5ae-46be-aa86-4c6a3589cb4a.png">|<img width="806" alt="Screenshot 2022-07-21 at 12 52 53" src="https://user-images.githubusercontent.com/7670276/180197310-0e50c809-c3d2-4daa-b15c-74abe84d7459.png">|<img width="803" alt="Screenshot 2022-07-21 at 12 53 04" src="https://user-images.githubusercontent.com/7670276/180197314-55b02660-69e7-4591-b974-27a045dc5cbf.png">|
+
+# New Channel column in Transactions page
+
+(This needs an account with some In-Person Payments transactions)
+
+1. If not already done, sync your transactions to the DB from the server repo (`sync_transactions_for` command)
+1. Go to Payments > Transactions
+1. You should see a new column called Channel, where online transactions should be marked as `Online` and in-person transactions as `In-Person` (see screenshot)
+1. Download the CSV data, it should also include the new channel column + data
+1. Click on one transaction, in the new opened page, you should also see a new Channel column displaying either `Online|In-Person` (see screenshot)
+
+<img width="1575" alt="Transactions_‹_Payments_‹_WooCommerce_Payments_Dev_—_WooCommerce" src="https://user-images.githubusercontent.com/12542046/181037879-b1ec9a06-7da2-466b-b6ff-3d20f92e2330.png">
+
+<img width="1119" alt="Payment_details_‹_Transactions_‹_Payments_‹_WooCommerce_Payments_Dev_—_WooCommerce" src="https://user-images.githubusercontent.com/12542046/181038372-3dae6d24-16e2-489f-81dc-4d43dc6c10e2.png">
+
