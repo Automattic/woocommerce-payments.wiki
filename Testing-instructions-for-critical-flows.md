@@ -229,6 +229,8 @@ I am able to successfully change a subscription's payment method via My Account 
 
 Testing instructions
 
+Make sure that Manual Renewal Payments is disabled
+
 * As a Merchant, ensure UPE checkout is enabled via WCPay Dev and the WooCommerce Subscriptions plugin is installed. 
 * As a Shopper, purchase any subscription product.
 * Navigate to **My account → Subscriptions** and open the newly created subscription entry.
