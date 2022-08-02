@@ -11,3 +11,8 @@
 1. Change the payment again to a new card as per step 5 & 6.
 1. Confirm that the second payment method change has been successful.
 
+# Make updating existing customer details during checkout async
+
+1. Follow the normal checkout flow(both UPE and non UPE) for an existing customer.
+2. Ensure there is a scheduled action created as `wcpay_update_customer_with_order_data` in Scheduled Actions (Tools > Scheduled Actions)
+3. Run the action and ensure there are no errors, additionally check logs to ensure a POST `wcpay/customers/{{customer_id}}` call was made (check WP-Admin > WooCommerce > Status > Logs and there should be a log for WooCommerce Payments with today's date)
