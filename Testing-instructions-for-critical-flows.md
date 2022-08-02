@@ -582,8 +582,8 @@ Enable ability to add iDeal UPE method for merchants.
 
 ## View destinations for deposits with status "Estimated"
 
-1. Create a new multicurrency account by following [these instructions](https://woocommerce.com/document/payments/currencies/multiple-deposit-currencies/#section-1).
-1. Ensure the account has at least 2 payout bank accounts (e.g. CAD and USD).
+1. Ensure Multi-Currency is enabled on your store by adding at least one extra currency and enabling the currency switcher widget using [these instructions](https://woocommerce.com/document/payments/currencies/multi-currency-setup/).
+1. Ensure the account has at least 2 payout bank accounts (e.g. CAD and USD) by following [these instructions](https://woocommerce.com/document/payments/currencies/multiple-deposit-currencies/#section-1).
 1. Make 2 test purchases on the store, one in USD and one in CAD (make sure you use testing cards in the correct currency, see the [Stripe docs](https://stripe.com/docs/testing) for currency-specific cards).
 1. Navigate to `/wp-admin/admin.php?page=wc-admin&path=/payments/deposits`
 1. Observe the "Bank account" column contains the deposit destination.
