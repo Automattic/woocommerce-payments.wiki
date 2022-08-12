@@ -24,8 +24,10 @@
 3. Click on the transaction that you have just made
 4. It should load the page correctly with all the payment details
 5. In **Network tab** on your browser's inspector (You may need to refresh the page after opening the inspector)
-	* There should **not** have a `/charges/pi_***` request
-	* There should have a `/payment_intents/pi_***` request and the response object should have the following structure:
+![image](https://user-images.githubusercontent.com/16882226/184372417-ffdbd3fb-787f-4db5-bcee-5a6308253bd6.png)
+	* You can filter the requests by "Fetch/XHR" – it will be easier to identify the requests
+	* A `/charges/ch_***` request should **not** exist
+	* A `/payment_intents/pi_***` request should exist and its response object should have the following structure:
 
 <details>
 <summary>Payment intent structure</summary>
