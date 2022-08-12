@@ -16,3 +16,64 @@
 1. Follow the normal checkout flow(both UPE and non UPE) for an existing customer.
 2. Ensure there is a scheduled action created as `wcpay_update_customer_with_order_data` in Scheduled Actions (Tools > Scheduled Actions)
 3. Run the action and ensure there are no errors, additionally check logs to ensure a POST `wcpay/customers/{{customer_id}}` call was made (check WP-Admin > WooCommerce > Status > Logs and there should be a log for WooCommerce Payments with today's date)
+
+# Remove Charge request from Transaction Details page
+
+1. Perform an order on your test shop
+2. Open **Payments > Transactions**
+3. Click on the transaction that you have just made
+4. It should load the page correctly with all the payment details
+5. In **Network tab** on your browser's inspector (You may need to refresh the page after opening the inspector)
+	* There should **not** have a `/charges/pi_***` request
+	* There should have a `/payment_intents/pi_***` request and the response object should have the following structure:
+
+<details>
+<summary>Payment intent structure</summary>
+
+```json
+{
+   "id":"pi_mock",
+   "amount":5400,
+   "currency":"USD",
+   "charge":{
+      "id":"ch_mock",
+      "amount":5400,
+      "created":1660064443,
+      "payment_method_details":{},
+      "payment_method":"pm_mock",
+      "amount_captured":5400,
+      "amount_refunded":0,
+      "application_fee_amount":187,
+      "balance_transaction":{},
+      "billing_details":{},
+      "currency":"usd",
+      "dispute":null,
+      "disputed":false,
+      "order":{},
+      "outcome":{},
+      "paid":true,
+      "paydown":null,
+      "payment_intent":"pi_mock",
+      "refunded":false,
+      "refunds":{},
+      "status":"succeeded"
+   },
+   "created":1660064443,
+   "customer":"cus_mock",
+   "metadata":{
+      "customer_email":"admin@example.com",
+      "customer_name":"First Name",
+      "fraud_prevention_data_available":"1",
+      "fraud_prevention_data_shopper_ip_hash":"hash",
+      "fraud_prevention_data_shopper_ua_hash":"hash",
+      "order_id":"order_id",
+      "order_key":"order_key",
+      "order_number":"order_number",
+      "payment_type":"single",
+      "site_url":"http:\/\/wcpay.test"
+   },
+   "payment_method":"pm_mock",
+   "status":"succeeded"
+}
+```
+</details>
