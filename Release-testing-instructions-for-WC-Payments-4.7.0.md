@@ -1,0 +1,1 @@
+Placeholder for adding instructions for WC Payments 4.7.0.
