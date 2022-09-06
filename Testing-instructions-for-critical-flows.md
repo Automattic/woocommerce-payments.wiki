@@ -117,17 +117,17 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 1. Create a new site, complete setup wizard using United States address as a store address and selecting WC Payments on Business Details step.
 
-![](https://cldup.com/5k5-qpHWVQ.png)
+![](![5k5-qpHWVQ.png](https://user-images.githubusercontent.com/1527164/188526583-3bed076f-ff03-490c-ab10-981915bd8104.png))
 
 2. On the Home screen select Setup WooCommerce Payments task to trigger KYC flow.
 
 3. After KYC flow completion you should be redirected to the setup payment methods task screen.
 
-![](https://cldup.com/CQMqPFtxmZ.png)
+![](![CQMqPFtxmZ.png](https://user-images.githubusercontent.com/1527164/188526584-3136b137-70dc-4570-a9dd-26d39e0aec28.png))
 
 4. Go to Payments > Settings page to confirm the account is created and its status displayed.
 
-![](https://cldup.com/ZtRkIpO95d.png)
+![](![ZtRkIpO95d.png](https://user-images.githubusercontent.com/1527164/188526581-a2dd96c5-8498-41fe-826a-efe4603418f4.png))
 
 ## Onboard via WooCommerce Task List
 
@@ -141,7 +141,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 4. Go to **Payments > Settings** page to confirm the account is created and its status displayed.
 
-![](https://cldup.com/68VvG7tIAP.png)
+![](![68VvG7tIAP.png](https://user-images.githubusercontent.com/1527164/188526580-060f881d-4a0b-485e-bfb4-d86bacee6a10.png))
 
 ## Manual plugin installation and setup
 
@@ -168,7 +168,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 1. Go to the Payments &raquo; Settings page, and make sure the "Enable payments via saved cards" setting is enabled.
 1. Go to the store page, add a product to the cart and proceed to checkout.
 1. Fill in form details and checkout using one of the test cards (e.g. 4242 4242 4242 4242). Check Save payment information checkbox.
-![](https://cldup.com/lwiNMoKXdJ.png)
+![](![lwiNMoKXdJ.png](https://user-images.githubusercontent.com/1527164/188526582-3b52f2ab-e237-4cfa-9186-d427b51e2995.png))
 1. Order should be submitted successfully.
 
 ## Checkout with saved card
@@ -201,7 +201,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 > Payment Request without the live account can only be tested with Chrome browser and its **Payment Request Button** feature.
 
 1. Enable **Payment Request** under **Payment > Settings** page and save settings.
-![Payment Request settings](https://cldup.com/_zRYyA57dE.png)
+![Payment Request settings](![_zRYyA57dE.png](https://user-images.githubusercontent.com/1527164/188526577-66f7ac85-0218-40cb-8103-c0a4722023f3.png))
 2. Ensure that the store is accessible via public HTTPS URL (e.g. with Jurassic Ninja).
 3. Add a real valid credit card to [Chrome Payment settings](chrome://settings/payments). Test card used to work but no longer. See https://github.com/Automattic/woocommerce-payments/issues/4092.
 
@@ -478,11 +478,11 @@ Enable ability to add iDeal UPE method for merchants.
 ## Manual capture
 
 1. Using Merchant account enable **Manual capture** on **Payments > Settings** page and save settings.
-![](https://cldup.com/ArY-byq1_h.png)
+![](![ArY-byq1_h.png](https://user-images.githubusercontent.com/1527164/188526579-ab24fd59-c4c2-41c8-9cb8-c46fe3dcf634.png))
 1. Follow normal card checkout flow as a Shopper to make a purchase. Take a note of order number created.
 1. Using Merchant account go **WooCommerce > Orders** page and open the order created above. The order should have status `On Hold`.
 1. In the order sidebar choose **Capture charge** in Order actions dropdown and click `>` button next to it. After page reload the order should change status to `Processing` and notes should be added to the order about successful charge.
-![](https://cldup.com/no0wYzvzEF.png)
+![](![no0wYzvzEF.png](https://user-images.githubusercontent.com/1527164/188526578-5c1f6a56-04de-42a1-afec-a36c9558c49b.png))
 
 ## Full refund
 
@@ -520,18 +520,18 @@ Enable ability to add iDeal UPE method for merchants.
 ## Add new payment method
 
 1. As a Shopper navigate to 'My account -> Payment methods' and click 'Add payment method' button.
-2. Observe the following form:![](https://cldup.com/lU-pibu08y.png).
+2. Observe the following form:![](![lU-pibu08y.png](https://user-images.githubusercontent.com/1527164/188526575-be8579b3-0952-480f-a686-21d54fa86874.png)).
 3. Fill the form in with card number `4242424242424242`, expiration date in future, and any CVC code.
 4. Click 'Add payment method' button.
 5. Observe 'Payment method successfully added.' success message.
-6. Observe the payment method listed: ![](https://cldup.com/SuZZsx2JMH.png)
+6. Observe the payment method listed: ![](![SuZZsx2JMH.png](https://user-images.githubusercontent.com/1527164/188526572-baeffaec-0a9b-45c6-86c8-428f75c97ac2.png))
 
 ## Delete payment method
 
 1. After a payment method being added in 'Add new payment method', note the 'Delete' button located on the right side of the payment method entry.
 2. Click the 'Delete' button.
 3. Observe 'Payment method deleted.' success message.
-4. Observe the payment method is not listed anymore: ![](https://cldup.com/1ZfoqvNcFF.png)
+4. Observe the payment method is not listed anymore: ![](![1ZfoqvNcFF.png](https://user-images.githubusercontent.com/1527164/188526574-88210f9e-7fcb-4fab-a710-de94bcd5b904.png))
 
 ## View transactions
 
@@ -552,7 +552,7 @@ Enable ability to add iDeal UPE method for merchants.
 ## Search transactions
 
 1. As a Merchant, navigate to 'Payments -> Transactions'.
-2. Note the search element in the transaction list: ![](https://cldup.com/2B1KDg0fHh.png).
+2. Note the search element in the transaction list: ![](![2B1KDg0fHh.png](https://user-images.githubusercontent.com/1527164/188526573-56c70066-cb25-4537-a3f4-73cfb5a873db.png)).
 3. Remove the search element content and type in an order number, wait for autocompletion and click the value it suggests (e.g. 'Order #001').
 4. Ensure the listing updated and contains only entries satisfying the filter and the totals are reflecting the proper amount of transactions.
 5. Remove the search element content and type in a customer name, wait for autocompletion and click the value it suggests (e.g. 'Customer Name (email)').
@@ -562,7 +562,7 @@ Enable ability to add iDeal UPE method for merchants.
 
 1. As a Merchant, navigate to 'Payments -> Transactions'.
 2. Apply a date filter, and date sorting to the transactions list.
-3. Note the 'Download' element in the transaction list: ![](https://cldup.com/Lk38d_yfSS.png).
+3. Note the 'Download' element in the transaction list: ![](![Lk38d_yfSS.png](https://user-images.githubusercontent.com/1527164/188526571-140970bf-9ea8-40ac-9e00-8eb5d75624b1.png)).
 4. Click it and open the created file.
 5. Ensure the document entries are matching the list contents.
 
@@ -570,25 +570,33 @@ Enable ability to add iDeal UPE method for merchants.
 
 1. As a Merchant, navigate to 'Payments -> Transactions'.
 2. Click on a transaction entry for a card payment.
-3. Observe the page content, it should be similar to this screenshot: ![](https://cldup.com/aNudUhozdn.png)
+3. Observe the page content, it should be similar to this screenshot: ![](![aNudUhozdn.png](https://user-images.githubusercontent.com/1527164/188526576-402bb7b3-1636-4eb8-8336-75a4dbf4ef21.png))
 4. Ensure the timeline contains similar entries.
 5. Ensure the data (order total, fees, dates, and card number) are matching between all 3 blocks.
 
 ## View deposits
 
-1. As a Merchant, navigate to 'Payments -> Deposits'.
-3. Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.
-4. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
+⚠️ This flow is currently not testable due to the changes introduced in 2422-gh-Automattic/woocommerce-payments-server.
+
+Team Helix will update this section when this flow is once agian in a testable state.
+
+1. ~As a Merchant, navigate to 'Payments -> Deposits'.~
+2. ~Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.~
+3. ~Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.~
 
 ## View destinations for deposits with status "Estimated"
 
-1. Ensure Multi-Currency is enabled on your store by adding at least one extra currency and enabling the currency switcher widget using [these instructions](https://woocommerce.com/document/payments/currencies/multi-currency-setup/).
-1. Ensure the account has at least 2 payout bank accounts (e.g. CAD and USD) by following [these instructions](https://woocommerce.com/document/payments/currencies/multiple-deposit-currencies/#section-1).
-1. Make 2 test purchases on the store, one in USD and one in CAD (make sure you use testing cards in the correct currency, see the [Stripe docs](https://stripe.com/docs/testing) for currency-specific cards).
-1. Navigate to `/wp-admin/admin.php?page=wc-admin&path=/payments/deposits`
-1. Observe the "Bank account" column contains the deposit destination.
-1. Click on a deposit to view the deposit details screen.
-1. Observe the deposit destination appears in the top left under the deposit status (i.e. "Estimated")
+⚠️ This flow is currently not testable due to the changes introduced in 2422-gh-Automattic/woocommerce-payments-server.
+
+Team Helix will update this section when this flow is once agian in a testable state.
+
+1. ~Ensure Multi-Currency is enabled on your store by adding at least one extra currency and enabling the currency switcher widget using [these instructions](https://woocommerce.com/document/payments/currencies/multi-currency-setup/).~
+1. ~Ensure the account has at least 2 payout bank accounts (e.g. CAD and USD) by following [these instructions](https://woocommerce.com/document/payments/currencies/multiple-deposit-currencies/#section-1).~
+1. ~Make 2 test purchases on the store, one in USD and one in CAD (make sure you use testing cards in the correct currency, see the [Stripe docs](https://stripe.com/docs/testing) for currency-specific cards).~
+1. ~Navigate to `/wp-admin/admin.php?page=wc-admin&path=/payments/deposits`~
+1. ~Observe the "Bank account" column contains the deposit destination.~
+1. ~Click on a deposit to view the deposit details screen.~
+1. ~Observe the deposit destination appears in the top left under the deposit status (i.e. "Estimated")~
 
 ## Dispute created notifications
 
@@ -660,7 +668,7 @@ Testing Instructions
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Shopper purchase the product using a test card.
 3. Navigate to 'My account -> Subscriptions'.
-4. Ensure the new subscription is listed there: ![](https://cldup.com/_iOarYXPcF.png).
+4. Ensure the new subscription is listed there: ![](![_iOarYXPcF.png](https://user-images.githubusercontent.com/1527164/188526570-e9399184-01f2-48a4-b254-d4cd5b555841.png)).
 5. Ensure 'Subscription' link and 'View' button are opening.
 
 ## Purchaser free trial subscription
