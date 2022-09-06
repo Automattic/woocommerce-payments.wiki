@@ -576,7 +576,7 @@ Enable ability to add iDeal UPE method for merchants.
 
 ## View deposits
 
-⚠️ This flow is currently not testable due to the changes introduced in 2422-gh-Automattic/woocommerce-payments-server.
+⚠️ This flow is currently not testable due to the changes introduced in woocommerce-payments-server#2422.
 
 Team Helix will update this section when this flow is once agian in a testable state.
 
@@ -586,7 +586,7 @@ Team Helix will update this section when this flow is once agian in a testable s
 
 ## View destinations for deposits with status "Estimated"
 
-⚠️ This flow is currently not testable due to the changes introduced in 2422-gh-Automattic/woocommerce-payments-server.
+⚠️ This flow is currently not testable due to the changes introduced in woocommerce-payments-server#2422.
 
 Team Helix will update this section when this flow is once agian in a testable state.
 
