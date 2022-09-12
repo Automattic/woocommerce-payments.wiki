@@ -180,9 +180,11 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ## Checkout with SCA card
 
-Follow the steps for checkout with normal card (above) but use one of the SCA cards: https://stripe.com/docs/testing#regulatory-cards. When placing the order an additional modal should be displayed to confirmat card authorisation.
+Follow the steps for checkout with normal card (above) but use one of the SCA cards: https://stripe.com/docs/testing#regulatory-cards. When placing the order an additional modal should be displayed to confirm card authorisation.
 
 ## Checkout failures (with various cards)
+
+**Note:** When testing card failures, make sure you keep the failures under 10 in a lapse of 5 minutes. Passing this threshold results in the Card Testing Prevention flag being enabled for your account, which will prevent you from using test cards when testing other flows. This flag can be lifted, but it's simpler to avoid it.
 
 Follow the steps for checkout with a normal card but using the following test cards:
 
@@ -813,6 +815,8 @@ To test this. You'll need [Subscriptions Pro](https://woocommerce.com/products/w
 6. Ensure you are landed on to order overview page.
 
 ## Blocks: Checkout failures (with various cards)
+
+**Note:** When testing card failures, make sure you keep the failures under 10 in a lapse of 5 minutes. Passing this threshold results in the Card Testing Prevention flag being enabled for your account, which will prevent you from using test cards when testing other flows. This flag can be lifted, but it's simpler to avoid it.
 
 1. Add products to the cart.
 2. Open a test page with 'Checkout' block.
