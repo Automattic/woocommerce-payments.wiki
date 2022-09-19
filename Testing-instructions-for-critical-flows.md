@@ -48,6 +48,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Save evidence](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#save-evidence)
 * [Winning dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#winning-dispute)
 * [Losing dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#losing-dispute)
+* [Transaction / Dispute / Deposit details for large dataset](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#)
 
 ### WC Subscriptions integration: Shopper
 
@@ -656,6 +657,26 @@ Testing Instructions
 6. Ensure the list contains the evidence and it is in 'Lost' status.
 7. Ensure merchant receives an email with the title  'You lost a dispute for ... (ch_...)'.
 8. Ensure the email properly states the order total in 'The disputed charge is for ... USD. This amount, plus a $15.00 USD ...'.
+
+## Transaction / Dispute / Deposit details for large dataset
+
+We prepared one JN site with a "large" (i.e. > 50 transactions, a few disputes and deposits) dataset: https://shaggy-loris.jurassic.ninja/wp-admin.
+Please refer to the Call for testing post for credentials, or ask the release lead in case it's missing
+
+1. Purchase a product using a test card for disputes (https://stripe.com/docs/testing#disputes)
+2. Visit Payments > Transactions and make sure that everything displayed looks correct
+   - Each column shows the expected value (amount, number, name, ...)
+   - `Order #`, `Customer`, and `Deposit date` columns have links to another place (like the Order details screen for the Order # column)
+   - None of the columns are blank or wrongly formatted (like N/A for the Order # column)
+3. Visit Payments > Disputes and make sure that everything displayed looks correct
+   - Each column shows the expected value (reason, status, dates, ...)
+   - `Order #` and `Customer` columns have links to another place (like the Order details screen for the Order # column)
+   - Each row has a link to the related dispute overview page
+   - None of the columns are blank or wrongly formatted
+2. Visit Payments > Deposits and make sure that everything displayed looks correct
+   - Each column shows the expected value (amount, status, date, ...)
+   - Each row has a link to the transactions included in that particular deposit
+   - None of the columns are blank or wrongly formatted
 
 ## Purchase subscription product
 
