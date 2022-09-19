@@ -669,6 +669,7 @@ Please refer to the Call for testing post for credentials, or ask the release le
    - `Order #`, `Customer`, and `Deposit date` columns have links to another place (like the Order details screen for the Order # column)
    - None of the columns are blank or wrongly formatted (like N/A for the Order # column)
 3. Visit Payments > Disputes and make sure that everything displayed looks correct
+   - Please ignore disputes before September
    - Each column shows the expected value (reason, status, dates, ...)
    - `Order #` and `Customer` columns have links to another place (like the Order details screen for the Order # column)
    - Each row has a link to the related dispute overview page
