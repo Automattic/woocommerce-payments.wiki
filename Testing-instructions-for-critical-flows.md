@@ -578,27 +578,19 @@ Enable ability to add iDeal UPE method for merchants.
 
 ## View deposits
 
-⚠️ This flow is currently not testable due to the changes introduced in woocommerce-payments-server#2422.
-
-Team Helix will update this section when this flow is once agian in a testable state.
-
-1. ~As a Merchant, navigate to 'Payments -> Deposits'.~
-2. ~Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.~
-3. ~Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.~
+1. As a Merchant, navigate to 'Payments -> Deposits'.
+2. Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.
+3. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
 
 ## View destinations for deposits with status "Estimated"
 
-⚠️ This flow is currently not testable due to the changes introduced in woocommerce-payments-server#2422.
-
-Team Helix will update this section when this flow is once agian in a testable state.
-
-1. ~Ensure Multi-Currency is enabled on your store by adding at least one extra currency and enabling the currency switcher widget using [these instructions](https://woocommerce.com/document/payments/currencies/multi-currency-setup/).~
-1. ~Ensure the account has at least 2 payout bank accounts (e.g. CAD and USD) by following [these instructions](https://woocommerce.com/document/payments/currencies/multiple-deposit-currencies/#section-1).~
-1. ~Make 2 test purchases on the store, one in USD and one in CAD (make sure you use testing cards in the correct currency, see the [Stripe docs](https://stripe.com/docs/testing) for currency-specific cards).~
-1. ~Navigate to `/wp-admin/admin.php?page=wc-admin&path=/payments/deposits`~
-1. ~Observe the "Bank account" column contains the deposit destination.~
-1. ~Click on a deposit to view the deposit details screen.~
-1. ~Observe the deposit destination appears in the top left under the deposit status (i.e. "Estimated")~
+1. Ensure Multi-Currency is enabled on your store by adding at least one extra currency and enabling the currency switcher widget using [these instructions](https://woocommerce.com/document/payments/currencies/multi-currency-setup/).
+1. Ensure the account has at least 2 payout bank accounts (e.g. CAD and USD) by following [these instructions](https://woocommerce.com/document/payments/currencies/multiple-deposit-currencies/#section-1).
+1. Make 2 test purchases on the store, one in USD and one in CAD (make sure you use testing cards in the correct currency, see the [Stripe docs](https://stripe.com/docs/testing) for currency-specific cards).
+1. Navigate to `/wp-admin/admin.php?page=wc-admin&path=/payments/deposits`
+1. Observe the "Bank account" column contains the deposit destination.
+1. Click on a deposit to view the deposit details screen.
+1. Observe the deposit destination appears in the top left under the deposit status (i.e. "Estimated")
 
 ## Dispute created notifications
 
