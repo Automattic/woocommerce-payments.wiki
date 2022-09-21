@@ -34,6 +34,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant  | Disputes           | Save evidence                              | :white_check_mark:   |
 | Merchant  | Disputes           | Winning dispute                            | :white_check_mark:   |
 | Merchant  | Disputes           | Losing dispute                             | :white_check_mark:   |
+| Merchant  | Admin              | Transaction / Dispute / Deposit details for large dataset                             | :white_check_mark:   |
 | Merchant  | Admin              | View transactions                          | :white_check_mark:   |
 | Merchant  | Admin              | Filter transactions                        | :white_check_mark:   |
 | Merchant  | Admin              | Search transactions                        | :white_check_mark:   |
