@@ -660,7 +660,7 @@ Testing Instructions
 
 ## Transaction / Dispute / Deposit details for large dataset
 
-We prepared one JN site with a "large" dataset (> 50 transactions, a few disputes, and deposits): https://shaggy-loris.jurassic.ninja/wp-admin.
+We prepared one JN site with a "large" dataset (> 50 transactions, a few disputes, and deposits): https://continuing-beetle.jurassic.ninja/wp-admin/.
 Please refer to the Call for testing post for credentials, or ask the release lead in case it's missing. Make sure you upload the version provided for the plugin before following the below instructions.
 
 1. Purchase a product using a test card for disputes (https://stripe.com/docs/testing#disputes)
