@@ -24,3 +24,36 @@ You'll need a store with more than one currency added and orders in at least 2 d
 | Currency options | All currencies | EUR | ISK |
 |-|-|-|-|
 |<img width="325" alt="4446-currency-options" src="https://user-images.githubusercontent.com/7670276/194829950-2e44537b-4f32-4048-b42a-468d550533f7.png">|<img width="1225" alt="4446-all-currencies" src="https://user-images.githubusercontent.com/7670276/194829960-15e7af5a-22bb-414f-916c-d05ec11f0015.png">|<img width="1224" alt="4446-eur" src="https://user-images.githubusercontent.com/7670276/194829975-1991ca64-daf7-407b-b2dc-06beea01365a.png">|<img width="1221" alt="4446-isk" src="https://user-images.githubusercontent.com/7670276/194829984-7ee02f4c-e5a7-46a5-9d63-30e3d1077d75.png">|
+
+# UPE disable menu shift
+
+* Enable UPE in WCPay
+* Install and activate the latest version of the Gutenberg plugin
+* On the WCPay settings page, under "Payments accepted on checkout", click on the three dots next to the card heading
+  * Confirm that the dropdown shows up without altering the appearance of the card element
+
+Regression tests:
+* Install and activate the 13.2.2 version of the Gutenberg plugin
+*  Confirm that the dropdown we tested before shows up without altering the appearance of the card element
+
+* Deactivate Gutenberg
+* Confirm that the dropdown we tested before shows up without altering the appearance of the card element
+
+**Before**
+
+![gih](https://user-images.githubusercontent.com/273592/193882562-24cd9829-6204-49fc-b743-90025d73a4c0.gif)
+
+**After**
+
+![iqvjO0.gif](https://user-images.githubusercontent.com/41606954/194157068-559898df-f796-48bf-b120-3a2b75c4a03c.gif)
+
+# Decode HTML in format currency for rendering currency symbols
+- Set up an account with CHF currency.
+  - Select`CH` in the Stripe connect screen when selecting mobile code in first screen and then update currency to `CHF` in the bank selecting screen.
+- Ensure the payments overview screen renders `CHF` currency properly.
+- Since `formatCurrency` is used in other places like Transaction list and transaction details, this should fix the same issue in those places as well.
+
+<img width="671" alt="Screenshot 2022-10-03 at 3 02 05 PM" src="https://user-images.githubusercontent.com/68396823/193545436-d7c65f45-c0c0-4434-a6a9-564a13a8ae88.png">
+
+
+<img width="1340" alt="Screenshot 2022-10-03 at 3 02 24 PM" src="https://user-images.githubusercontent.com/68396823/193545506-2210cd28-8c46-4601-a532-da8a84bf6ae5.png">
