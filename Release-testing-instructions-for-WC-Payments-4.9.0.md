@@ -64,6 +64,8 @@ You'll need a store where the WCPayments plugin is installed, but onboarding has
 
 - As a new account visit the Payments page.
 - Verify the new notice is visible - check the WooCommerce Payments link takes the user to the plugin page for WooCommerce Payments. 
+
 <img width="681" alt="Screenshot 2022-10-14 at 10 58 31" src="https://user-images.githubusercontent.com/11770181/195819649-fd05c1c6-8167-4bf6-8231-0083ad25bbf5.png">
+
 - Click "Learn more about how to receive payouts.". Verify a modal opens. 
 - Verify the modal closes when either the Got It button is clicked, or the close icon is clicked.
