@@ -1,11 +1,9 @@
-<!---
 # Support Platform Checkout from Checkout Blocks
 - Firstly ensure that everything works fine on the shortcode checkout page.
 - Edit your `Checkout` page and instead of `shortcode-checkout` select the `Checkout` block.
 - Go to the merchant store, add some products to the cart and go to the checkout page (having Checkout Blocks)
 - Enter an existing Platform Checkout user email, it should prompt the OTP modal. Filling in the correct OTP should redirect to the Platform Checkout page.
 - Entering a non-existing Platform Checkout user email should do nothing.
--->
 
 # Display analytics orders in customer currency
 You'll need a store with more than one currency added and orders in at least 2 different currencies.
@@ -69,3 +67,57 @@ You'll need a store where the WCPayments plugin is installed, but onboarding has
 
 - Click "Learn more about how to receive payouts.". Verify a modal opens. 
 - Verify the modal closes when either the Got It button is clicked, or the close icon is clicked.
+
+# Fix platform checkout store logo preview
+
+- Go to _WooCommerce -> Settings -> Payments -> WooCommerce Payments_ and enable `WooPay`. Go to `Customize` and upload a logo. The preview of the logo should be present.
+- Go to merchant store, add some product to cart, the go to the checkout page. Complete OTP verification for `WooPay` and get redirected to the platform checkout page. The store logo should be present there.
+
+# Save tokens for Link payment method
+
+* **Scenario 1**
+* Create a new subscription order and pay it using Link
+* Payment should be completed
+* The payment of renewal for the subscription should be processed without errors. To check this, use a 1 day subscription renewal.
+* Subscription fee should be applied
+* **Scenario 2**
+* Create a new subscription with 1 day trial version order and pay it using Link
+* Payment should be completed
+* The payment for the subscription should be processed without errors after the trial ends.
+* Subscription fee should be applied
+* **Scenario 3**
+* Install [Woocommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/)
+* When WCS is enabled it will take over the subscription functionality and will be managed by WCS.
+* In order to trigger subscription renewals, you can follow the steps [ [here](https://woocommerce.com/document/testing-subscription-renewal-payments/) ]
+* Repeat the tests above. 
+* Subscription fee should NOT be applied.
+
+Notes: 
+1. In order to test the built-in subscription, you have to create a 1day subscription and wait for Stripe to renew the subscription. You cannot test it with Stripe's Subscription Clocks, because this will create a duplicate customer, and a new payment method ( credit card payment method ). 
+2. If the subscription is not renewed after 1 day on client side, you can check the events on Stripe side for that subscription because you might have the listen webhook closed on your local when Stripe renewed the subscription.
+3. [Subscriptions plugin](https://woocommerce.com/products/woocommerce-subscriptions/) overlaps the built in subscriptions.
+4. In order to test the subscriptions plugin, please use the steps from [here](https://woocommerce.com/document/testing-subscription-renewal-payments/). 
+
+# Additional info about the KYC process needs to be displayed as an optional modal
+
+* As a new account (You can use dev tools to Force onboarding and act as disconnected from WCPay), visit the `Payments` page.
+* Verify the new notice is visible - check the WooCommerce Payments link works, and check that the copy reads well.
+* Click the link to open the modal.
+* Verify the modal opens. Double check the content to ensure it reads well with no typos.
+* Verify the modal closes when either the `Got It` button is clicked, or the close icon is clicked.
+
+# Fix otp modal when auto redirecting to platform checkout
+
+- Add a product to the cart and go to the checkout page
+- Use an email that exists in WooPay and complete the purchase paying via WooPay
+- Again, add a product to the cart and go to the checkout page
+- Wait for a few seconds. Auto redirection should start
+- Confirm in the network tab that no `email/exists` request was made.
+
+# Prevent WooPay OTP after click Place Order button
+
+* On the merchant store, log in with a user that's registered in WooPay (you can also finish an order on WooPay and then try to order again, this way the e-mail field will be pre-filled).
+* Add a product to the cart and proceed to check out.
+* Click on "Place Order" before the email field receives focus.
+* The SMS OTP modal should not be shown as the request to the WooPay `/exists` page was aborted.
+
