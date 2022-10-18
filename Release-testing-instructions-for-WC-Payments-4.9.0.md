@@ -98,15 +98,6 @@ Notes:
 3. [Subscriptions plugin](https://woocommerce.com/products/woocommerce-subscriptions/) overlaps the built in subscriptions.
 4. In order to test the subscriptions plugin, please use the steps from [here](https://woocommerce.com/document/testing-subscription-renewal-payments/). 
 
-# Additional info about the KYC process needs to be displayed as an optional modal
-
-* As a new account, visit the `Payments` page.
-* There should be a new notice with a light purple background underneath the heading that reads `You're only steps away from getting paid`.
-* Click the `WooCommerce Payments` link in this notice and verify that it opens a new page with a description of the plugin.
-* Click the text that says `You're only steps away from getting paid`.
-* Verify that a modal opens. The modal should contain information about how to verify the user's identity.
-* Verify the modal closes when either the `Got It` button is clicked, or the close icon is clicked.
-
 # Fix otp modal when auto redirecting to platform checkout
 
 - Add a product to the cart and go to the checkout page
