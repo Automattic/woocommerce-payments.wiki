@@ -100,10 +100,11 @@ Notes:
 
 # Additional info about the KYC process needs to be displayed as an optional modal
 
-* As a new account (You can use dev tools to Force onboarding and act as disconnected from WCPay), visit the `Payments` page.
-* Verify the new notice is visible - check the WooCommerce Payments link works, and check that the copy reads well.
-* Click the link to open the modal.
-* Verify the modal opens. Double check the content to ensure it reads well with no typos.
+* As a new account, visit the `Payments` page.
+* There should be a new notice with a light purple background underneath the heading that reads `You're only steps away from getting paid`.
+* Click the `WooCommerce Payments` link in this notice and verify that it opens a new page with a description of the plugin.
+* Click the text that says `You're only steps away from getting paid`.
+* Verify that a modal opens. The modal should contain information about how to verify the user's identity.
 * Verify the modal closes when either the `Got It` button is clicked, or the close icon is clicked.
 
 # Fix otp modal when auto redirecting to platform checkout
