@@ -3,10 +3,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ## Reference
 
 ### Shopper
-
-* [Onboard via WooCommerce setup wizard](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard)
-* [Onboard via WooCommerce Task List](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-task-list)
-* [Manual plugin installation and setup](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation-and-setup)
 * [Checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card)
 * [Save card at checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#save-card-at-checkout)
 * [Checkout with saved card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-saved-card)
@@ -29,14 +25,16 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [UPE - iDeal method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#ideal-upe-method)
 
 ### Merchant
-
+* [Open admin area as non-admin](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#open-admin-area-as-non-admin)
+* [Onboard via WooCommerce setup wizard](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard)
+* [Onboard via WooCommerce Task List](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-task-list)
+* [Manual plugin installation and setup](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation-and-setup)
 * [Manual capture](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-capture)
 * [Full refund](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#full-refund)
 * [Partial refund](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#partial-refund)
 * [Refund failure](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#refund-failure)
 * [Add new payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-new-payment-method)
 * [Delete payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#delete-payment-method)
-* [Open admin area as non-admin](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#open-admin-area-as-non-admin)
 * [View transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-transactions)
 * [Filter transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#filter-transactions)
 * [Search transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#search-transactions)
@@ -112,48 +110,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 #### Checkout with a normal credit card
 - Follow the [checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card) listed for the single site flow.
-
-## Onboard via WooCommerce setup wizard
-
-_Note: this flow downloads and installs the latest plugin version from WordPress.org._
-
-1. Create a new site, complete setup wizard using United States address as a store address and selecting WC Payments on Business Details step.
-
-![](![5k5-qpHWVQ.png](https://user-images.githubusercontent.com/1527164/188526583-3bed076f-ff03-490c-ab10-981915bd8104.png))
-
-2. On the Home screen select Setup WooCommerce Payments task to trigger KYC flow.
-
-3. After KYC flow completion you should be redirected to the setup payment methods task screen.
-
-![](![CQMqPFtxmZ.png](https://user-images.githubusercontent.com/1527164/188526584-3136b137-70dc-4570-a9dd-26d39e0aec28.png))
-
-4. Go to Payments > Settings page to confirm the account is created and its status displayed.
-
-![](![ZtRkIpO95d.png](https://user-images.githubusercontent.com/1527164/188526581-a2dd96c5-8498-41fe-826a-efe4603418f4.png))
-
-## Onboard via WooCommerce Task List
-
-_Note: this flow downloads and installs the latest plugin version from WordPress.org._
-
-1. Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on **Business Details** step.
-
-2. On the Home screen select **Setup payments** task and install WooCommerce Payments from listed payment methods card. After plugin installation KYC flow should start automatically.
-
-3. After KYC flow completion you should be redirected back to the setup payment methods task screen.
-
-4. Go to **Payments > Settings** page to confirm the account is created and its status displayed.
-
-![](![68VvG7tIAP.png](https://user-images.githubusercontent.com/1527164/188526580-060f881d-4a0b-485e-bfb4-d86bacee6a10.png))
-
-## Manual plugin installation and setup
-
-1. Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on **Business Details** step.
-
-2. Follow instructions in the docs (https://docs.woocommerce.com/document/payments/#section-2) to manually install and set up WooCommerce Payments.
-
-3. After completing KYC flow you should be redirected to Account Overview Page (with the menu 'Payments' active).
-
-4. Make sure there is success note.
 
 
 ## Checkout with normal credit card
@@ -479,6 +435,49 @@ Enable ability to add iDeal UPE method for merchants.
 3. Try to pay with that card using the Payment Request button.
 4. Order should be completed successfully.
 
+## Open admin area as non-admin
+1. Open an incognito window
+2. As a Merchant go to wp-admin > Users > Add new user
+3. Create a new user with the editor role
+4. Log to wp-admin using the newly created user credentials
+5. Make sure no error shows up
+6. Execute again steps 3 and 4 during [onboarding](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard) and after onboarding
+
+## Onboard via WooCommerce setup wizard
+
+_Note: this flow downloads and installs the latest plugin version from WordPress.org._
+
+1. Create a new site, complete setup wizard using United States address as a store address and selecting WC Payments on Business Details step.
+
+![](![5k5-qpHWVQ.png](https://user-images.githubusercontent.com/1527164/188526583-3bed076f-ff03-490c-ab10-981915bd8104.png))
+
+2. On the Home screen select Setup WooCommerce Payments task to trigger KYC flow.
+3. After KYC flow completion you should be redirected to the setup payment methods task screen.
+
+![](![CQMqPFtxmZ.png](https://user-images.githubusercontent.com/1527164/188526584-3136b137-70dc-4570-a9dd-26d39e0aec28.png))
+
+4. Go to Payments > Settings page to confirm the account is created and its status displayed.
+
+![](![ZtRkIpO95d.png](https://user-images.githubusercontent.com/1527164/188526581-a2dd96c5-8498-41fe-826a-efe4603418f4.png))
+
+## Onboard via WooCommerce Task List
+
+_Note: this flow downloads and installs the latest plugin version from WordPress.org._
+
+1. Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on **Business Details** step.
+2. On the Home screen select **Setup payments** task and install WooCommerce Payments from listed payment methods card. After plugin installation KYC flow should start automatically.
+3. After KYC flow completion you should be redirected back to the setup payment methods task screen.
+4. Go to **Payments > Settings** page to confirm the account is created and its status displayed.
+
+![](![68VvG7tIAP.png](https://user-images.githubusercontent.com/1527164/188526580-060f881d-4a0b-485e-bfb4-d86bacee6a10.png))
+
+## Manual plugin installation and setup
+
+1. Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on **Business Details** step.
+2. Follow instructions in the docs (https://docs.woocommerce.com/document/payments/#section-2) to manually install and set up WooCommerce Payments.
+3. After completing KYC flow you should be redirected to Account Overview Page (with the menu 'Payments' active).
+4. Make sure there is success note.
+
 ## Manual capture
 
 1. Using Merchant account enable **Manual capture** on **Payments > Settings** page and save settings.
@@ -536,12 +535,6 @@ Enable ability to add iDeal UPE method for merchants.
 2. Click the 'Delete' button.
 3. Observe 'Payment method deleted.' success message.
 4. Observe the payment method is not listed anymore: ![](![1ZfoqvNcFF.png](https://user-images.githubusercontent.com/1527164/188526574-88210f9e-7fcb-4fab-a710-de94bcd5b904.png))
-
-## Open admin area as non-admin
-1. As a Merchant go to wp-admin > Users > Add new user
-2. Create a new user with the editor role
-3. Log to wp-admin using the newly created user credentials
-4. Make sure no error shows up
 
 ## View transactions
 
