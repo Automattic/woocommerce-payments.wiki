@@ -441,7 +441,7 @@ Enable ability to add iDeal UPE method for merchants.
 3. Create a new user with the editor role
 4. Log to wp-admin using the newly created user credentials
 5. Make sure no error shows up
-6. Execute again steps 3 and 4 during [onboarding](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard) and after onboarding
+6. Keep this tab open and execute again steps 3 and 4 while doing the [onboarding](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard) as an admin on another tab/browser repeat again after onboarding
 
 ## Onboard via WooCommerce setup wizard
 
