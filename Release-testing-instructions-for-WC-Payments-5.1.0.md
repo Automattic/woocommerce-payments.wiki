@@ -10,7 +10,7 @@ Run these tests with the setting enabled, and check if the checkout works as exp
 > **Note:** No need to test this every time, just seeing this once will be enough before activating the toggle 
 * Open network tab on chrome developer tools before you switch to the Checkout page.
 * Switch to checkout page
-* On the response to the `wc-ajax=create_payment_intent` or `wc-ajax=create_setup_intent` calls, you should see a `data.client_secret` key  with this pattern: `pi_xxx_secret_yyy`
+* On the response to the `wc-ajax=wcpay_create_payment_intent` or `wc-ajax=wcpay_create_setup_intent` calls, you should see a `data.client_secret` key  with this pattern: `pi_xxx_secret_yyy`
 
 ### After switching the toggle: 
 * The `data.client_secret` should be seen as encrypted.
