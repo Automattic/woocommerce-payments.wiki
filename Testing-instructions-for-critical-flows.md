@@ -969,3 +969,52 @@ Users will have a configurable currency switcher on their widget areas, which th
 1. Go to the shop page. Prices should be displayed in your selected currency.
 1. Add some items to the cart and go to the cart page, click `Proceed to checkout`, then click `Place order` on the checkout page. Use a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
 1. Order should be completed correctly.
+
+## Manual capture from Uncaptured tab in Transactions page
+1. Using Merchant account enable **Issue an authorization on checkout, and capture later** on _Transactions_ section of **Payments > Settings** page and save settings.
+2. Follow normal card checkout flow as a Shopper to make a purchase. Take a note of order number created.
+3. Using Merchant account go to **Payments > Transactions**. Check there is an **Uncaptured** tab next to **Transactions** tab.
+
+<img width="431" alt="Screenshot 2022-11-23 at 16 58 10" src="https://user-images.githubusercontent.com/1553182/203592042-5132f89d-9bec-44af-bcc2-bb09db2ce5f6.png">
+
+4. Click on  **Uncaptured** tab. Check there is a table of **Uncaptured transactions**, similar to this screenshot:
+
+<img width="1289" alt="Screenshot 2022-11-23 at 17 02 34" src="https://user-images.githubusercontent.com/1553182/203592928-b64f9139-c4db-4c0c-9284-c245d44ac1c6.png">
+
+5. In the **Uncaptured transactions** table, locate the row with the order you created in previous step. Note it and click on 'Capture' button.
+6. Check that the button shows a loading state.
+7. After a moment, check that a notification appears informing that the order was successfully captured.
+
+<img width="363" alt="Screenshot 2022-11-23 at 13 55 58" src="https://user-images.githubusercontent.com/1553182/203593337-25959c83-d23c-455e-94b0-5717911eaebe.png">
+
+8. Click on **Transactions** tab. Check that a new row of type Charge is added to the table for the order you just captured.
+
+## Manual capture from payment details page
+1. Using Merchant account enable **Issue an authorization on checkout, and capture later** on _Transactions_ section of **Payments > Settings** page and save settings.
+2. Follow normal card checkout flow as a Shopper to make a purchase. Take a note of order number created.
+3. Using Merchant account go to **Payments > Transactions**. Check there is an **Uncaptured** tab next to **Transactions** tab.
+4. Click on  **Uncaptured** tab. Check there is a table of **Uncaptured transactions**, similar to this screenshot:
+
+<img width="431" alt="Screenshot 2022-11-23 at 16 58 10" src="https://user-images.githubusercontent.com/1553182/203592042-5132f89d-9bec-44af-bcc2-bb09db2ce5f6.png">
+
+5. In the **Uncaptured transactions** table, click on the row with the order you created in previous step. It will take you to the payment details page.
+6. In the payment details page, check that there is a section that contains information about the capture deadline and a **Capture** button, like in this screenshot:
+
+<img width="1067" alt="Screenshot 2022-11-23 at 17 06 59" src="https://user-images.githubusercontent.com/1553182/203593840-b3c81574-e759-411d-9ca7-1179decef3cf.png">
+
+7. Click on 'Capture' button.
+8. Check that the button shows a loading state.
+7. After a moment, check that a notification appears informing that the order was successfully captured and that the Capture button and deadline disappears.
+
+<img width="363" alt="Screenshot 2022-11-23 at 13 55 58" src="https://user-images.githubusercontent.com/1553182/203593934-055d5614-e7c2-4da3-9ad9-94be44f0917f.png">
+
+8. Check that the **Timeline** section is updated: payment successfully charged, amount added to next deposit and payment status changed to Paid
+
+<img width="1054" alt="Screenshot 2022-11-23 at 15 53 07" src="https://user-images.githubusercontent.com/1553182/203594388-f87242af-f40d-427c-99e4-301ba47a367e.png">
+
+
+## View Uncaptured transactions in Transactions page
+1. Using Merchant account enable **Issue an authorization on checkout, and capture later** on _Transactions_ section of **Payments > Settings** page and save settings.
+2. Follow normal card checkout flow as a Shopper to make a purchase.
+3. Using Merchant account go to **Payments > Transactions**. Check there is an **Uncaptured** tab next to **Transactions** tab and click it.
+4. Check the totals rendered at the bottom of the table are correct.
