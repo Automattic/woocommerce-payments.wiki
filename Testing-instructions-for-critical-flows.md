@@ -48,6 +48,10 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Winning dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#winning-dispute)
 * [Losing dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#losing-dispute)
 * [Transaction / Dispute / Deposit details for large dataset](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#transaction--dispute--deposit-details-for-large-dataset)
+* [Manual capture from Uncaptured tab in Transactions page](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-capture-from-uncaptured-tab-in-transactions-page)
+* [Manual capture from payment details page](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-capture-from-payment-details-page)
+* [View Uncaptured transactions in Transactions page](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-uncaptured-transactions-in-transactions-page)
+
 
 ### WC Subscriptions integration: Shopper
 
