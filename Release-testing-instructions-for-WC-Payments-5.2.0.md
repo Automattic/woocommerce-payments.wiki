@@ -1,4 +1,4 @@
-## When deactivating WCPay plugin, warn merchant that active WCPay Subscriptions will continue collecting payment - #5169
+## When deactivating WCPay plugin, warn merchant that active WCPay Subscriptions will continue collecting payment - [PR#5169](https://github.com/Automattic/woocommerce-payments/pull/5169)
 
 #### **Basic setup**
 
