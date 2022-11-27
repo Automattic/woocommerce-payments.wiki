@@ -30,5 +30,8 @@ Reactivate WCPay & ensure you have an active subscription (`Basic setup` above).
 
 1. Go to `Dashboard > WooCommerce > Subscriptions`. 
 2. Find active subscriptions - should have green `Active` status.
+
+<img width="1148" alt="Screenshot 2022-11-28 at 10 06 18 AM" src="https://user-images.githubusercontent.com/4167300/204159755-1a876e50-d21d-4218-855c-df81da77cd5d.png">
+
 3. In status column, click `Suspend` link.
 4. Repeat **`Deactivate WCPay Plugin`** test steps. The modal should not be displayed.
