@@ -14,9 +14,12 @@ You should now have an active WCPay Subscription.
 1. Go to `Dashboard > Plugins`.
 2. Scroll down to `WooCommerce Payments`.
 3. Click `Deactivate`. 
-   - You should see the modal above.
+   - You should see the following modal warning:
+
+<img width="1082" alt="Screenshot 2022-11-28 at 9 29 42 AM" src="https://user-images.githubusercontent.com/4167300/204159694-7232f448-c31c-4f8f-8186-eb04fed779a9.png">
+
 4. Click `Cancel`
-   - WCPay should still be active, zero impact on anything.
+   - WCPay should still be active.
 5. Repeat step 3 - click `Deactivate`.
 6. Click `Yes, deactivate WooCommerce Payments` - you accept that subscriptions will continue renewing, you have a plan for how to handle that (e.g. reactivate plugin, this is temporary).
    - Plugin should deactivate as normal.
