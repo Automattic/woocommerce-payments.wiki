@@ -43,3 +43,6 @@ A small change was made to how currency rates are fetched from the server. This 
 1. Using a new store, onboard a new WCPay account.
 2. Go to `WooCommerce > Settings > General` and set the `Currency` to United State Dollars (`USD`).
 3. After onboarding is complete, go to `WooCommerce > Settings > Multi-Currency`. Click `Add currencies`, and add a few different currencies (e.g. Japanese Yen, Euros, British Pounds, Australian Dollars). Save the change. You should see all of the currencies you selected in the `Enabled currencies` section, along with their exchange rate. Verify that the exchange rate looks sensible for each, based on the conversion rate from USD into the currency. (You can use a currency exchange site to check the current rate. It doesn't need to be exact, because the rates are cached and there are fluctuations. But if the current rate of USD -> EUR is 0.94671102, we'd expect the value displayed in WCPay to be correct to 2DP (0.94 or 0.95 in this case).
+
+<img width="1050" alt="Screenshot 2022-12-12 at 10 50 31" src="https://user-images.githubusercontent.com/11770181/207027009-c660c169-16c8-4abe-a213-0b9c95fd5e4f.png">
+
