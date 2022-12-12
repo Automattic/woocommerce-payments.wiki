@@ -35,3 +35,11 @@ Reactivate WCPay & ensure you have an active subscription (`Basic setup` above).
 
 3. In status column, click `Suspend` link.
 4. Repeat **`Deactivate WCPay Plugin`** test steps. The modal should not be displayed.
+
+## Ensure Currency Rates are getting pulled correctly from the server - [PR#2737](https://github.com/Automattic/woocommerce-payments-server/pull/2737)
+
+A small change was made to how currency rates are fetched from the server. This will ensure they are still working correctly.
+
+1. Using a new store, onboard a new WCPay account.
+2. Go to `WooCommerce > Settings > General` and set the `Currency` to United State Dollars (`USD`).
+3. After onboarding is complete, go to `WooCommerce > Settings > Multi-Currency`. Click `Add currencies`, and add a few different currencies (e.g. Japanese Yen, Euros, British Pounds, Australian Dollars). Save the change. You should see all of the currencies you selected in the `Enabled currencies` section, along with their exchange rate. Verify that the exchange rate looks sensible for each, based on the conversion rate from USD into the currency. (You can use a currency exchange site to check the current rate. It doesn't need to be exact, because the rates are cached and there are fluctuations. But if the current rate of USD -> EUR is 0.94671102, we'd expect the value displayed in WCPay to be correct to 2DP (0.94 or 0.95 in this case).
