@@ -46,3 +46,46 @@ A small change was made to how currency rates are fetched from the server. This 
 
 <img width="1050" alt="Screenshot 2022-12-12 at 10 50 31" src="https://user-images.githubusercontent.com/11770181/207027009-c660c169-16c8-4abe-a213-0b9c95fd5e4f.png">
 
+## Fix recurring payments on Indian CCs – [PR##3011](https://github.com/Automattic/woocommerce-payments/pull/3011)
+
+> **Note**: Stripe simulates the async nature of the renewal process delaying 5-10 minutes both success and failure responses.
+
+#### Requirements
+- Place orders in `INR` using Multi-currency or updating your store currency.
+- Be sure you're listening to Stripe webhooks as the implementation relies on them. (`npm run listen`)
+- Create a subscription product below `₹15,000 INR` and another one over it.
+
+#### WC Subscriptions – Single subscription
+- Enable WooCommerce Subscriptions and be sure you have early renewals enabled.
+- Place and order with the following cards and subscription amounts.
+  - 4000003560000123 – **less than** ₹15k
+  - 4000003560000123 – **greater than** ₹15k
+  - 4000003560000297 – any amount
+  - 4000003560000248 – any amount
+  - 4000003560000263 – any amount
+- Wait a minute for the mandate to be active.
+- Go to **WooCommerce → Status → Scheduled Actions → Pending** and filter by `woocommerce_scheduled_subscription_payment`.
+- Run all the hooks where `subscription_id` matches the 5 subscriptions you have just created.
+- Wait patiently for Stripe webhook 🕙.
+- Order notes should match the following table.
+
+| *123 <15k | *123 >15k | *297 | *248 | *263 |
+| - | - | - | - | - |
+|<img width="272" alt="success" src="https://user-images.githubusercontent.com/7670276/203037793-eb468ead-0ac7-4925-82dd-a06a01684d49.png">|<img width="270" alt="success-over-15k" src="https://user-images.githubusercontent.com/7670276/203037780-3c213e65-9875-4b3a-b6b9-b8337d6c4feb.png">|<img width="272" alt="fail-cancel-pause-297" src="https://user-images.githubusercontent.com/7670276/203037788-532b47ca-7bc6-4fa3-b50d-e7c762ce5f32.png">|<img width="270" alt="fail-notification-248" src="https://user-images.githubusercontent.com/7670276/203037795-2c153421-3354-4c63-95f0-11bc9b719876.png">|<img width="270" alt="fail-mandate-cancelled-263" src="https://user-images.githubusercontent.com/7670276/203037797-0f5a4ad5-9a1c-4dbe-b53e-e155664dc590.png">|
+
+#### WC Subscriptions – Multiple subscriptions
+- Enable WooCommerce Subscriptions and be sure you have early renewals enabled.
+- Place an order using card `4000003560000123` with multiple subscriptions with:
+  - Same interval.
+  - Different interval.
+- Wait a minute for the mandate to be active.
+- Go to **WooCommerce → Status → Scheduled Actions → Pending** and filter by `woocommerce_scheduled_subscription_payment`.
+- Run all the hooks where `subscription_id` matches the 2 subscriptions you have just created.
+- Wait patiently for Stripe webhook 🕙.
+- Renewals should succeed.
+
+#### UPE vs classic checkout
+The previous testing instructions should work for both UPE and classic checkout. Please test it using the missing one.
+
+#### WCPay Subscriptions
+Does not apply.
