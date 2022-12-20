@@ -36,7 +36,7 @@ Reactivate WCPay & ensure you have an active subscription (`Basic setup` above).
 3. In status column, click `Suspend` link.
 4. Repeat **`Deactivate WCPay Plugin`** test steps. The modal should not be displayed.
 
-## Ensure Currency Rates are getting pulled correctly from the server - [PR#2737](https://github.com/Automattic/woocommerce-payments-server/pull/2737)
+## Ensure Currency Rates are getting pulled correctly from the server - [PR#2737](2737-gh-Automattic/woocommerce-payments-server)
 
 A small change was made to how currency rates are fetched from the server. This will ensure they are still working correctly.
 
@@ -89,3 +89,19 @@ The previous testing instructions should work for both UPE and classic checkout.
 
 #### WCPay Subscriptions
 Does not apply.
+
+## Stripe Link is enabled for merchants outside the US - [PR#5278](https://github.com/Automattic/woocommerce-payments/issues/5278)
+
+**The issue could be replicated only with a non-US account with an `active` Stripe Link capability.
+
+** How to replicate?
+- Connect to a non-US account with an `active` Stripe Link capability.
+- Notice Stripe Link is unavailable on `Payments` -> `Settings`.
+- Notice the email field on the checkout page is on the top, and Stripe Link is an available payment method.
+
+** Verify the fix
+- Connect to a non-US account with an `active` Stripe Link capability.
+- Verify the Stripe Link is unavailable on `Payments` -> `Settings`.
+- Verify the email field on the checkout page is NOT on the top.
+- Verify the Stripe Link is NOT an available payment method one the checkout page.
+
