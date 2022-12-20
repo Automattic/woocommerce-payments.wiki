@@ -92,7 +92,7 @@ Does not apply.
 
 ## Stripe Link is enabled for merchants outside the US - [PR#5276](https://github.com/Automattic/woocommerce-payments/issues/5276)
 
-####The issue could be replicated only with a non-US account with an `active` Stripe Link capability.
+#### The issue could be replicated only with a non-US account with an `active` Stripe Link capability.
 
 #### How to replicate?
 - Connect to a non-US account with an `active` Stripe Link capability.
