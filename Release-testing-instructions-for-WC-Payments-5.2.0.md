@@ -90,18 +90,18 @@ The previous testing instructions should work for both UPE and classic checkout.
 #### WCPay Subscriptions
 Does not apply.
 
-## Stripe Link is enabled for merchants outside the US - [PR#5278](https://github.com/Automattic/woocommerce-payments/issues/5278)
+## Stripe Link is enabled for merchants outside the US - [PR#5276](https://github.com/Automattic/woocommerce-payments/issues/5276)
 
-**The issue could be replicated only with a non-US account with an `active` Stripe Link capability.
+####**The issue could be replicated only with a non-US account with an `active` Stripe Link capability.
 
-** How to replicate?
+#### How to replicate?
 - Connect to a non-US account with an `active` Stripe Link capability.
 - Notice Stripe Link is unavailable on `Payments` -> `Settings`.
 - Notice the email field on the checkout page is on the top, and Stripe Link is an available payment method.
 
-** Verify the fix
+#### Verify the fix
 - Connect to a non-US account with an `active` Stripe Link capability.
 - Verify the Stripe Link is unavailable on `Payments` -> `Settings`.
 - Verify the email field on the checkout page is NOT on the top.
-- Verify the Stripe Link is NOT an available payment method one the checkout page.
+- Verify the Stripe Link is NOT an available payment method on the checkout page.
 
