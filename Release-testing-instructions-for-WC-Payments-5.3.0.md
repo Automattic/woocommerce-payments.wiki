@@ -5,7 +5,7 @@ This PR primary aim is to prevent creating duplicate orders.
 
 ### Setup
 
-- Add this snippet to your site https://gist.github.com/htdat/8971b603ea0ab4fe07474a7a7b30000c. You can add it with plugin [Code Snippets](https://wordpress.org/plugins/code-snippets/) or directly to the bottom of file `woocommerce-payments.php` in the plugin file. This snippet have two purposes: 
+- Add this snippet to your site https://gist.github.com/htdat/8971b603ea0ab4fe07474a7a7b30000c. You can add it with plugin [Code Snippets](https://wordpress.org/plugins/code-snippets/) or directly to the bottom of file `woocommerce-payments.php` in the plugin file. **Remember to remove the first line `<?php`; otherwise, it can create a fatal error.** This snippet has two purposes: 
 
     - (1) Stimulate errors that customers can face when trying to check out an order. 
     - (2) Display the current session value for `wcpay_processing_order` at http://test-site.url/?dump_session
