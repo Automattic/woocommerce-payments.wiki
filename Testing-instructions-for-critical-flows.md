@@ -665,20 +665,21 @@ Testing Instructions
 ## Transaction / Dispute / Deposit details for large dataset
 
 We prepared one JN site with a "large" dataset: https://accused-hoopoe.jurassic.ninja/wp-admin/.
-Please refer to the Call for testing post for credentials, or ask the release lead in case it's missing. Make sure you upload the version provided for the plugin before following the below instructions.
+Please refer to the Call for testing post for credentials, or ask the release lead in case it's missing.
 
-1. Purchase a product using a test card for disputes (https://stripe.com/docs/testing#disputes)
-2. Visit Payments > Transactions and make sure that everything displayed looks correct
+1. Upload the version under test that was provided in the Call for testing
+2. Purchase a product using a test card for disputes (https://stripe.com/docs/testing#disputes)
+3. Visit Payments > Transactions and make sure that everything displayed looks correct
    - Each column shows the expected value (amount, number, name, ...)
    - `Order #`, `Customer`, and `Deposit date` columns have links to another place (like the Order details screen for the Order # column)
    - None of the columns are blank or wrongly formatted (like N/A for the Order # column)
-3. Visit Payments > Disputes and make sure that everything displayed looks correct
+4. Visit Payments > Disputes and make sure that everything displayed looks correct
    - Please ignore disputes before September
    - Each column shows the expected value (reason, status, dates, ...)
    - `Order #` and `Customer` columns have links to another place (like the Order details screen for the Order # column)
    - Each row has a link to the related dispute overview page
    - None of the columns are blank or wrongly formatted
-2. Visit Payments > Deposits and make sure that everything displayed looks correct
+5. Visit Payments > Deposits and make sure that everything displayed looks correct
    - Each column shows the expected value (amount, status, date, ...)
    - Each row has a link to the transactions included in that particular deposit
    - None of the columns are blank or wrongly formatted
