@@ -394,7 +394,7 @@ Enable ability to add P24 UPE method for merchants.
 Enable ability to add iDeal UPE method for merchants.
 
 #### Testing instructions
-* Under dev tools the boxes for _Enable grouped settings_, _Enable UPE checkout_, and _Add UPE additional payment methods_ need to be checked.
+* Under dev tools the boxes for _Enable UPE checkout_ and _Add UPE additional payment methods_ need to be checked.
 * If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
 * Navigate to Payments > Settings.
 * Click _Add payment method_, verify iDEAL is in the modal, along with its icon.
