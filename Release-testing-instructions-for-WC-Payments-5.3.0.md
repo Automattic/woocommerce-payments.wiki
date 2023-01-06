@@ -47,3 +47,38 @@ Please test 4 scenarios:
 ### After finishing all tests
 
 Remove or deactivate the snippet added in the `Setup` step.
+
+## Check intent attached to order before processing payment [PR #5346](https://github.com/Automattic/woocommerce-payments/pull/5346#top)
+
+### Setup
+
+- Add this snippet to your site https://gist.github.com/htdat/6a52eec1be77b8442ac05401908a3627 (**Note: this one is slighly different from the snippet in PR 5247**). You can add it with plugin [Code Snippets](https://wordpress.org/plugins/code-snippets/) or directly to the bottom of file `woocommerce-payments.php` in the plugin file. **Remember to remove the first line `<?php`; otherwise, it can create a fatal error.** This snippet tries to stimulate errors that customers can face when trying to check out an order. 
+- When you're asked to make a payment, please randomly choose between two testing cards: `4242424242424242` (basic) and `4000002760003184` (3DS).
+
+### Special note for non-UPE flow with the basic card. 
+
+Before starting the test, please try to edit `woocommerce-payments.php` with this diff https://gist.github.com/htdat/09eef1ed0cbeec50a5354ca8da38d623 
+
+If that's not possible, please use only 3DS card when testing non-UPE flow.
+
+### Test cases: 
+
+Please test 4 scenarios: 
+
+- Non-UPE flow, classic checkout.
+- Non-UPE flow, block checkout.
+- UPE flow, classic checkout.
+- UPE flow, block checkout.
+
+### Testing steps
+
+- Add some products, visit to the checkout page.
+- Try to make an payment in the checkout page.
+- See an error due to our snippet (trying to replicate potential issues that real customers can get).
+- See this order (usually the newest order) in WP Admin > Order, confirm that it has not been paid.
+- Try to make another payment again.
+- Get redirected to `order-received` page of this order with this parameter `wcpay_previous_successful_intent=yes`, like [this screenshot](https://user-images.githubusercontent.com/10045087/210990591-76f33dc7-711a-4527-a3b0-c7d19f4b2ba4.png).
+
+### After finishing all tests
+
+Remove or deactivate the snippet added in the `Setup` step.
