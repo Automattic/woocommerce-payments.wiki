@@ -51,12 +51,13 @@ This PR is aimed at allowing our merchants to finish the Stripe KYC if they have
 2. Start the onboarding by clicking `Payments` on the WC Admin menu, then `Finish Setup`.
 3. You should be redirected to Stripe. Create a new US account using test data. When prompted for the address, enter the following value into the address fields (make sure to use the exact values, or this won't work):
 
-*Line 1*: `address_no_match`
-*Line 2*: leave blank (don't enter anything)
-*City*: New York
-*State*: New York
-*ZIP*: 10001
-
+```
+Line 1: address_no_match
+Line 2: 
+City: New York
+State: New York
+ZIP: 10001
+```
 4. Finish the account setup. After it is done, you will be redirected back to WCPay.
 5. Go to `Payments > Settings` and change the "Customer Bank Statement" field (it doesn't matter what you change it to), then click `Save Changes`.
 6. Go to `Payments > Overview`, and you should see a task item similar to the following:
