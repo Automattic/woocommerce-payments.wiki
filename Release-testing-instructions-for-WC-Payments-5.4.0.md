@@ -44,3 +44,28 @@ This PR is aimed at allowing our merchants to finish the Stripe KYC if they have
 - Wait patiently for Stripe webhook 🕙 (~10 min).
 - The renewal order notes should match:
 <img width="270" alt="203037780-3c213e65-9875-4b3a-b6b9-b8337d6c4feb" src="https://user-images.githubusercontent.com/7670276/214047502-d4a16ec9-3d35-4cbc-852f-d6920f17e790.png">
+
+## Update Business Details Task needs more context
+
+1. On a new store which doesn't have a WC Payments account yet, ensure that [dev mode](https://woocommerce.com/document/woocommerce-payments/testing-and-troubleshooting/dev-mode/) is enabled.
+2. Start the onboarding by clicking `Payments` on the WC Admin menu, then `Finish Setup`.
+3. You should be redirected to Stripe. Create a new US account using test data. When prompted for the address, enter the following value into the address fields (make sure to use the exact values, or this won't work):
+
+*Line 1*: `address_no_match`
+*Line 2*: leave blank (don't enter anything)
+*City*: New York
+*State*: New York
+*ZIP*: 10001
+
+4. Finish the account setup. After it is done, you will be redirected back to WCPay.
+5. Go to `Payments > Settings` and change the "Customer Bank Statement" field (it doesn't matter what you change it to), then click `Save Changes`.
+6. Go to `Payments > Overview`, and you should see a task item similar to the following:
+
+<img width="741" alt="Screenshot 2023-01-24 at 16 42 18" src="https://user-images.githubusercontent.com/11770181/214354192-e6e4f278-0067-4ccf-a25b-4844f8fc7548.png">
+
+7. Clicking `More Details will open a modal that looks like this:
+
+
+<img width="771" alt="Screenshot 2023-01-24 at 16 42 24" src="https://user-images.githubusercontent.com/11770181/214354268-55e11a1c-5730-4886-92fc-fcb01f4d0a7b.png">
+
+8. Clicking `Update business details` will take you to the Stripe Express dashboard.
