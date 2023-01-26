@@ -70,3 +70,36 @@ ZIP: 10001
 <img width="771" alt="Screenshot 2023-01-24 at 16 42 24" src="https://user-images.githubusercontent.com/11770181/214354268-55e11a1c-5730-4886-92fc-fcb01f4d0a7b.png">
 
 8. Clicking `Update business details` will take you to the Stripe Express dashboard.
+
+## Add order notes and logging when WCPay Subscriptions are suspended #5430
+
+The goal of this change is to add order notes and logging when subscriptions are suspended. We've had reports of subscriptions being suspended unexpectedly. The order note is visible to administrators on the subscription page. 
+
+### Testing instructions
+##### Initial setup
+- Ensure WC Subscriptions is not active. 
+- Ensure WCPay Subscriptions (built-in feature) is active and enabled. 
+- Set up a simple subscription product.
+- [For detailed info on enabling WCPay Subscriptions and creating a product, refer to critical flows](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#base).
+- [Purchase a subscription.](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#purchase-a-subscription-product)
+
+##### Suspend a WCPay Subscription
+- Go to `WooCommerce > Subscriptions` and find the subscription just purchased above.
+- [Hover over the subscription `Status` column and click the `Suspend` button](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#suspend-pause-and-resume-a-subscription).
+
+##### Test: suspend adds order note 
+- Click the subscription ID number in the `Subscription` column.
+- You should now be viewing the subscription edit/detail page.
+- Scroll down and view the `Subscription notes` box on the right.
+- There should be an order note with message `Suspended WCPay Subscription because subscription status changed to on-hold.`
+
+![Screenshot 2023-01-27 at 10 27 51 AM](https://user-images.githubusercontent.com/4167300/214954845-c87936aa-4b62-4cc4-9e8c-7bbf6069bdc2.png)
+
+##### Test: suspend log message
+- Navigate to `WooCommerce > Status`.
+- Click `Logs` tab.
+- Review the most recent recent log file (you can select different log files with the dropdown menu on right). 
+- The log should contain a message `Suspended WCPay Subscription because subscription status changed to on-hold.` with more details.
+
+![Screenshot 2023-01-27 at 10 32 18 AM](https://user-images.githubusercontent.com/4167300/214955481-9ddb8920-4f11-4439-b9ee-98f161cf4011.png)
+![Screenshot 2023-01-27 at 10 32 04 AM](https://user-images.githubusercontent.com/4167300/214955493-840c454c-5957-4f5a-9dec-c9296abb29cb.png)
