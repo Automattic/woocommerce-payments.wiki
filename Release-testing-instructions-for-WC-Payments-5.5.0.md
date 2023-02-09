@@ -17,7 +17,9 @@ Test 2:
 
 Reason for the behavior in test 2: Stripe does not require these fields when [creating](https://stripe.com/docs/api/accounts/create#create_account-business_profile-support_phone) or [updating](https://stripe.com/docs/api/accounts/update#update_account-business_profile-support_phone) an account, but also does not allow to unset them when they have already had some values (more details in [this discussion in the PR](https://github.com/Automattic/woocommerce-payments/pull/5471#discussion_r1094401446)).
 
-## Split UPE test - newly onboarded store
+## Split UPE tests
+
+### Split UPE test - newly onboarded store
 - Create a new site, complete the WooCommerce setup wizard using a United States address as a store address
 - Install and activate the WC Payments plugin build for this release
 - On the WC Home screen, select Setup WooCommerce Payments task to trigger KYC flow.
@@ -26,7 +28,7 @@ Reason for the behavior in test 2: Stripe does not require these fields when [cr
 - Please run the Shopper UPE-related scenarios of the "critical flows", on both shortcode and blocks checkout.
   - Please note: the payment methods at checkout will look different than this: ![uuijtp.png](https://user-images.githubusercontent.com/273592/217875352-57a261fe-4dc4-4df5-9c85-daf09bc84f2e.png) - they will instead look like this: ![VhssOh.png](https://user-images.githubusercontent.com/273592/217875356-d853025f-e145-45ec-ab1c-3fd6d8ec1016.png)
 
-## Split UPE test - store with legacy UPE upgrading to new build
+### Split UPE test - store with legacy UPE upgrading to new build
 - Create a new site, complete the WooCommerce setup wizard using a United States address as a store address and selecting "WooCommerce Payments" on the "Business details" step (so that the most recent build of WC Payments is installed)
 - On the WC Home screen, select Setup WooCommerce Payments task to trigger KYC flow.
 - After the KYC flow is completed, go to the "Payments > Settings" page
@@ -38,7 +40,7 @@ Reason for the behavior in test 2: Stripe does not require these fields when [cr
 - Please run the Shopper UPE-related scenarios of the "critical flows", on both shortcode and blocks checkout.
   - Please note: the payment methods at checkout should look like this: ![uuijtp.png](https://user-images.githubusercontent.com/273592/217875352-57a261fe-4dc4-4df5-9c85-daf09bc84f2e.png)
 
-## Split UPE test - store with legacy UPE migrating to Split UPE
+### Split UPE test - store with legacy UPE migrating to Split UPE
 - Create a new site, complete the WooCommerce setup wizard using a United States address as a store address and selecting "WooCommerce Payments" on the "Business details" step (so that the most recent build of WC Payments is installed)
 - On the WC Home screen, select Setup WooCommerce Payments task to trigger KYC flow.
 - After the KYC flow is completed, go to the "Payments > Settings" page
