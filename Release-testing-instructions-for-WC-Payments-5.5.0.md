@@ -1,3 +1,16 @@
+## Remove Payment Method Listing on My Account Page [PR #5529](https://github.com/Automattic/woocommerce-payments/pull/5529)
+
+### Testing steps
+
+Test 1:
+1. Go to My Account > Payment Methods
+2. The Payment Methods should be listed
+3. Click on 'Add New Payment Method'
+4. Form to add Payment Method should be displayed, there is no listing of Payment Methods.
+
+Test 2:
+Test that all types of checkout (UPE, non-UPE, Blocks, Pay for Order etc) and other pages with Credit Card form are not affected.
+
 ## Add support phone and email in the admin settings page [PR #5471](https://github.com/Automattic/woocommerce-payments/pull/5471)
 
 ### Testing steps
