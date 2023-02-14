@@ -733,8 +733,14 @@ Please refer to the Call for testing post for credentials, or ask the release le
 3. Using Merchant account go to **Payments > Transactions**. Check there is an **Uncaptured** tab next to **Transactions** tab and click it.
 4. Check the totals rendered at the bottom of the table are correct.
 
+## WooCommerce Subscriptions integration test flows
+All of the flows in this section require [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) installed and active. 
 
-## Purchase subscription product
+[_Note: there are separate flows for integrated WCPay Subscriptions._](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions)
+
+
+### Purchase subscription product
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
 
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Shopper purchase the product using a test card.
@@ -742,7 +748,8 @@ Please refer to the Call for testing post for credentials, or ask the release le
 4. Ensure the new subscription is listed there: ![](![_iOarYXPcF.png](https://user-images.githubusercontent.com/1527164/188526570-e9399184-01f2-48a4-b254-d4cd5b555841.png)).
 5. Ensure 'Subscription' link and 'View' button are opening.
 
-## Purchaser free trial subscription
+### Purchase free trial subscription
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
 
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. Modify the subscription: set 'Free trial' to e.g. 14 days, click 'Update' button in the top-right block on the product edit page.
@@ -754,7 +761,8 @@ Please refer to the Call for testing post for credentials, or ask the release le
 
 > **Note:** "Payment Request" option ( Apple Pay, Google Pay, etc. ) will be disabled for subscriptions with free trial if the product isn't virtual or downloadable. This is a limitation of checkout flow and not an issue.
 
-## Purchase multiple subscriptions
+### Purchase multiple subscriptions
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
 
 1. As a Merchant create 2 subscription products (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Shopper add both products to the cart and complete checkout.
@@ -762,7 +770,8 @@ Please refer to the Call for testing post for credentials, or ask the release le
 4. Ensure the listing contains only one new entry, click the 'View' button on the right side of the entry.
 5. Ensure 'Subscription totals' section lists the subscription products with the correct price.
 
-## Renew subscription
+### Renew subscription
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
 
 1. Follow steps from 'Purchase subscription product'.
 2. As a Shopper, navigate to 'My account -> Subscriptions'.
@@ -773,7 +782,8 @@ Please refer to the Call for testing post for credentials, or ask the release le
 6. Ensure the 'Complete checkout to renew now.' success message is shown up.
 7. Complete the checkout and ensure the 'Related orders' section in the subscription has a new entry.
 
-## Change payment method to new card
+### Change subscription payment method to a new card
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
 
 1. Follow steps from 'Purchase subscription product'.
 2. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
@@ -784,7 +794,8 @@ Please refer to the Call for testing post for credentials, or ask the release le
 7. Observe the 'Payment method updated.' success message.
 8. Ensure the 'Payment' line in the very first block is reflecting the card data you have provided.
 
-## Change payment method to saved card
+### Change subscription payment method to saved card
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
 
 1. Follow steps from 'Add new payment method'.
 2. Follow steps from 'Purchase subscription product'.
@@ -795,20 +806,23 @@ Please refer to the Call for testing post for credentials, or ask the release le
 7. Observe the 'Payment method updated.' success message.
 8. Ensure the 'Payment' line in the very first block is reflecting the card data you have provided.
 
-## Set default payment method
+### Set subscriptions default payment method
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
 
 Follow steps from 'Change payment method to saved card', except:
 1. Make 2 purchases of subscription products, so you get 2 entries in the subscription listing.
 2. Make sure to mark 'Update the payment method used for all of my current subscriptions (optional)' checkbox when changing the payment method.
 3. Ensure both subscription entries are using the selected payment method.
 
-## Change default payment method
+### Change subscriptions default payment method
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
 
 After completing steps from 'Set default payment method' change payment method again:
 1. Make sure to mark 'Update the payment method used for all of my current subscriptions (optional)' checkbox when changing the payment method.
 2. Ensure both subscription entries are using the new payment method.
 
-## Renew subscription automatically
+### Renew subscription automatically
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
 
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
@@ -824,8 +838,9 @@ After completing steps from 'Set default payment method' change payment method a
 12. Hover over the table row and click 'Run' to simulate an automatic renewal for the newly created subscription.
 13. As a Shopper, navigate to 'My account -> Subscriptions', and ensure the given subscription is updated and another order entry is attached to it under 'Related orders'.
 
-## Renew subscription manually
-To test this. You'll need [Subscriptions Pro](https://woocommerce.com/products/woocommerce-subscriptions/)
+### Renew subscription manually
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
 3. Enable 'Accept Manual Renewals', enable 'Accept Early Renewal Payments' and ' Turn off Automatic Payments ' and click 'Save changes' button on page bottom.
