@@ -40,7 +40,7 @@ Reason for the behavior in test 2: Stripe does not require these fields when [cr
 - The "Payment methods" section should look like this (listing all the available payment methods): ![V2anc8.png](https://user-images.githubusercontent.com/273592/217875353-11fd5080-a916-4ef7-b31a-849b657c16a6.png)
 - Please run the Shopper UPE-related scenarios of the "critical flows", on both shortcode and blocks checkout.
   - Please note: the payment methods at checkout will look different than this: ![uuijtp.png](https://user-images.githubusercontent.com/273592/217875352-57a261fe-4dc4-4df5-9c85-daf09bc84f2e.png) - they will instead look like this: ![VhssOh.png](https://user-images.githubusercontent.com/273592/217875356-d853025f-e145-45ec-ab1c-3fd6d8ec1016.png)
-  - Please note: SEPA and Stripe Link won't work well for this specific case, we're planning on fixing it before the release.
+  - Please note: please ensure your account is **not** enabled to use SEPA
 
 ### Split UPE test - store with legacy UPE upgrading to new build
 - Create a new site, complete the WooCommerce setup wizard using a United States address as a store address and selecting "WooCommerce Payments" on the "Business details" step (so that the most recent build of WC Payments is installed)
@@ -53,7 +53,7 @@ Reason for the behavior in test 2: Stripe does not require these fields when [cr
 - Go to the "Payments > Settings" page, and ensure that the same payment methods you selected earlier are still enabled
 - Please run the Shopper UPE-related scenarios of the "critical flows", on both shortcode and blocks checkout.
   - Please note: the payment methods at checkout should look like this: ![uuijtp.png](https://user-images.githubusercontent.com/273592/217875352-57a261fe-4dc4-4df5-9c85-daf09bc84f2e.png)
-  - Please note: SEPA and Stripe Link won't work well for this specific case, we're planning on fixing it before the release.
+  - Please note: please ensure your account is **not** enabled to use SEPA
 
 ### Split UPE test - store with legacy UPE migrating to Split UPE
 - Create a new site, complete the WooCommerce setup wizard using a United States address as a store address and selecting "WooCommerce Payments" on the "Business details" step (so that the most recent build of WC Payments is installed)
@@ -72,4 +72,4 @@ Reason for the behavior in test 2: Stripe does not require these fields when [cr
 - Go to the "Payments > Settings" page, and ensure that the payment methods you just selected are still enabled.
 - Please run the Shopper UPE-related scenarios of the "critical flows", on both shortcode and blocks checkout.
   - Please note: the payment methods at checkout will look different than this: ![uuijtp.png](https://user-images.githubusercontent.com/273592/217875352-57a261fe-4dc4-4df5-9c85-daf09bc84f2e.png) - they will instead look like this: ![VhssOh.png](https://user-images.githubusercontent.com/273592/217875356-d853025f-e145-45ec-ab1c-3fd6d8ec1016.png)
-  - Please note: SEPA and Stripe Link won't work well for this specific case, we're planning on fixing it before the release.
+  - Please note: please ensure your account is **not** enabled to use SEPA
