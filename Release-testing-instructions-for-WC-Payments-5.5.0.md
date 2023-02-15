@@ -37,7 +37,7 @@ Reason for the behavior in test 2: Stripe does not require these fields when [cr
 - Install and activate the WC Payments plugin build for this release
 - On the WC Home screen, select Setup WooCommerce Payments task to trigger KYC flow.
 - After KYC flow completion, go to the WC Payments settings screen
-- The "Payment methods" section should look like this (listing all the available payment methods): ![V2anc8.png](https://user-images.githubusercontent.com/273592/217875353-11fd5080-a916-4ef7-b31a-849b657c16a6.png)
+- The "Payment methods" section should look like this (listing all the available payment methods): ![74p5AU.png](https://user-images.githubusercontent.com/273592/219122629-371dfbb7-d374-4c18-adb0-8b502efc6731.png)
 - Please run the Shopper UPE-related scenarios of the "critical flows", on both shortcode and blocks checkout.
   - Please note: the payment methods at checkout will look different than this: ![uuijtp.png](https://user-images.githubusercontent.com/273592/217875352-57a261fe-4dc4-4df5-9c85-daf09bc84f2e.png) - they will instead look like this: ![VhssOh.png](https://user-images.githubusercontent.com/273592/217875356-d853025f-e145-45ec-ab1c-3fd6d8ec1016.png)
   - Please note: please ensure your account is **not** enabled to use SEPA
