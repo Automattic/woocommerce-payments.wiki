@@ -43,6 +43,7 @@ Reason for the behavior in test 2: Stripe does not require these fields when [cr
 
 Some (not all) critical flow examples:
 > Checkout with any UPE gateway on the shortcode and blocks checkout. 
+
 > Checkout with any UPE gateway on the shortcode and blocks checkout with a shopper that has a saved credit card on their account.
 
 > Checkout with the non-UPE gateway (credit card)on the shortcode and blocks checkout. 
