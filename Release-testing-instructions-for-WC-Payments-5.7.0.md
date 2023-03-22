@@ -80,12 +80,12 @@ Evaluate the section on mobile:
 - Ensure that modals close when clicking 'Got it' button and the 'X' close button.
 
 ### 6. Advanced section
-Go to WCPay Settings, and you should see the Fraud Protection section at the bottom of the page (before the advance link).
-Check if the section contains the "Advanced" checkbox, with the description matching the Figma design.
-Check if the "Configure" button is only enabled when the advanced protection level is selected.
-Check if the "Configure" button when clicked sends you to the Advanced protection settings page.
-Check if the design of Advanced protection settings matches with the Figma design (Don't bother about the container width's and text breaking on different parts, because that's designed for different screen sizes).
-Check if enabling/disabling some settings are saved when you click the "Save Changes" button, and not immediately saved by changing the values.
-Check the save isn't triggered when there are some validation errors on forms containing extra fields, such as "Order velocity", "Purchase price threshold" and "Order item count" rules. The warnings will display a yellow box, and the errors will display a red box at the top of the page.
+1. Go to WCPay Settings, and you should see the Fraud Protection section at the bottom of the page (before the advance link).
+1. Check if the section contains the "Advanced" checkbox, with the description matching the Figma design.
+1. Check if the "Configure" button is only enabled when the advanced protection level is selected.
+1. Check if the "Configure" button when clicked sends you to the Advanced protection settings page.
+1. Check if the design of Advanced protection settings matches with the Figma design (Don't bother about the container width's and text breaking on different parts, because that's designed for different screen sizes).
+1. Check if enabling/disabling some settings are saved when you click the "Save Changes" button, and not immediately saved by changing the values.
+1. Check the save isn't triggered when there are some validation errors on forms containing extra fields, such as "Order velocity", "Purchase price threshold" and "Order item count" rules. The warnings will display a yellow box, and the errors will display a red box at the top of the page.
 
 
