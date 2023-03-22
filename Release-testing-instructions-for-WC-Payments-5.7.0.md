@@ -36,21 +36,19 @@ Inspect the banner. It should look something like this:
 1. Repeat steps 5 through 7, two more times.
 1. Once you visit the Overview screen after clicking the 'Remind me later' button three times, the banner should appear, but this time it should include a 'Don't show me this again' button. The banner should look like this:
 
+![](https://user-images.githubusercontent.com/60988591/225725361-5c939b87-9732-41ce-a413-6b70d0aee295.png)
+
+8. Click the 'Don't show me this again' button. The banner should disappear. Now click around to different admin screens and the Overview screen periodically for the next minute. You should not see the banner render on the Overview screen any more.
+
 ### 4.  Fraud tools welcome tour (Release only, will be removed when moved over)
+1. Go to Payments > Settings
+1. The welcome tour should pop up
+1. Go through the tour steps and finish it – or click on the close button
+1. Refresh the page – it shouldn't pop up again
+1. Check the welcome tour flag by running `npm run wp option get wcpay_fraud_protection_welcome_tour_dismissed` – it should return 1
+1. If you want to test it again, run the following command: `npm run wp option update wcpay_fraud_protection_welcome_tour_dismissed 0`
+1. Refresh the page – the tour should pop up again.
 
-On  Payments > Settings
-Check if the tour modal should appear with: “Enhanced fraud protection as title”.
-
-You should be able to navigate through it by clicking next and watch the modals popup next to the items it describes. 
-
-At the end click on “Got it”. This should hide the popup and only show you the settings screen.
-
-After clicking “Got It”, relaoding the page should not show the modal gain.
-
-You can close the modal by pressing the "X" button or clicking on the "Got it" button at the end
-
-
-Repeat the above steps on a mobile device, ensuring no obvious issues with the flow.
 
 ### 5. Main feature setting panel
 Login into the admin of your site and visit the WCPay settings screen: `/wp-admin/admin.php?page=wc-settings&tab=checkout&section=woocommerce_payments`
@@ -81,7 +79,7 @@ Evaluate the section on mobile:
 - Click the question mark icon beside each option to ensure the correct modal displays.
 - Ensure that modals close when clicking 'Got it' button and the 'X' close button.
 
-### x. Advanced section
+### 6. Advanced section
 Go to WCPay Settings, and you should see the Fraud Protection section at the bottom of the page (before the advance link).
 Check if the section contains the "Advanced" checkbox, with the description matching the Figma design.
 Check if the "Configure" button is only enabled when the advanced protection level is selected.
