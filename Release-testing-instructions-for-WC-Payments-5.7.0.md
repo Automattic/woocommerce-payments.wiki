@@ -8,20 +8,33 @@ Create a new site, complete the setup wizard, and select USD as the store curren
 
 ### 3. Discoverability banner view (Release only, will be removed when moved over)
 1. Navigate to the WCPay Overview page: /wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Foverview.
-2. Inspect the banner. It should look like this:
+1. Inspect the banner. It should look like this:
 ![](https://user-images.githubusercontent.com/60988591/225720197-e4241ac2-5099-4af2-8326-e2a4150385a5.png)
-3. Click the 'Learn more' button. You should be directed to the WCPay settings screen. Once the components finish loading, you should see the screen smoothly scroll down to the Fraud Protection section.
-4. Go back to the WCPay Overview page: /wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Foverview.
-5. Click 'Remind me later'. The banner should disappear.
-6. The patch sets the reminder timestamp to one minute in the future. So quickly click the Deposits link just below the Overview link in the left sidebar. Once the Deposits screen loads, click back to the Overview screen. The banner should not appear. Now click back to the 9. 10. Deposits screen and wait until the minute has fully elapsed.
-7. After one minute has passed, click the Overview link in the sidebar. The banner should appear.
-8. Repeat steps 5 through 7, two more times.
-9. Once you visit the Overview screen after clicking the 'Remind me later' button three times, the banner should appear, but this time it should include a 'Don't show me this again' button. The banner should look like this:
+1. Click the 'Learn more' button. You should be directed to the WCPay settings screen. Once the components finish loading, you should see the screen smoothly scroll down to the Fraud Protection section.
+1. Go back to the WCPay Overview page: /wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Foverview.
+1. Click 'Remind me later'. The banner should disappear.
+1. The patch sets the reminder timestamp to one minute in the future. So quickly click the Deposits link just below the Overview link in the left sidebar. Once the Deposits screen loads, click back to the Overview screen. The banner should not appear. Now click back to the 9. 10. Deposits screen and wait until the minute has fully elapsed.
+1. After 3 days has passed, click the Overview link in the sidebar. The banner should appear.
+1. Once you visit the Overview screen after clicking the 'Remind me later' button three times, the banner should appear, but this time it should include a 'Don't show me this again' button. The banner should look like this:
 
 ![](https://user-images.githubusercontent.com/60988591/225721579-14a14ed6-e028-4b97-bcd5-0c974d756c06.png)
 
 10. Click the 'Don't show me this again' button. The banner should disappear. Now click around to different admin screens and the Overview screen periodically for the next minute. You should not see the banner render on the Overview screen any more.
 
+#### Mobile testing
+Delete the banner's option from the database: `npm run wp option delete wcpay_frt_discover_banner_settings`
+Visit your site on mobile and log into the admin.
+Navigate to the WCPay Overview page: /wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Foverview.
+Inspect the banner. It should look something like this:
+
+1. ![](https://user-images.githubusercontent.com/60988591/225724298-bf63e5bd-6894-4b76-af82-0c2fea125cd9.png)
+1. Click the 'Learn more' button. You should be directed to the WCPay settings screen. Once the components finish loading, you should see the screen smoothly scroll down to the Fraud Protection section.
+1. Go back to the WCPay Overview page: /wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Foverview.
+1. Click 'Remind me later'. The banner should disappear.
+1. The patch sets the remindMeAt timestamp to one minute in the future. So quickly click the Deposits link just below the Overview link in the left sidebar. Once the Deposits screen loads, click back to the Overview screen. The banner should not appear. Now click back to the Deposits screen and wait until the minute has fully elapsed.
+1. After 3 days has passed, click the Overview link in the sidebar. The banner should appear.
+1. Repeat steps 5 through 7, two more times.
+1. Once you visit the Overview screen after clicking the 'Remind me later' button three times, the banner should appear, but this time it should include a 'Don't show me this again' button. The banner should look like this:
 
 ### 4.  Fraud tools welcome tour (Release only, will be removed when moved over)
 
