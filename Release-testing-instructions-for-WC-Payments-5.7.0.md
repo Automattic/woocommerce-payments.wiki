@@ -7,7 +7,21 @@ Create a new site, complete the setup wizard, and select USD as the store curren
 `npm run wp option update wcpay_fraud_protection_settings_active 1`
 
 ### 3. Discoverability banner view (Release only, will be removed when moved over)
-Go to payments and check if you can see the discoverability banner. Click on it should take you to settings. 
+1. Navigate to the WCPay Overview page: /wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Foverview.
+2. Inspect the banner. It should look like this:
+![](https://user-images.githubusercontent.com/60988591/225720197-e4241ac2-5099-4af2-8326-e2a4150385a5.png)
+3. Click the 'Learn more' button. You should be directed to the WCPay settings screen. Once the components finish loading, you should see the screen smoothly scroll down to the Fraud Protection section.
+4. Go back to the WCPay Overview page: /wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Foverview.
+5. Click 'Remind me later'. The banner should disappear.
+6. The patch sets the reminder timestamp to one minute in the future. So quickly click the Deposits link just below the Overview link in the left sidebar. Once the Deposits screen loads, click back to the Overview screen. The banner should not appear. Now click back to the 9. 10. Deposits screen and wait until the minute has fully elapsed.
+7. After one minute has passed, click the Overview link in the sidebar. The banner should appear.
+8. Repeat steps 5 through 7, two more times.
+9. Once you visit the Overview screen after clicking the 'Remind me later' button three times, the banner should appear, but this time it should include a 'Don't show me this again' button. The banner should look like this:
+
+![](https://user-images.githubusercontent.com/60988591/225721579-14a14ed6-e028-4b97-bcd5-0c974d756c06.png)
+
+10. Click the 'Don't show me this again' button. The banner should disappear. Now click around to different admin screens and the Overview screen periodically for the next minute. You should not see the banner render on the Overview screen any more.
+
 
 ### 4.  Fraud tools welcome tour (Release only, will be removed when moved over)
 
@@ -23,28 +37,44 @@ After clicking “Got It”, relaoding the page should not show the modal gain.
 You can close the modal by pressing the "X" button or clicking on the "Got it" button at the end
 
 
-Repeat the above steps on a mobile device, making sure there are no obvious issues with the flow.
+Repeat the above steps on a mobile device, ensuring no obvious issues with the flow.
 
-### 5. Feature shows
+### 5. Main feature setting panel
+Login into the admin of your site and visit the WCPay settings screen: `/wp-admin/admin.php?page=wc-settings&tab=checkout&section=woocommerce_payments`
 
+The fraud protection section should now be rendered below the deposits section.
 <img width="795" alt="Screenshot 2023-03-22 at 07 50 35" src="https://user-images.githubusercontent.com/1713474/226813975-9bb7271e-9d0c-497d-b279-f179faa1b2d9.png">
 
+Check that there are no errors in the browser console.
+Check the text and layout in the fraud protection section looks fine.
+Click the question mark icon beside each option under the payment risk level to ensure that the correct modal displays.
+Ensure that modals close when clicking 'Got it' button, 'X' close button, and clicking outside of the modal.
 
+#### Currency changes are reflected
+Navigate to the WooCommerce general settings page and change you currency to a currency other than USD.
 
+Navigate back to the WCPay settings page and open each fraud protection modal by clicking on the question mark symbol '?'. The rule referencing $1,000.00 should now show a slightly modified text mentioning the equivalent of $1,000.00 in $store_currency.
 
-### x. Main Settings panel
+#### Check the section on mobile. 
 
-### x. Advanced modal
-Enable the fraud protection feature by running npm run wp option update wcpay_fraud_protection_settings_active 1
-Go to WCPay Settings, and you should see the Fraud Protection section on the end of the form, before the Advanced link.
+Tunnel your local client site to reach it via the public internet.
+
+Visit your client site on your smartphone and login as the administrator.
+
+Navigate to the WCPay settings screen and scroll to the bottom of the page.
+
+Evaluate the section on mobile:
+- Check the text and layout for issues.
+- Click the question mark icon beside each option to ensure the correct modal displays.
+- Ensure that modals close when clicking 'Got it' button and the 'X' close button.
+
+### x. Advanced section
+Go to WCPay Settings, and you should see the Fraud Protection section at the bottom of the page (before the advance link).
 Check if the section contains the "Advanced" checkbox, with the description matching the Figma design.
 Check if the "Configure" button is only enabled when the advanced protection level is selected.
 Check if the "Configure" button when clicked sends you to the Advanced protection settings page.
 Check if the design of Advanced protection settings matches with the Figma design (Don't bother about the container width's and text breaking on different parts, because that's designed for different screen sizes).
 Check if enabling/disabling some settings are saved when you click the "Save Changes" button, and not immediately saved by changing the values.
-Check the save isn't triggered when there are some validation errors on forms containing extra fields, such as "Order velocity", "Purchase price threshold" and "Order item count" rules. The warnings will display a yellow box, and the errors will display a red box as stated in the figma.
+Check the save isn't triggered when there are some validation errors on forms containing extra fields, such as "Order velocity", "Purchase price threshold" and "Order item count" rules. The warnings will display a yellow box, and the errors will display a red box at the top of the page.
 
 
-
-Regular flow weekly testing.
-Will be tested next.
