@@ -149,13 +149,13 @@ Evaluate the section on mobile:
 1. Check if enabling/disabling some settings are saved when you click the "Save Changes" button, and not immediately saved by changing the values.
 1. Check the save isn't triggered when there are some validation errors on forms containing extra fields, such as "Order velocity", "Purchase price threshold" and "Order item count" rules. The warnings will display a yellow box, and the errors will display a red box at the top of the page.
 
-### 7. New tabs on the transactions page
+### 7. [Skip] New tabs on the transactions page
 1. Perform some payments that should be blocked or put on hold by the rule engine
 1. Go to Payments > Transactions
 1. You should see 4 tabs: "Transactions", "Uncaptured", "Risk review", and "Blocked"
 ![](https://user-images.githubusercontent.com/16882226/226800597-e687aa2b-580a-45bf-bc32-373ea7835034.png)
 
-4. Explore both "Risk review" and "Blocked" tabs
+4. [Skip] Explore both "Risk review" and "Blocked" tabs
 - You can tweak the per_page query param in order to trick the pagination
 - It is possible to search by order id and customer name
 - Try to sort columns
