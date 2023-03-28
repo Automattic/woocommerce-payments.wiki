@@ -51,7 +51,7 @@ wp option get wcpay_frt_discover_banner_settings
 
 16. Click the 'Don't show me this again' button. The banner should disappear. Now click around to different admin screens and the Overview screen periodically for the next minute. You should not see the banner render on the Overview screen any more.
 
-### 4. Fraud tools welcome tour (Release only, will be removed when moved over)
+### 4. Fraud tools welcome tour
 1. Go to **Payments > Settings**
 1. The welcome tour should pop up
 1. Go through the tour steps and finish it – or click on the close button
