@@ -6,7 +6,7 @@ Create a new site, complete the setup wizard, and select USD as the store curren
 ### 2. Enable the fraud protection feature by running the following WP CLI command:
 `wp option update wcpay_fraud_protection_settings_active 1`
 
-### 3. Discoverability banner view (Release only, will be removed when moved over)
+### 3. Discoverability banner view
 1. **Important:** To make testing this banner as easy as possible, please login to your site from a _separate_ private (or incognito) browser window.
 2. Navigate to the WCPay Overview page: `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Foverview`.
 3. Inspect the banner. It should look like this:
@@ -51,65 +51,13 @@ wp option get wcpay_frt_discover_banner_settings
 
 16. Click the 'Don't show me this again' button. The banner should disappear. Now click around to different admin screens and the Overview screen periodically for the next minute. You should not see the banner render on the Overview screen any more.
 
-#### Mobile testing
-
-1. Delete the banner's option from the database: 
-`wp option delete wcpay_frt_discover_banner_settings`
-
-2. On your mobile device, login to your site in a **private or incognito** browser window.
-
-3. Navigate to the WCPay Overview page: `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Foverview`.
-
-4. Inspect the banner. It should look something like this:
-
-![](https://user-images.githubusercontent.com/60988591/225724298-bf63e5bd-6894-4b76-af82-0c2fea125cd9.png)
-
-5. Click the 'Learn more' button. You should be directed to the WCPay settings screen. Once the components finish loading, you should see the screen smoothly scroll down to the Fraud Protection section.
-6. Go back to the WCPay Overview page: `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Foverview`.
-7. Click 'Remind me later'. The banner should disappear.
-8. Now visit a different page within the `wp-admin`. Once that page finishes loading, go back to the WCPay Overview page. The banner should not appear. 
-9. Now log out and close the private browser window on your mobile device.
-10. On your computer get the option from the database via WP CLI. The option will look something like this:
-
-```
-wp option get wcpay_frt_discover_banner_settings
-
-{"remindMeCount":1,"remindMeAt":1679751133141,"dontShowAgain":false}
-```
-
-11. Just like in the previous test on your computer, copy and paste the returned option into a text file, then update the option to set `remindMeAt` to `null`, leave `remindMeCount` and `dontShowAgain` at their current values. Paste your updated option string at the end of the WP CLI option update command. Make sure the option value is wrapped in single quotes like the example below.
-
-```
-wp option update wcpay_frt_discover_banner_settings '{"remindMeCount":1,"remindMeAt":null,"dontShowAgain":false}'
-
-Success: Updated 'wcpay_frt_discover_banner_settings' option.
-```
-
-12. Open a new private browser window on your mobile device, login to your site, visit the WCPay Overview page. The banner should be visible. 
-13. Now repeat steps 7 through 12 two more times.
-14. At this point you should have clicked the 'Remind me later' button three times. The `remindMeCount` value in the option should now be 3 and the `remindMeAt` value should be `null` after your final update of the option in step 11. The option should look like this:
-
-```
-wp option get wcpay_frt_discover_banner_settings 
-
-{"remindMeCount":3,"remindMeAt":null,"dontShowAgain":false}
-```
-
-15. Open a new private browser window on your mobile device, login to your site, and visit the WCPay Overview page. The banner should appear, but this time it should include a 'Don't show me this again' button. The banner should look like this:
-
-![](https://user-images.githubusercontent.com/60988591/225725361-5c939b87-9732-41ce-a413-6b70d0aee295.png)
-
-16. Click the 'Don't show me this again' button. The banner should disappear. Now click around to different admin screens and the Overview screen periodically for the next minute. You should not see the banner render on the Overview screen any more.
-
-### 4.  Fraud tools welcome tour (Release only, will be removed when moved over)
-1. Go to Payments > Settings
+### 4. Fraud tools welcome tour (Release only, will be removed when moved over)
+1. Go to **Payments > Settings**
 1. The welcome tour should pop up
 1. Go through the tour steps and finish it – or click on the close button
 1. Refresh the page – it shouldn't pop up again
-1. Check the welcome tour flag by running `npm run wp option get wcpay_fraud_protection_welcome_tour_dismissed` – it should return 1
-1. If you want to test it again, run the following command: `npm run wp option update wcpay_fraud_protection_welcome_tour_dismissed 0`
-1. Refresh the page – the tour should pop up again.
-
+1. Check the welcome tour flag by running `wp option get wcpay_fraud_protection_welcome_tour_dismissed` – it should return `1`
+1. If you want to test it again, run the following command: `wp option update wcpay_fraud_protection_welcome_tour_dismissed 0`
 
 ### 5. Main feature setting panel
 Login into the admin of your site and visit the WCPay settings screen: `/wp-admin/admin.php?page=wc-settings&tab=checkout&section=woocommerce_payments`
@@ -141,26 +89,45 @@ Evaluate the section on mobile:
 - Ensure that modals close when clicking 'Got it' button and the 'X' close button.
 
 ### 6. Advanced section
-1. Go to WCPay Settings, and you should see the Fraud Protection section at the bottom of the page (before the advance link).
-1. Check if the section contains the "Advanced" checkbox, with the description matching the Figma design.
-1. Check if the "Configure" button is only enabled when the advanced protection level is selected.
-1. Check if the "Configure" button when clicked sends you to the Advanced protection settings page.
-1. Check if the design of Advanced protection settings matches with the Figma design (Don't bother about the container width's and text breaking on different parts, because that's designed for different screen sizes).
-1. Check if enabling/disabling some settings are saved when you click the "Save Changes" button, and not immediately saved by changing the values.
-1. Check the save isn't triggered when there are some validation errors on forms containing extra fields, such as "Order velocity", "Purchase price threshold" and "Order item count" rules. The warnings will display a yellow box, and the errors will display a red box at the top of the page.
+1. Go to WCPay Settings, and you should see the "Fraud Protection" section at the bottom of the page (before the "Advanced settings" link).
+2. Check the "Advanced" protection level and click on "Configure".
+3. You should be redirected to the "Advanced fraud protection" page.
+4. Scroll to the "Purchase Price Threshold" rule and check "Screen transactions for abnormal purchase prices".
+5. Change the "Maximum purchase price" input to be `150`.
+6. Scroll down to the "Order Items Threshold" rule and check "Screen transactions for abnormal item counts".
+7. Change the "Minimum items per order" input to be `3`.
+7. Also change the "Maximum items per order" input to be `5`.
+8. Open your shop in incognito mode, add 2 items to the cart, and do the checkout.
+    1. The order should be received.
+8. Go to the shop again, add 6 items to the cart, and do the checkout.
+    1. The order should be received.
+9. Close the previous browser window and open a new one – also in incognito mode. Add products until the price surpasses 150, and do the checkout.
+    1. An error message should appear.
 
-### 7. [Skip] New tabs on the transactions page
-1. Perform some payments that should be blocked or put on hold by the rule engine
-1. Go to Payments > Transactions
-1. You should see 4 tabs: "Transactions", "Uncaptured", "Risk review", and "Blocked"
-![](https://user-images.githubusercontent.com/16882226/226800597-e687aa2b-580a-45bf-bc32-373ea7835034.png)
+### 7. New tabs on the transactions page
+1. Go to **Payments > Transactions**.
+2. You should see 4 tabs: "Transactions", "Uncaptured", "Risk review", and "Blocked".
+3. Click on "Risk review" and click on the first item of the table.
+4. You should be redirected to the payment details page.
+5. Check if the status is "Needs review" and two buttons are visible at the top of the page "Block transaction" and "Approve transaction"
+<img width="1044" alt="image" src="https://user-images.githubusercontent.com/16882226/228105052-9dcf876c-562f-4afd-bcac-47293da7c46d.png">
 
-4. [Skip] Explore both "Risk review" and "Blocked" tabs
-- You can tweak the per_page query param in order to trick the pagination
-- It is possible to search by order id and customer name
-- Try to sort columns
-- Click on the download button
-- Make sure the pagination works
+6. The timeline (in the middle) should contain the reason why it was put on review
+<img width="1044" alt="image" src="https://user-images.githubusercontent.com/16882226/228105373-fe095435-15c7-4e3b-81b3-9ebc1b4c3984.png">
+
+7. Click on "Block transaction"
+    1. The button should be in a loading state while the "Approve transaction" button should be disabled
+8. After finishing the request, the data will be fetched again
+    1. The status should be "Payment blocked"
+    2. There should be a timeline entry with "Payment was blocked by <your_user>"
+9. Open the transactions page again – select the "Risk review" tab and click on the first item
+10. Click on "Approve transaction"
+    1. The status should be "Paid"
+    2. There should be a timeline entry with "Payment was approved by <your_user>"
+11. Open the transactions page again – select the "Blocked" tab and click on the first item
+    1. The status should be "Payment blocked"
+    2. The timeline should contain "Payment was screened by your fraud filters and blocked." alongside the list of rules that were triggered.
+<img width="1044" alt="image" src="https://user-images.githubusercontent.com/16882226/228107592-71aeabe2-a1c5-4e46-8df4-8569b2e30bd5.png">
 
 ## Test Cancel Confirmation Modal
 
