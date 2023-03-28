@@ -60,33 +60,14 @@ wp option get wcpay_frt_discover_banner_settings
 1. If you want to test it again, run the following command: `wp option update wcpay_fraud_protection_welcome_tour_dismissed 0`
 
 ### 5. Main feature setting panel
-Login into the admin of your site and visit the WCPay settings screen: `/wp-admin/admin.php?page=wc-settings&tab=checkout&section=woocommerce_payments`
-
-The fraud protection section should now be rendered below the deposits section.
-<img width="795" alt="Screenshot 2023-03-22 at 07 50 35" src="https://user-images.githubusercontent.com/1713474/226813975-9bb7271e-9d0c-497d-b279-f179faa1b2d9.png">
-
-Check that there are no errors in the browser console.
-Check the text and layout in the fraud protection section looks fine.
-Click the question mark icon beside each option under the payment risk level to ensure that the correct modal displays.
-Ensure that modals close when clicking 'Got it' button, 'X' close button, and clicking outside of the modal.
+1. Login into the admin of your site and visit the WCPay settings screen: `/wp-admin/admin.php?page=wc-settings&tab=checkout&section=woocommerce_payments`
+2. The fraud protection section should now be rendered below the deposits section.
+3. Click the question mark icon beside each option under the payment risk level to ensure that the correct modal displays.
+4. Ensure that modals close when clicking 'Got it' button, 'X' close button, and clicking outside of the modal.
 
 #### Currency changes are reflected
-Navigate to the WooCommerce general settings page and change you currency to a currency other than USD.
-
-Navigate back to the WCPay settings page and open each fraud protection modal by clicking on the question mark symbol '?'. The rule referencing $1,000.00 should now show a slightly modified text mentioning the equivalent of $1,000.00 in $store_currency.
-
-#### Check the section on mobile. 
-
-Tunnel your local client site to reach it via the public internet.
-
-Visit your client site on your smartphone and login as the administrator.
-
-Navigate to the WCPay settings screen and scroll to the bottom of the page.
-
-Evaluate the section on mobile:
-- Check the text and layout for issues.
-- Click the question mark icon beside each option to ensure the correct modal displays.
-- Ensure that modals close when clicking 'Got it' button and the 'X' close button.
+1. Navigate to the WooCommerce general settings page and change your currency to a currency other than USD.
+2. Navigate back to the WCPay settings page and open each fraud protection modal by clicking on the question mark symbol '?'. The rule referencing $1,000.00 should now show a slightly modified text mentioning the equivalent of $1,000.00 in $store_currency.
 
 ### 6. Advanced section
 1. Go to WCPay Settings, and you should see the "Fraud Protection" section at the bottom of the page (before the "Advanced settings" link).
