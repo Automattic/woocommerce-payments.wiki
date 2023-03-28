@@ -90,7 +90,7 @@ wp option get wcpay_frt_discover_banner_settings
 
 ### 7. New tabs on the transactions page
 1. Go to **Payments > Transactions**.
-2. You should see 4 tabs: "Transactions", "Uncaptured", "Risk review", and "Blocked".
+2. You should see "Risk review", and "Blocked" tabs.
 3. Click on "Risk review" and click on the first item of the table.
 4. You should be redirected to the payment details page.
 5. Check if the status is "Needs review" and two buttons are visible at the top of the page "Block transaction" and "Approve transaction"
@@ -110,7 +110,7 @@ wp option get wcpay_frt_discover_banner_settings
 10. Click on "Approve transaction"
     1. The status should be "Paid"
     2. There should be a timeline entry with "Payment was approved by <your_user>"
-11. Open the transactions page again – select the "Blocked" tab and click on the first item
+11. Open the transactions page again – click on the "Blocked" tab and click on the first item
     1. The status should be "Payment blocked"
     2. The timeline should contain "Payment was screened by your fraud filters and blocked." alongside the list of rules that were triggered.
 
