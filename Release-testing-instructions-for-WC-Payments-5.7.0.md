@@ -106,13 +106,16 @@ wp option get wcpay_frt_discover_banner_settings
 8. After finishing the request, the data will be fetched again
     1. The status should be "Payment blocked"
     2. There should be a timeline entry with "Payment was blocked by <your_user>"
+    3. Refresh the page and confirm that the data stills the same
 9. Open the transactions page again – select the "Risk review" tab and click on the first item
 10. Click on "Approve transaction"
     1. The status should be "Paid"
     2. There should be a timeline entry with "Payment was approved by <your_user>"
+    3. Refresh the page and confirm that the data stills the same
 11. Open the transactions page again – click on the "Blocked" tab and click on the first item
     1. The status should be "Payment blocked"
     2. The timeline should contain "Payment was screened by your fraud filters and blocked." alongside the list of rules that were triggered.
+    3. Refresh the page and confirm that the data stills the same
 
 <img width="1044" alt="image" src="https://user-images.githubusercontent.com/16882226/228107592-71aeabe2-a1c5-4e46-8df4-8569b2e30bd5.png">
 
