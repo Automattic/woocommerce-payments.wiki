@@ -83,7 +83,7 @@ wp option get wcpay_frt_discover_banner_settings
     1. The order should be received.
 8. Go to the shop again, add 6 items to the cart, and do the checkout.
     1. The order should be received.
-9. Close the previous browser window and open a new one – also in incognito mode. Add products until the price surpasses US$150, and do the checkout.
+9. Close the previous browser window and open a new one – also in incognito mode. Add products until the total cart price surpasses the equivalent of US$ 150, and do the checkout.
     1. An error message should appear.
 
 <img width="797" alt="image" src="https://user-images.githubusercontent.com/16882226/228311269-4990a4e5-81c9-4f29-8df1-66b054d93706.png">
