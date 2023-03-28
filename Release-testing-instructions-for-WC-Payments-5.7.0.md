@@ -74,6 +74,7 @@ wp option get wcpay_frt_discover_banner_settings
 2. Check the "Advanced" protection level and click on "Configure".
 3. You should be redirected to the "Advanced fraud protection" page.
 4. Scroll to the "Purchase Price Threshold" rule and check "Screen transactions for abnormal purchase prices".
+    1. Check also the "Block Payment" input on the same box
 5. Change the "Maximum purchase price" input to be `150`.
 6. Scroll down to the "Order Items Threshold" rule and check "Screen transactions for abnormal item counts".
 7. Change the "Minimum items per order" input to be `3`.
@@ -82,7 +83,7 @@ wp option get wcpay_frt_discover_banner_settings
     1. The order should be received.
 8. Go to the shop again, add 6 items to the cart, and do the checkout.
     1. The order should be received.
-9. Close the previous browser window and open a new one – also in incognito mode. Add products until the price surpasses 150, and do the checkout.
+9. Close the previous browser window and open a new one – also in incognito mode. Add products until the price surpasses US$150, and do the checkout.
     1. An error message should appear.
 
 ### 7. New tabs on the transactions page
