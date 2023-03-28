@@ -86,6 +86,8 @@ wp option get wcpay_frt_discover_banner_settings
 9. Close the previous browser window and open a new one – also in incognito mode. Add products until the price surpasses US$150, and do the checkout.
     1. An error message should appear.
 
+<img width="797" alt="image" src="https://user-images.githubusercontent.com/16882226/228311269-4990a4e5-81c9-4f29-8df1-66b054d93706.png">
+
 ### 7. New tabs on the transactions page
 1. Go to **Payments > Transactions**.
 2. You should see 4 tabs: "Transactions", "Uncaptured", "Risk review", and "Blocked".
