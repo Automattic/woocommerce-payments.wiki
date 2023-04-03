@@ -133,3 +133,10 @@ wp option get wcpay_frt_discover_banner_settings
 - If the order is already refunded, show an error. (styling of error message is changed)
 
 
+## Test Order Transaction Fee Display
+
+1. Place an order with different checkout flows - Classic, UPE, Split UPE, Blocks, Subscription, EU stores, additional UPE payment methods etc.
+2. Verify the transaction fee for the order on Stripe dashboard
+3. Check that the same transaction fee is correctly displayed on the Order Edit Screen.
+![image](https://user-images.githubusercontent.com/32092402/229439036-674aeebe-8cc9-446c-aa40-f7987a5c2105.png)
+
