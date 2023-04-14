@@ -224,6 +224,60 @@ First of all you'll need at least two shipping methods for at least one shipping
 * In Shipping Method, chose "Free shipping"
 * Shipping now should costs $0. Total should be $20.
 
+## Stripe Link
+
+#### Expected outcome
+Ability to save payment information to Stripe Link and use it for the checkout.
+
+#### Testing instructions
+* Navigate to WCPay Dev and check any of the two UPE checkboxes (_Enable UPE checkout (legacy)_ or _Enable Split UPE checkout_). 
+* Navigate to _Payments > Settings_
+* Check the _Link by Stripe_ checkbox in the _Express checkouts_ section
+* If the previous step is not possible and there's a message on the checkbox stating _To enable Link by Stripe, you must first disable WooPay_, then uncheck the WooPay payment method and try to check _Link by Stripe_ again
+* Save changes
+* Set store currency to USD (_Merchant site -> My account -> Account details -> Default currency_)
+* Add any product to the cart and proceed to the checkout
+* Before continuing with the next steps, ensure that the email input field on the checkout page is not filled out with the email that exists on the Stripe Link. Refresh the page if any changes were made to accomplish this
+* On the checkout page, confirm that the Stripe Link button is visible in the email input field
+
+
+<img width="355" alt="image" src="https://user-images.githubusercontent.com/22319444/232046031-2500205a-3d6a-4015-a358-3a40fb0f95e8.png">
+
+* In case page loading ended up with the email input field being filled out with an email address, click the Stripe Link button and confirm, that the _Save your information to pay faster with Link_ is shown as part of the Stripe Payment Element.
+
+<img width="239" alt="image" src="https://user-images.githubusercontent.com/22319444/232049144-1cf8b31f-ea67-478f-abbc-a0ab335713b2.png">
+
+* In case page loading ended up with the email input field being empty, type any email that doesn't exist in the Stripe Link system and confirm that the checkbox from the screenshot above is successfully displayed as part of the Stripe Payment Element.
+* After providing all the informations, click _Place order_ and confirm that the checkout finished successfully. 
+
+* Add a new product to the cart and go to the checkout page
+* Type in the email address that was previously saved to the Stripe Link account
+* Confirm that the Stripe autofill authentication modal appeared
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/22319444/232052955-74fdfb1f-d152-4cb5-9db9-356c8467e906.png">
+
+
+* Enter `000000` and confirm, that the autofill modal now lists the address that was saved in the previous testing steps
+<img width="433" alt="image" src="https://user-images.githubusercontent.com/22319444/232052752-48d3e0df-2aad-4503-8e95-43e816bb8fc5.png">
+
+
+* Confirm that all the billing fields (First Name, Last Name, Address Line 1, Address Line 2, City, State, Postcode and Country) are populated successfully from the saved Stripe Link account
+* Type in a phone number
+* When opening Card gateway, confirm that it's replaced with the Stripe Link element that refers to the card that was saved in the previous steps
+<img width="231" alt="image" src="https://user-images.githubusercontent.com/22319444/232052005-540a71aa-86ca-40fd-8570-aba19549a02f.png">
+
+* Click _Place order_ and confirm that the checkout ended up with a success
+* Navigate to WooCommerce -> Orders, find the order you've just made and confirm that it's in the _Processing_ status
+<img width="1563" alt="image" src="https://user-images.githubusercontent.com/22319444/232053474-2c237a98-b201-4d3a-a8bc-741820ce6de5.png">
+
+
+
+## Stripe Link - Checkout with Blocks
+Perform all the steps as for the classic checkout described above (except the note below), in the same sequence. Instead of classic checkout, create a Blocks checkout page and use it for the checkout. 
+
+> Note: For the blocks checkout, the Stripe Link button will appear only after the Payment Element radio button is clicked and the element is opened.
+<img width="389" alt="image" src="https://user-images.githubusercontent.com/22319444/232053941-d8b5ffdc-7df0-44da-a3bb-44a0280eee12.png">
+
+
 ## Test UPE
 All of the following scenarios are to test the new UPE from Stripe. Tests require at least one regular product and one subscription product in the store.
 
@@ -416,60 +470,6 @@ Enable ability to add iDeal UPE method for merchants.
 * Do the same for the Payment refund.
 * Navigate to Payments > Settings, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
 * Verify iDEAL is no longer in the list of _Payment methods_.
-
-## Stripe Link
-
-#### Expected outcome
-Ability to save payment information to Stripe Link and use it for the checkout.
-
-#### Testing instructions
-* Navigate to WCPay Dev and check any of the two UPE checkboxes (_Enable UPE checkout (legacy)_ or _Enable Split UPE checkout_). 
-* Navigate to _Payments > Settings_
-* Check the _Link by Stripe_ checkbox in the _Express checkouts_ section
-* If the previous step is not possible and there's a message on the checkbox stating _To enable Link by Stripe, you must first disable WooPay_, then uncheck the WooPay payment method and try to check _Link by Stripe_ again
-* Save changes
-* Set store currency to USD (_Merchant site -> My account -> Account details -> Default currency_)
-* Add any product to the cart and proceed to the checkout
-* Before continuing with the next steps, ensure that the email input field on the checkout page is not filled out with the email that exists on the Stripe Link. Refresh the page if any changes were made to accomplish this
-* On the checkout page, confirm that the Stripe Link button is visible in the email input field
-
-
-<img width="355" alt="image" src="https://user-images.githubusercontent.com/22319444/232046031-2500205a-3d6a-4015-a358-3a40fb0f95e8.png">
-
-* In case page loading ended up with the email input field being filled out with an email address, click the Stripe Link button and confirm, that the _Save your information to pay faster with Link_ is shown as part of the Stripe Payment Element.
-
-<img width="239" alt="image" src="https://user-images.githubusercontent.com/22319444/232049144-1cf8b31f-ea67-478f-abbc-a0ab335713b2.png">
-
-* In case page loading ended up with the email input field being empty, type any email that doesn't exist in the Stripe Link system and confirm that the checkbox from the screenshot above is successfully displayed as part of the Stripe Payment Element.
-* After providing all the informations, click _Place order_ and confirm that the checkout finished successfully. 
-
-* Add a new product to the cart and go to the checkout page
-* Type in the email address that was previously saved to the Stripe Link account
-* Confirm that the Stripe autofill authentication modal appeared
-<img width="437" alt="image" src="https://user-images.githubusercontent.com/22319444/232052955-74fdfb1f-d152-4cb5-9db9-356c8467e906.png">
-
-
-* Enter `000000` and confirm, that the autofill modal now lists the address that was saved in the previous testing steps
-<img width="433" alt="image" src="https://user-images.githubusercontent.com/22319444/232052752-48d3e0df-2aad-4503-8e95-43e816bb8fc5.png">
-
-
-* Confirm that all the billing fields (First Name, Last Name, Address Line 1, Address Line 2, City, State, Postcode and Country) are populated successfully from the saved Stripe Link account
-* Type in a phone number
-* When opening Card gateway, confirm that it's replaced with the Stripe Link element that refers to the card that was saved in the previous steps
-<img width="231" alt="image" src="https://user-images.githubusercontent.com/22319444/232052005-540a71aa-86ca-40fd-8570-aba19549a02f.png">
-
-* Click _Place order_ and confirm that the checkout ended up with a success
-* Navigate to WooCommerce -> Orders, find the order you've just made and confirm that it's in the _Processing_ status
-<img width="1563" alt="image" src="https://user-images.githubusercontent.com/22319444/232053474-2c237a98-b201-4d3a-a8bc-741820ce6de5.png">
-
-
-
-## Stripe Link - Checkout with Blocks
-Perform all the steps as for the classic checkout described above (except the note below), in the same sequence. Instead of classic checkout, create a Blocks checkout page and use it for the checkout. 
-
-> Note: For the blocks checkout, the Stripe Link button will appear only after the Payment Element radio button is clicked and the element is opened.
-<img width="389" alt="image" src="https://user-images.githubusercontent.com/22319444/232053941-d8b5ffdc-7df0-44da-a3bb-44a0280eee12.png">
-
 
 ### Checkout from Product Page
 
