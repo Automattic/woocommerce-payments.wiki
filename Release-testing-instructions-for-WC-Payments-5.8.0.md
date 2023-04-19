@@ -60,7 +60,7 @@
 ## Deposits UI
 
 1. On the **Payments → Overview** screen, scroll down to the Deposits section. 
-2. For newly created sites, this section is fairly minimal.
+   - For newly created sites, this section is fairly minimal.
 3. Confirm that the section includes:
    - A note about account being in a 7 day waiting period. 
    - An estimated deposit table with the estimated dispatch date, status and amount. The date and amount will depend on your site's available + pending funds. 
