@@ -92,7 +92,13 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper | UPE | Bancontact UPE method | :white_check_mark:  |
 | Shopper | UPE | P24 UPE method | :white_check_mark:  |
 | Shopper | UPE | iDeal UPE method | :white_check_mark:  |
-
+| Shopper | New Deferred UPE | Regular Checkout |  :white_check_mark:   |
+| Shopper | New Deferred UPE | Saved Payment Method|  :white_check_mark:   |
+| Shopper | New Deferred UPE | Giropay Checkout | :white_check_mark:   |
+| Shopper | New Deferred UPE | Sofort Checkout | :white_check_mark:   |
+| Shopper | New Deferred UPE | Bancontact UPE method | :white_check_mark:  |
+| Shopper | New Deferred UPE | P24 UPE method | :white_check_mark:  |
+| Shopper | New Deferred UPE | iDeal UPE method | :white_check_mark:  |
 
 
 
