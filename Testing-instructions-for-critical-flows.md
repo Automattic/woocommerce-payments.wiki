@@ -24,6 +24,13 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [UPE - Bancontact method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#bancontact-upe-method)
 * [UPE - P24 method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#p24-upe-method)
 * [UPE - iDeal method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#ideal-upe-method)
+* [New Deferred UPE - Regular Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-regular-checkout) 
+* [New Deferred UPE - Saved Payment Method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-saved-payment-method)
+* [New Deferred UPE - Giropay Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-giropay-checkout) 
+* [New Deferred UPE - Sofort Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-sofort-checkout) 
+* [New Deferred UPE - Bancontact method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-bancontact-method)
+* [New Deferred UPE - P24 method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-p24-method)
+* [New Deferred UPE - iDeal method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-ideal-method)
 
 ### Merchant
 * [Open admin area as non-admin](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#open-admin-area-as-non-admin)
@@ -471,6 +478,137 @@ Enable ability to add iDeal UPE method for merchants.
 * Do the same for the Payment refund.
 * Navigate to Payments > Settings, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
 * Verify iDEAL is no longer in the list of _Payment methods_.
+
+
+## Test new deferred intent UPE
+
+The following scenarios are to test Stripe's new UPE payment flow with deferred server-side payment intent confirmation. Tests require at least one regular product in the store. The checkout experience differs from the regular UPE flow, due to all of the payment methods appearing in separate radio buttons at checkout, as opposed to the nested "Popular payment methods" section.
+
+![Screenshot 2023-05-08 at 2 52 07 PM](https://user-images.githubusercontent.com/1694446/236917822-2a7df2dd-09b6-41da-8b03-b07bba156600.png)
+
+_Split UPE payment methods at checkout_
+
+The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring that the checkbox labelled "Enable Split UPE checkout with deferred intent creation" is selected.
+
+#### New UPE Regular Checkout
+* Enable Split UPE with deferred intent creation using the WCPay Dev Tools.
+* Add regular product to cart and go to checkout as a guest.
+* Confirm that credit card payment method and fields are displayed.
+* Attempt submitting checkout with missing credit card fields and confirm errors are displayed.
+* Attempt to submit with invalid credit card fields and confirm errors are displayed.
+* Provide complete and accurate credit card fields and checkout.
+* Confirm order complete page is shown.
+* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully. 
+
+#### New UPE Saved Payment Method
+* Enable Split UPE with deferred intent creation using the WCPay Dev Tools.
+* Add regular item to cart and go to checkout as a logged in user.
+* Confirm that credit card payment method and fields are displayed.
+* Provide complete and accurate credit card fields.
+* Check the save payment method option and checkout.
+* Confirm order complete page is shown.
+* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully. (There is a known issue here that customer data is not recorded.)
+* Back as a customer, add another item to cart and go to checkout to confirm that the saved payment method is displayed.
+* Confirm you can successfully checkout with that saved payment method.
+
+#### New UPE Giropay Checkout
+* Enable Split UPE with deferred intent creation using the WCPay Dev Tools.
+* Change store currency to Euros
+* Add Giropay payment method from WooCommerce > Settings > Payments > Payment Methods
+* Add a regular product to cart
+* Go to checkout, confirm UPE fields are displayed with option to select Giropay.
+* Select Giropay and checkout
+* Approve the transaction from the Stripe test page
+* Confirm order complete page is shown.
+* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully.
+
+#### New UPE Sofort Checkout
+* Enable Split UPE with deferred intent creation using the WCPay Dev Tools.
+* Change store currency to Euros
+* Add Sofort payment method from WooCommerce > Settings > Payments > Payment Methods
+* Add a regular product to cart
+* Go to checkout, confirm UPE fields are displayed with option to select Sofort.
+* Select Sofort and a valid country and checkout
+* Approve the transaction from the Stripe test page
+* Confirm order complete page is shown.
+* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully.
+
+#### New UPE Bancontact method
+* If EUR is your default currency, navigate to WooCommerce > Settings > General and change the currency to USD.
+* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
+* Navigate to Payments > Settings.
+* Click _Add payment method_, verify Bancontact is in the modal, along with its icon.
+* Select Bancontact, a notice should appear stating that Euros are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
+* Verify Bancontact and its logo are now in the _Payment methods_ area.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR, Bancontact should not appear.
+* Switch your currency to EUR, Bancontact payment method should now appear.
+* Select Bancontact.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the Bancontact logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to Payments > Settings, then click the trash can icon to delete Bancontact. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify Bancontact is no longer in the list of _Payment methods_.
+
+#### New UPE P24 method
+* If Polish zloty is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove PLN as a currency.
+* Navigate to Payments > Settings.
+* Click _Add payment method_, verify P24 is in the modal, along with its icon.
+* Select P24, a notice should appear stating that PLN are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
+* Verify PLN and its logo are now in the _Payment methods_ area.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify PLN is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR or PLN, P24 should not appear.
+* Switch your currency to EUR, P24 payment method should now appear.
+* Switch your currency to PLN, P24 payment method should still appear.
+* Select P24.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the P24 logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to Payments > Settings, then click the trash can icon to delete P24. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify P24 is no longer in the list of _Payment methods_.
+
+#### New UPE iDeal method
+* Under dev tools the boxes for _Enable UPE checkout_ and _Add UPE additional payment methods_ need to be checked.
+* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
+* Navigate to Payments > Settings.
+* Click _Add payment method_, verify iDEAL is in the modal, along with its icon.
+* Select iDEAL, a notice should appear stating that EUR are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
+* Verify iDEAL and its logo are now in the _Payment methods_ area.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR, iDEAL payment method should not appear.
+* Switch your currency to EUR, iDEAL payment method should now appear.
+* Select iDEAL.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the iDEAL logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to Payments > Settings, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify iDEAL is no longer in the list of _Payment methods_.
+
 
 ### Checkout from Product Page
 
