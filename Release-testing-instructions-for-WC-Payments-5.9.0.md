@@ -83,8 +83,8 @@ _Test with all six configurations._
 3. You should receive this error: Error: There's a problem with this payment. Please try again or use a different payment method.
 4. Go to WooCommerce > Orders in the admin and there should be a new Pending Payment order, view/edit that order.
 5. The order should have a Fraud & Risk meta box and Order notes similar to the below.
-6. The link in the meta box should be: https://{YOUR_SITE}/wp-admin/admin.php?page=wc-admin&path=/payments/transactions/details&id={ORDER_NUMBER}&status_is=block&type_is=meta_box
-7. The link in the order note should be: https://{YOUR_SITE}wp-admin/admin.php?page=wc-admin&path=/payments/transactions/details&id={ORDER_NUMBER}&status_is=block&type_is=order_note
+6. The link in the meta box should be: `https://{YOUR_SITE}/wp-admin/admin.php?page=wc-admin&path=/payments/transactions/details&id={ORDER_NUMBER}&status_is=block&type_is=meta_box`
+7. The link in the order note should be: `https://{YOUR_SITE}wp-admin/admin.php?page=wc-admin&path=/payments/transactions/details&id={ORDER_NUMBER}&status_is=block&type_is=order_note`
 
 ![blocked-order](https://github.com/Automattic/woocommerce-payments/assets/60988591/66234460-abe4-4175-bcf6-f47efa5a254b)
 
