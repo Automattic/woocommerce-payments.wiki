@@ -14,7 +14,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant  | Onboarding         | Onboard via WooCommerce tasks list         | :white_check_mark:   |
 | Merchant  | Onboarding         | Manual plugin installation and setup       | :white_check_mark:   |
 | Merchant  | Onboarding         | [Multi site] Manual plugin installation and setup       | :white_check_mark:   |
-| Merchant  | Onboarding         | ~Plugin update (via plugins page)~         | --                   |
+| Merchant  | Onboarding         | Plugin update (via plugins page)         | :white_check_mark:   |
 | Merchant  | Onboarding         | ~Switch from dev to live account~          | --                   |
 | Shopper   | Checkout           | Checkout with normal credit card           | :white_check_mark:   |
 | Shopper   | Checkout           | [Multi site] Checkout with normal credit card           | :white_check_mark:   |
