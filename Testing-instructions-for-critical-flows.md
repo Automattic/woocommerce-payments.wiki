@@ -120,6 +120,14 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 #### Manual plugin installation 
 - Follow the [manual plugin installation steps](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation-and-setup) listed for the single site flow.
 
+#### Plugin update (via plugins page)
+- Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on Business Details step (You can also use an existing site if available).
+- Install the latest stable version of WooCommerce Payments via WP-ADMIN -> Plugins page.
+- Complete WooCommerce Payments KYC flow.
+- Go to WP-ADMIN -> Plugins & click on **Upload Plugin** to upload the testing package.
+- Click on **Replace current with uploaded** to update the installed version with the new one ([screenshot](https://github.com/Automattic/woocommerce-payments/assets/1161872/22dbc7ad-2151-4476-8540-0a10229cbd1f)).
+- Confirm that the the plugin update is successful without any errors.
+- Go to WooCommerce Payments pages and confirm that they are loading as expected.
 
 #### Checkout with a normal credit card
 - Follow the [checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card) listed for the single site flow.
