@@ -644,6 +644,13 @@ The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring
 7. Check that the payment method has been saved, for example from My Account > Payment Methods.
 8. Repeat steps 1-6 but this time, pay with any non-card payment method (e.g. giropay, P24, EPS)
 
+#### New UPE - subscription payment method change
+1. Purchase a subscription
+2. Go to _My account -> Subscriptions_ and find the subscription you just purchased. Click _View_
+3. On the opened details page, click _Change payment_
+4. Use a new card payment method and insert all the details of the default card
+5. Click Change payment method and confirm that you are successfully redirected back to the subscription’s details page
+6. Confirm that on the details page, in the _Payment_ row, you see the details of the card you just added
 
 
 ### Checkout from Product Page
