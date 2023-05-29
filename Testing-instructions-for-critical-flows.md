@@ -610,6 +610,27 @@ The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring
 * Navigate to Payments > Settings, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
 * Verify iDEAL is no longer in the list of _Payment methods_.
 
+#### New UPE - adding a new payment method 
+##### Adding a regular card
+1. As a Shopper navigate to _My account -> Payment methods_ and click _Add payment method_ button.
+2. Fill the form in with card number `4242424242424242`, expiration date in future, and any CVC code.
+3. Click _Add payment method_ button.
+4. Observe _Payment method successfully added._ success message.
+5. Observe the payment method listed on the payment methods page.
+
+#### Adding a 3DSv2 card
+1. Click _Add payment method_ button on the payment methods page
+2. Fill the form in with card number `4000000000003220`, expiration date in future, and any CVC code
+3. Click _Add payment method_ button
+4. Observe the 3DS authentication pop-up modal appears correctly
+5. Fail the authentication and confirm that the user sees the error notice `We are unable to authenticate your payment method. Please choose a different payment method and try again.`
+6. Click _Add payment method_ button once more and confirm that the authentication pop-up modal appears as expected
+5. Approve the authentication
+6. Observe _Payment method successfully added._ success message.
+7. Observe the payment method listed on the payment methods page.
+
+
+
 
 ### Checkout from Product Page
 
