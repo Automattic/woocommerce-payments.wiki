@@ -618,17 +618,31 @@ The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring
 4. Observe _Payment method successfully added._ success message.
 5. Observe the payment method listed on the payment methods page.
 
-#### Adding a 3DSv2 card
+##### Adding a 3DSv2 card
 1. Click _Add payment method_ button on the payment methods page
 2. Fill the form in with card number `4000000000003220`, expiration date in future, and any CVC code
 3. Click _Add payment method_ button
 4. Observe the 3DS authentication pop-up modal appears correctly
 5. Fail the authentication and confirm that the user sees the error notice `We are unable to authenticate your payment method. Please choose a different payment method and try again.`
 6. Click _Add payment method_ button once more and confirm that the authentication pop-up modal appears as expected
-5. Approve the authentication
+5. Complete the authentication
 6. Observe _Payment method successfully added._ success message.
 7. Observe the payment method listed on the payment methods page.
 
+##### Adding a declined 3DSv2 card
+1. Click _Add payment method_ button on the payment methods page
+2. Fill the form in with card number `4000000000000002 `, expiration date in future, and any CVC code
+3. Confirm the error notice `Error: Your card was declined.` is displayed.
+
+#### New UPE - paying for order
+1. Add a product and go to the shortcode checkout page
+2. Pay with a declined `4000000000000002` - the error should occur which is expected
+3. Navigate to _My account -> Orders_ and click _Pay_ button in _Actions_ column for the latest order
+4. Select 'Use a new payment method', fill the form but do not fill some of the inputs.
+5. Click on 'Pay for Order', check that you see the errors displayed.
+6. Fill out the form, check the box 'Save payment information to my account for future purchases.', click on 'Pay for Order', verify the order is placed.
+7. Check that the payment method has been saved, for example from My Account > Payment Methods.
+8. Repeat steps 1-6 but this time, pay with any non-card payment method (e.g. giropay, P24, EPS)
 
 
 
