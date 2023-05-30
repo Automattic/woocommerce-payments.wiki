@@ -31,6 +31,10 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [New Deferred UPE - Bancontact method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-bancontact-method)
 * [New Deferred UPE - P24 method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-p24-method)
 * [New Deferred UPE - iDeal method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-ideal-method)
+* [New Deferred UPE - adding a new payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe---adding-a-new-payment-method)
+* [New Deferred UPE - paying for order](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe---paying-for-order)
+* [New Deferred UPE - change payment method for a subcription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe---subscription-payment-method-change)
+
 
 ### Merchant
 * [Open admin area as non-admin](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#open-admin-area-as-non-admin)
