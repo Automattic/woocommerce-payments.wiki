@@ -99,6 +99,9 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper | New Deferred UPE | Bancontact UPE method | :white_check_mark:  |
 | Shopper | New Deferred UPE | P24 UPE method | :white_check_mark:  |
 | Shopper | New Deferred UPE | iDeal UPE method | :white_check_mark:  |
+| Shopper | New Deferred UPE | Adding a new payment method | :white_check_mark:  |
+| Shopper | New Deferred UPE | Paying for order | :white_check_mark:  |
+| Shopper | New Deferred UPE | Changing payment method for a subscription | :white_check_mark:  |
 
 
 
