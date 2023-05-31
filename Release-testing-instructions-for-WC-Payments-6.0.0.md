@@ -3,6 +3,8 @@
 ## Highlighting active disputes project
 
 ### [Clarify "disputed" order note: add amount and deadline PR#6381](https://github.com/Automattic/woocommerce-payments/pull/6381)
+**_NOT YET MERGED_** - remove this comment when merged
+
 1. Purchase a product using a [dispute card number](https://stripe.com/docs/testing#disputes) e.g. 4000000000000259
   - Note that you can use different [test cards](https://stripe.com/docs/testing#disputes) to generate various kinds of dispute (fraudulent, product not received, etc).
 2. View the order edit page for the order: `WooCommerce > Orders`, click order (e.g. most recent order).
