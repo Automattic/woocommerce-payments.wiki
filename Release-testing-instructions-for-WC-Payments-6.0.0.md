@@ -1,5 +1,3 @@
-{Replace with testing instructions}
-
 ## Highlighting active disputes project
 
 ## Progressive Onboarding
