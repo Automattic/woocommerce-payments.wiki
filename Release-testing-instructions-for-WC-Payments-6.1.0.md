@@ -24,3 +24,14 @@ Please make sure to run the following testing scenario for **each country**.
 17. Now, back to the store, add a product to the cart, and head to the checkout screen. Now pay using the card `4000000000000259` to trigger a dispute.
 18. Navigate to Payments > Disputes in WP Admin and make sure the dispute is showing correctly.
 19. That's it. This process can be repeated for another country now.
+
+
+## Remove Google Pay/Apple Pay button on zero balance owed carts
+
+* Login with your Google account in Chrome browser
+* Go to [https://pay.google.com](https://href.li/?https://pay.google.com/gp/w/u/0/home/paymentmethods), and in the Payment Methods section add a credit card with a US address. 
+* Go to Woocommerce -> Settings -> Express checkout and enable Apple Pay / Google Pay
+* Add a product with price 0
+* Go to product page. Google Pay button shouldn't be shown.
+* Add the 0 price product in cart. Check cart and checkout page. Google Pay should not be shown
+* Add a shipping fee. Google Pay should appear.
