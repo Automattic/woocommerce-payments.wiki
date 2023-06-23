@@ -34,6 +34,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [New Deferred UPE - adding a new payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe---adding-a-new-payment-method)
 * [New Deferred UPE - paying for order](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe---paying-for-order)
 * [New Deferred UPE - change payment method for a subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe---subscription-payment-method-change)
+* [New Deferred UPE - Checkout with Blocks](New UPE - Checkout with Blocks)
+ 
 
 
 ### Merchant
