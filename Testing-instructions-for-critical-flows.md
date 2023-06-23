@@ -664,6 +664,41 @@ The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring
 5. Click Change payment method and confirm that you are successfully redirected back to the subscription's details page
 6. Confirm that on the details page, in the _Payment_ row, you see the details of the card you just added
 
+#### New UPE - Checkout with Blocks
+##### Placing order using card
+1. Add a regular product to the cart and proceed to blocks checkout
+2. Purchase the product with the credit card
+3. Confirm order complete page is shown
+4. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully
+5. Under transactions, confirm that the transaction details are recorded successfully
+
+##### Saved cards on checkout
+1. As a logged in shopper, add a regular product to the cart and proceed to blocks checkout
+2. Use credit card, check the save payment method checkbox and place order 
+3. Confirm order complete page is shown
+4. Navigate to _My account > Payment methods_ and confirm the saved card appears on the list
+5. Add another product to the cart, proceed to checkout blocks, and place order using the previously saved credit card
+6. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully 
+
+##### Placing order using any of the UPE payment methods
+> Note: in step 2, try to use different UPE method per testing round.
+1. Add a regular product to the cart and proceed to blocks checkout
+2. Purchase the product with any UPE payment method of your choice (e.g. giropay, iDEAL, Bancontact)
+3. Complete authentication if needed
+4. Confirm order complete page is shown
+5. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully
+6. Under transactions, confirm that the transaction details are recorded successfully
+
+#### Placing order using 3D Secure card
+1. Add a regular product to the cart and proceed to blocks checkout
+2. Use `4000002760003184` card to place order
+3. Fail the authentication when 3DS pop-up modal appears on the screen
+4. Confirm that the error notice is successfully shown to the user on the checkout page after the transaction failure
+5. Navigate to _WooCommerce > Orders_ and confirm that the latest order has status `Failed`
+6. Go back to the blocks checkout page, use the same `4000002760003184` card but complete the authentication this time
+7. Confirm order complete page is shown
+8. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully
+
 ### Checkout from Product Page
 
 1. Go to product page and select product options (quantity and other params if required by product).
