@@ -102,6 +102,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper | New Deferred UPE | Adding a new payment method | :white_check_mark:  |
 | Shopper | New Deferred UPE | Paying for order | :white_check_mark:  |
 | Shopper | New Deferred UPE | Changing payment method for a subscription | :white_check_mark:  |
+| Shopper | New Deferred UPE | Checkout with Blocks | :white_check_mark:  |
 
 
 
