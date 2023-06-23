@@ -49,7 +49,7 @@ Please make sure to run the following testing scenario for **each country**.
 ### Credit card saving
 0. Ensure you act as a logged-in shopper
 1. Add a simple product to the cart, checkout using Blocks checkout, and default credit card
-2. Before placing an order, check the checkbox to save the payment method for future payments
+2. Before placing an order, check the checkbox to save the payment method for future payments. When checkbox is checked, confirm that the terms are shown above the checkbox (terms start with `By providing your card information, you allow...`).
 3. Confirm you are successfully redirected to the order received page
 4. Navigate to My account -> Payment methods and confirm the previously saved card appears on the list
 5. Repeat step 1. but use the saved credit card to place an order
