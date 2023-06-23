@@ -691,7 +691,7 @@ The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring
 5. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully
 6. Under transactions, confirm that the transaction details are recorded successfully
 
-#### Placing order using 3D Secure card
+##### Placing order using 3D Secure card
 1. Add a regular product to the cart and proceed to blocks checkout
 2. Use `4000002760003184` card to place order
 3. Fail the authentication when 3DS pop-up modal appears on the screen
