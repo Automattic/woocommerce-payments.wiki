@@ -81,4 +81,22 @@ Please make sure to run the following testing scenario for **each country**.
 6. Navigate to WooCommerce -> Orders and confirm that the latest Order has the status Processing and relates to the subscription you just renewed (go to Order details and confirm there's that subscription mentioned)
 
 
+## Fix for the legacy UPE - the correct payment method is mentioned in the order email
+1. Activate [WP Mail Logging](https://wordpress.org/plugins/wp-mail-logging/) plugin on your site - it should help you verify the effects of  the fix
+2. _Enable UPE checkout (legacy)_ using WCPay Dev Tools
+3. Add a product to the cart and proceed to shortcode checkout
+4. Complete checkout using the default credit card (`4242424242424242`) 
+5. As merchant, navigate to WP Mail Logging in the admin panel on the left
+6. You'll see two emails
+7. For each of the emails, click the below-shown icon 
+![image](https://github.com/Automattic/woocommerce-payments/assets/22319444/ada74f48-feb9-4718-a4bd-cd62e8951ed5)
+
+8. In the email message, confirm that `Visa credit card` is shown as payment method
+![image](https://github.com/Automattic/woocommerce-payments/assets/22319444/7215cd45-8b0d-48c1-a1aa-1dbdc7537d28)
+
+9. Perform steps 3-8 but use another payment method (e.g. `giropay`) when placing the order
+10. Confirm that for `giropay`, it's also successfully shown in the email message (step 8)
+
+
+
 
