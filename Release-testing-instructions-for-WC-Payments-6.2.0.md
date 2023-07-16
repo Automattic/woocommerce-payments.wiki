@@ -24,3 +24,14 @@ WooCommerce Payments becomes WooPayments across the plugin
 
 3. Check that text in notices are also modified
 ![image](https://github.com/Automattic/woocommerce-payments/assets/79862886/7651144e-82db-472f-9ec2-b7b77ea2bb55)
+
+## Dispute notice on order edit page
+
+We add this notice under order detail, on order edit page, when there is a dispute for that order.
+
+<img width="963" alt="image" src="https://github.com/Automattic/woocommerce-payments/assets/3147296/ecd51feb-d085-4aa1-bb55-179673ec8141">
+
+Testing instructions
+- Make sure you have WooCommerce 7.9+ installed and activated.
+- Purchase a product using [dispute test card](https://stripe.com/docs/testing#disputes).
+- View the order edit page and confirm the alert shows correct info and button links to dispute detail.
