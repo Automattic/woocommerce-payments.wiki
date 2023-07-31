@@ -74,8 +74,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Purchaser free trial subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#purchaser-free-trial-subscription)
 * [Purchase multiple subscriptions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#purchase-multiple-subscriptions)
 * [Renew subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription)
-* [Change payment method to new card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#change-payment-method-to-new-card)
-* [Change payment method to saved card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#change-payment-method-to-saved-card)
+* [Change payment method to new card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#change-subscription-payment-method-to-a-new-card)
+* [Change payment method to saved card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#change-subscription-payment-method-to-saved-card)
 * [Set default payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#set-default-payment-method)
 * [Change default payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#change-default-payment-method)
 
