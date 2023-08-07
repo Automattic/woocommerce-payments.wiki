@@ -78,3 +78,19 @@ Please run the following steps:
 
 https://github.com/Automattic/woocommerce-payments/assets/12542046/4a2a5430-5e86-4f3a-b9f7-c4cf240401b9
 
+
+## Bug fixes on the shortcode checkout with enabled split UPE
+### Card payments on the shortcode checkout for subscriptions
+1. Enable split UPE with more than one payment gateway (e.g. EPS/giropay or any other payment methods other than card)
+2. Enable WooPay (Navigate to _Payments -> Settings_)
+3. Add a subscription product to the cart
+4. Proceed to the shortcode checkout
+5. Confirm that the card gateway is loaded correctly and that gateways that don't support subscriptions (e.g. EPS/giropay) are not there.
+6. Pay with a card and confirm the payment is successful
+
+
+### Card payments on the shortcode checkout for physical products
+1. Enable split UPE with more than one payment gateway (e.g. EPS/giropay or any other payment methods other than card)
+2. Enable WooPay (Navigate to _Payments -> Settings_)
+3. Purchase a product on the shortcode checkout while paying with a card and confirm you were successfully redirected to the _Order received_ page
+4. Repeat the previous step but pay with any non-card payment method (e.g. EPS/giropay) and confirm the payment was successful.
