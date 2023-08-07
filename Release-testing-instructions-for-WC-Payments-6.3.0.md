@@ -92,5 +92,5 @@ https://github.com/Automattic/woocommerce-payments/assets/12542046/4a2a5430-5e86
 ### Card payments on the shortcode checkout for physical products
 1. Enable split UPE with more than one payment gateway (e.g. EPS/giropay or any other payment methods other than card)
 2. Enable WooPay (Navigate to _Payments -> Settings_)
-3. Purchase a product on the shortcode checkout while paying with a card and confirm you were successfully redirected to the _Order received_ page
+3. Purchase a physical product (not a subscription) on the shortcode checkout while paying with a card and confirm you were successfully redirected to the _Order received_ page
 4. Repeat the previous step but pay with any non-card payment method (e.g. EPS/giropay) and confirm the payment was successful.
