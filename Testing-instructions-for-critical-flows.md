@@ -12,6 +12,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Add credit card using other payment methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-credit-card-using-other-payment-gateways)
 * [Add a new payment method to an existing subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#test-add-a-new-payment-method-to-an-existing-subscription)
 * [Shipping cost changes when switching shipping methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#shipping-cost-changes-when-switching-shipping-methods)
+* [WooPay](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#woopay)
 * [Stripe Link](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#stripe-link)
 * [UPE - Regular Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#regular-checkout) 
 * [UPE - Saved Payment Method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#saved-payment-method)
@@ -254,6 +255,7 @@ Ability to register a new customer, save payment information, and use it for che
 
 ### Requirements
 - Merchant account must be US-based
+- Ensure that on the dev tools, you have either "Enable Split UPE checkout" or "Enable Split UPE checkout with deferred intent creation". "Enable UPE checkout (legacy)" will not work.
 - WooPay must be enabled at checkout (Via WooCommerce > WooPayments Settings > Express checkouts)
 ![2023-08-18 14 10 31](https://github.com/Automattic/woocommerce-payments/assets/273592/c071d9b1-cace-473c-8483-110c0523a361)
 - WooPay must be enabled on the product page (Via WooCommerce > WooPayments Settings > Express checkouts > WooPay > "Customize")
