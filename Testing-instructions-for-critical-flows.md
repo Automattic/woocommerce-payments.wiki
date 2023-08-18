@@ -247,6 +247,31 @@ First of all you'll need at least two shipping methods for at least one shipping
 * In Shipping Method, chose "Free shipping"
 * Shipping now should costs $0. Total should be $20.
 
+## WooPay
+
+### Expected outcome
+Ability to register a new customer, save payment information, and use it for checkout.
+
+### Requirements
+- Merchant account must be US-based
+- WooPay must be enabled at checkout (Via WooCommerce > WooPayments Settings > Express checkouts)
+![2023-08-18 14 10 31](https://github.com/Automattic/woocommerce-payments/assets/273592/c071d9b1-cace-473c-8483-110c0523a361)
+- WooPay must be enabled on the product page (Via WooCommerce > WooPayments Settings > Express checkouts > WooPay > "Customize")
+![Screenshot 2023-08-18 at 2 13 48 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/3e33f25f-dfcc-472a-8127-925b0842691a)
+
+### Testing instructions
+- As a customer, navigate to a product page for a product (any kind of product should work: simple, variable, virtual, subscription)
+- Click "Buy with WooPay" next to the "Add to cart" CTA
+- Enter a new email address into the "sign up" email field, click "Continue"
+![Screenshot 2023-08-18 at 2 33 10 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/39fc38f3-a40b-4106-bfc8-3ccc119d2484)
+- Enter a valid phone number, click "verify your account"
+- Enter the OTP code you received on the phone number previously entered
+- Wait to be redirected to the checkout
+- Fill in the details for the shipping address, card details
+- Click "Place order"
+- You should be redirected to the "Order success" page on the merchant's site
+![Screenshot 2023-08-18 at 2 26 46 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/884927f0-e7cf-4967-bf62-1c49ff0106a1)
+
 ## Stripe Link
 
 #### Expected outcome
