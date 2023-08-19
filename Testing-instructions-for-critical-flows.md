@@ -3,87 +3,87 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ## Reference
 
 ### Shopper
-* [Checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card)
-* [Save card at checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#save-card-at-checkout)
-* [Checkout with saved card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-saved-card)
-* [Checkout with SCA card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-sca-card)
-* [Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-failures-with-various-cards)
-* [Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request)
-* [Add credit card using other payment methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-credit-card-using-other-payment-gateways)
-* [Add a new payment method to an existing subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#test-add-a-new-payment-method-to-an-existing-subscription)
-* [Shipping cost changes when switching shipping methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#shipping-cost-changes-when-switching-shipping-methods)
-* [WooPay](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#woopay)
-* [Stripe Link](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#stripe-link)
-* [UPE - Regular Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#regular-checkout) 
-* [UPE - Saved Payment Method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#saved-payment-method)
-* [UPE - Pay for Order Flow](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#pay-for-order-flow) 
-* [UPE - Manage Payment Methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manage-payment-methods) 
-* [UPE - Giropay Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#giropay-checkout) 
-* [UPE - Sofort Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#sofort-checkout) 
-* [UPE - Toggle terms when saving payment methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#toggle-terms-when-saving-payment-methods)
-* [UPE - Checkout with blocks](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-blocks)
-* [UPE - Bancontact method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#bancontact-upe-method)
-* [UPE - P24 method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#p24-upe-method)
-* [UPE - iDeal method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#ideal-upe-method)
-* [New Deferred UPE - Regular Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-regular-checkout) 
-* [New Deferred UPE - Saved Payment Method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-saved-payment-method)
-* [New Deferred UPE - Giropay Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-giropay-checkout) 
-* [New Deferred UPE - Sofort Checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-sofort-checkout) 
-* [New Deferred UPE - Bancontact method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-bancontact-method)
-* [New Deferred UPE - P24 method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-p24-method)
-* [New Deferred UPE - iDeal method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe-ideal-method)
-* [New Deferred UPE - adding a new payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe---adding-a-new-payment-method)
-* [New Deferred UPE - paying for order](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe---paying-for-order)
-* [New Deferred UPE - change payment method for a subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe---subscription-payment-method-change)
-* [New Deferred UPE - Checkout with Blocks](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#new-upe---checkout-with-blocks)
- 
+* [Checkout with normal credit card](#checkout-with-normal-credit-card)
+* [Save card at checkout](#save-card-at-checkout)
+* [Checkout with saved card](#checkout-with-saved-card)
+* [Checkout with SCA card](#checkout-with-sca-card)
+* [Checkout failures (with various cards)](#checkout-failures-with-various-cards)
+* [Checkout with Payment Request](#checkout-with-payment-request)
+* [Add credit card using other payment methods](#add-credit-card-using-other-payment-gateways)
+* [Add a new payment method to an existing subscription](#test-add-a-new-payment-method-to-an-existing-subscription)
+* [Shipping cost changes when switching shipping methods](#shipping-cost-changes-when-switching-shipping-methods)
+* [WooPay](#woopay)
+* [Stripe Link](#stripe-link)
+* [UPE - Regular Checkout](#regular-checkout)
+* [UPE - Saved Payment Method](#saved-payment-method)
+* [UPE - Pay for Order Flow](#pay-for-order-flow)
+* [UPE - Manage Payment Methods](#manage-payment-methods)
+* [UPE - Giropay Checkout](#giropay-checkout)
+* [UPE - Sofort Checkout](#sofort-checkout)
+* [UPE - Toggle terms when saving payment methods](#toggle-terms-when-saving-payment-methods)
+* [UPE - Checkout with blocks](#checkout-with-blocks)
+* [UPE - Bancontact method](#bancontact-upe-method)
+* [UPE - P24 method](#p24-upe-method)
+* [UPE - iDeal method](#ideal-upe-method)
+* [New Deferred UPE - Regular Checkout](#new-upe-regular-checkout)
+* [New Deferred UPE - Saved Payment Method](#new-upe-saved-payment-method)
+* [New Deferred UPE - Giropay Checkout](#new-upe-giropay-checkout)
+* [New Deferred UPE - Sofort Checkout](#new-upe-sofort-checkout)
+* [New Deferred UPE - Bancontact method](#new-upe-bancontact-method)
+* [New Deferred UPE - P24 method](#new-upe-p24-method)
+* [New Deferred UPE - iDeal method](#new-upe-ideal-method)
+* [New Deferred UPE - adding a new payment method](#new-upe---adding-a-new-payment-method)
+* [New Deferred UPE - paying for order](#new-upe---paying-for-order)
+* [New Deferred UPE - change payment method for a subscription](#new-upe---subscription-payment-method-change)
+* [New Deferred UPE - Checkout with Blocks](#new-upe---checkout-with-blocks)
+
 
 
 ### Merchant
-* [Open admin area as non-admin](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#open-admin-area-as-non-admin)
-* [Onboard via WooCommerce setup wizard](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard)
-* [Onboard via WooCommerce Task List](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-task-list)
-* [Manual plugin installation and setup](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation)
-* [Plugin update (via plugins page)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#plugin-update-via-plugins-page)
-* [Manual capture](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-capture)
-* [Full refund](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#full-refund)
-* [Partial refund](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#partial-refund)
-* [Refund failure](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#refund-failure)
-* [Add new payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-new-payment-method)
-* [Delete payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#delete-payment-method)
-* [View transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-transactions)
-* [Filter transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#filter-transactions)
-* [Search transactions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#search-transactions)
-* [Download transactions as CSV file](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#download-transactions-as-csv-file)
-* [View transaction details](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-transaction-details)
-* [View deposits](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-deposits)
-* [View destinations for deposits with status "Estimated"](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-destinations-for-deposits-with-status-estimated)
-* [Dispute created notifications](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#dispute-created-notifications)
-* [Add order notes and update order status when disputes are created or closed](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-order-notes-and-update-order-status-when-disputes-are-created-or-closed)
-* [Save evidence](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#save-evidence)
-* [Winning dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#winning-dispute)
-* [Losing dispute](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#losing-dispute)
-* [Transaction / Dispute / Deposit details for large dataset](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#transaction--dispute--deposit-details-for-large-dataset)
-* [Manual capture from Uncaptured tab in Transactions page](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-capture-from-uncaptured-tab-in-transactions-page)
-* [Manual capture from payment details page](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-capture-from-payment-details-page)
-* [View Uncaptured transactions in Transactions page](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#view-uncaptured-transactions-in-transactions-page)
+* [Open admin area as non-admin](#open-admin-area-as-non-admin)
+* [Onboard via WooCommerce setup wizard](#onboard-via-woocommerce-setup-wizard)
+* [Onboard via WooCommerce Task List](#onboard-via-woocommerce-task-list)
+* [Manual plugin installation and setup](#manual-plugin-installation)
+* [Plugin update (via plugins page)](#plugin-update-via-plugins-page)
+* [Manual capture](#manual-capture)
+* [Full refund](#full-refund)
+* [Partial refund](#partial-refund)
+* [Refund failure](#refund-failure)
+* [Add new payment method](#add-new-payment-method)
+* [Delete payment method](#delete-payment-method)
+* [View transactions](#view-transactions)
+* [Filter transactions](#filter-transactions)
+* [Search transactions](#search-transactions)
+* [Download transactions as CSV file](#download-transactions-as-csv-file)
+* [View transaction details](#view-transaction-details)
+* [View deposits](#view-deposits)
+* [View destinations for deposits with status "Estimated"](#view-destinations-for-deposits-with-status-estimated)
+* [Dispute created notifications](#dispute-created-notifications)
+* [Add order notes and update order status when disputes are created or closed](#add-order-notes-and-update-order-status-when-disputes-are-created-or-closed)
+* [Save evidence](#save-evidence)
+* [Winning dispute](#winning-dispute)
+* [Losing dispute](#losing-dispute)
+* [Transaction / Dispute / Deposit details for large dataset](#transaction--dispute--deposit-details-for-large-dataset)
+* [Manual capture from Uncaptured tab in Transactions page](#manual-capture-from-uncaptured-tab-in-transactions-page)
+* [Manual capture from payment details page](#manual-capture-from-payment-details-page)
+* [View Uncaptured transactions in Transactions page](#view-uncaptured-transactions-in-transactions-page)
 
 
 ### WC Subscriptions integration: Shopper
 
-* [Purchase subscription product](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#purchase-subscription-product)
-* [Purchaser free trial subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#purchaser-free-trial-subscription)
-* [Purchase multiple subscriptions](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#purchase-multiple-subscriptions)
-* [Renew subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription)
-* [Change payment method to new card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#change-subscription-payment-method-to-a-new-card)
-* [Change payment method to saved card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#change-subscription-payment-method-to-saved-card)
-* [Set default payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#set-default-payment-method)
-* [Change default payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#change-default-payment-method)
+* [Purchase subscription product](#purchase-subscription-product)
+* [Purchaser free trial subscription](#purchaser-free-trial-subscription)
+* [Purchase multiple subscriptions](#purchase-multiple-subscriptions)
+* [Renew subscription](#renew-subscription)
+* [Change payment method to new card](#change-subscription-payment-method-to-a-new-card)
+* [Change payment method to saved card](#change-subscription-payment-method-to-saved-card)
+* [Set default payment method](#set-default-payment-method)
+* [Change default payment method](#change-default-payment-method)
 
 ### WC Subscriptions integration: Merchant
 
-* [Renew subscription automatically](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-automatically)
-* [Renew subscription manually](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-manually)
+* [Renew subscription automatically](#renew-subscription-automatically)
+* [Renew subscription manually](#renew-subscription-manually)
 
 ### Blocks: Merchant
 
@@ -92,40 +92,40 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### Blocks: Shopper
 
-* [Blocks: Checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-normal-credit-card)
-* [Blocks: Checkout with SCA card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-sca-card)
-* [Blocks: Checkout failures (with various cards)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-failures-with-various-cards)
-* ~[Blocks: Checkout with Payment Request](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#blocks-checkout-with-payment-request-button)~
+* [Blocks: Checkout with normal credit card](#blocks-checkout-with-normal-credit-card)
+* [Blocks: Checkout with SCA card](#blocks-checkout-with-sca-card)
+* [Blocks: Checkout failures (with various cards)](#blocks-checkout-failures-with-various-cards)
+* ~[Blocks: Checkout with Payment Request](#blocks-checkout-with-payment-request-button)~
 * [Blocks: Save card at checkout](#blocks-save-card-at-checkout)
 * [Blocks: Checkout with saved card](#blocks-checkout-with-saved-card)
 
 ### Multi-currency: Merchant
 
-* [Multi-currency: Set up](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-set-up)
-* [Multi-currency: Edit](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-edit)
-* [Multi-currency: Add widget](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-set-up)
-* [Multi-currency: Onboarding](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-onboarding)
-* [Multi-currency: Block Widget for Currency Switcher](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-block-widget-for-currency-switcher)
+* [Multi-currency: Set up](#multi-currency-set-up)
+* [Multi-currency: Edit](#multi-currency-edit)
+* [Multi-currency: Add widget](#multi-currency-set-up)
+* [Multi-currency: Onboarding](#multi-currency-onboarding)
+* [Multi-currency: Block Widget for Currency Switcher](#multi-currency-block-widget-for-currency-switcher)
 
 ### Multi-currency: Shopper
 
-* [Multi-currency: Checkout as a guest shopper](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-onboarding)
-* [Multi-currency: Checkout as a logged-in shopper](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#multi-currency-onboarding)
+* [Multi-currency: Checkout as a guest shopper](#multi-currency-onboarding)
+* [Multi-currency: Checkout as a logged-in shopper](#multi-currency-onboarding)
 
 ### Multi site flows
 #### Set up multisite and install plugins
 1. Add a new site to your multisite network following this guide: PbPjnJ-1x-p2.
-   1. Please request a multi site to be created for you if you don't have access to `specialops` on JN.
+    1. Please request a multi site to be created for you if you don't have access to `specialops` on JN.
 2. Install the required plugins like WooCommerce and WooCommerce Payments at a network level.
     1. Go to the network dashboard by selecting `My Sites` -> `Network Admin` -> `Dashboard`.
-     ![Markup 2022-01-31 at 15 00 50](https://user-images.githubusercontent.com/68396823/151774051-90450f6d-c82f-4b12-b41d-f0d22c58849c.png)
+       ![Markup 2022-01-31 at 15 00 50](https://user-images.githubusercontent.com/68396823/151774051-90450f6d-c82f-4b12-b41d-f0d22c58849c.png)
     2. From here, select the `Plugins` sub menu and upload the plugin zip to install a plugin at a network level.
-     ![Markup 2022-01-31 at 15 04 38](https://user-images.githubusercontent.com/68396823/151774069-b7a08ea2-acec-41dd-857b-53a750b0542c.png)
+       ![Markup 2022-01-31 at 15 04 38](https://user-images.githubusercontent.com/68396823/151774069-b7a08ea2-acec-41dd-857b-53a750b0542c.png)
     3. In the plugin listing page, you'll be able to see `Network` at the bottom of the plugin.
-     ![Markup 2022-01-31 at 15 13 45](https://user-images.githubusercontent.com/68396823/151774089-b9be2a29-646c-4708-a910-ff734ae7cf0d.png)
+       ![Markup 2022-01-31 at 15 13 45](https://user-images.githubusercontent.com/68396823/151774089-b9be2a29-646c-4708-a910-ff734ae7cf0d.png)
 
-#### Manual plugin installation 
-- Follow the [manual plugin installation steps](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation-and-setup) listed for the single site flow.
+#### Manual plugin installation
+- Follow the [manual plugin installation steps](#manual-plugin-installation-and-setup) listed for the single site flow.
 
 #### Plugin update (via plugins page)
 - Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on Business Details step (You can also use an existing site if available).
@@ -137,7 +137,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 - Go to WooCommerce Payments pages and confirm that they are loading as expected.
 
 #### Checkout with a normal credit card
-- Follow the [checkout with normal credit card](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card) listed for the single site flow.
+- Follow the [checkout with normal credit card](#checkout-with-normal-credit-card) listed for the single site flow.
 
 
 ## Checkout with normal credit card
@@ -154,7 +154,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 1. Go to the Payments &raquo; Settings page, and make sure the "Enable payments via saved cards" setting is enabled.
 1. Go to the store page, add a product to the cart and proceed to checkout.
 1. Fill in form details and checkout using one of the test cards (e.g. 4242 4242 4242 4242). Check Save payment information checkbox.
-![](![lwiNMoKXdJ.png](https://user-images.githubusercontent.com/1527164/188526582-3b52f2ab-e237-4cfa-9186-d427b51e2995.png))
+   ![](![lwiNMoKXdJ.png](https://user-images.githubusercontent.com/1527164/188526582-3b52f2ab-e237-4cfa-9186-d427b51e2995.png))
 1. Order should be submitted successfully.
 
 ## Checkout with saved card
@@ -189,7 +189,7 @@ Follow the steps for checkout with a normal card but using the following test ca
 > Payment Request without the live account can only be tested with Chrome browser and its **Payment Request Button** feature.
 
 1. Enable **Payment Request** under **Payment > Settings** page and save settings.
-![Payment Request settings](![_zRYyA57dE.png](https://user-images.githubusercontent.com/1527164/188526577-66f7ac85-0218-40cb-8103-c0a4722023f3.png))
+   ![Payment Request settings](![_zRYyA57dE.png](https://user-images.githubusercontent.com/1527164/188526577-66f7ac85-0218-40cb-8103-c0a4722023f3.png))
 2. Ensure that the store is accessible via public HTTPS URL (e.g. with Jurassic Ninja).
 3. Add a real valid credit card to [Chrome Payment settings](chrome://settings/payments). Test card used to work but no longer. See https://github.com/Automattic/woocommerce-payments/issues/4092.
 
@@ -210,7 +210,7 @@ Testing Instructions
 - Try to submit
 - The error "Your card number is incomplete" should not show up
 
-## Test add a new payment method to an existing subscription 
+## Test add a new payment method to an existing subscription
 
 **Expected outcome:**
 I am able to successfully change a subscription's payment method via My Account when UPE is enabled.
@@ -219,7 +219,7 @@ Testing instructions
 
 Make sure that Manual Renewal Payments is disabled
 
-* As a Merchant, ensure UPE checkout is enabled via WCPay Dev and the WooCommerce Subscriptions plugin is installed. 
+* As a Merchant, ensure UPE checkout is enabled via WCPay Dev and the WooCommerce Subscriptions plugin is installed.
 * As a Shopper, purchase any subscription product.
 * Navigate to **My account → Subscriptions** and open the newly created subscription entry.
 * Observe 3 buttons for “Actions”. Click “Change payment” button.
@@ -257,22 +257,22 @@ Ability to register a new customer, save payment information, and use it for che
 - Merchant account must be US-based
 - Ensure that on the dev tools, you have either "Enable Split UPE checkout" or "Enable Split UPE checkout with deferred intent creation". "Enable UPE checkout (legacy)" will not work.
 - WooPay must be enabled at checkout (Via WooCommerce > WooPayments Settings > Express checkouts)
-![2023-08-18 14 10 31](https://github.com/Automattic/woocommerce-payments/assets/273592/c071d9b1-cace-473c-8483-110c0523a361)
+  ![2023-08-18 14 10 31](https://github.com/Automattic/woocommerce-payments/assets/273592/c071d9b1-cace-473c-8483-110c0523a361)
 - WooPay must be enabled on the product page (Via WooCommerce > WooPayments Settings > Express checkouts > WooPay > "Customize")
-![Screenshot 2023-08-18 at 2 13 48 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/3e33f25f-dfcc-472a-8127-925b0842691a)
+  ![Screenshot 2023-08-18 at 2 13 48 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/3e33f25f-dfcc-472a-8127-925b0842691a)
 
 ### Testing instructions
 - As a customer, navigate to a product page for a product (any kind of product should work: simple, variable, virtual, subscription)
 - Click "Buy with WooPay" next to the "Add to cart" CTA
 - Enter a new email address into the "sign up" email field, click "Continue"
-![Screenshot 2023-08-18 at 2 33 10 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/39fc38f3-a40b-4106-bfc8-3ccc119d2484)
+  ![Screenshot 2023-08-18 at 2 33 10 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/39fc38f3-a40b-4106-bfc8-3ccc119d2484)
 - Enter a valid phone number, click "verify your account"
 - Enter the OTP code you received on the phone number previously entered
 - Wait to be redirected to the checkout
 - Fill in the details for the shipping address, card details
 - Click "Place order"
 - You should be redirected to the "Order success" page on the merchant's site
-![Screenshot 2023-08-18 at 2 26 46 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/884927f0-e7cf-4967-bf62-1c49ff0106a1)
+  ![Screenshot 2023-08-18 at 2 26 46 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/884927f0-e7cf-4967-bf62-1c49ff0106a1)
 
 ## Stripe Link
 
@@ -280,7 +280,7 @@ Ability to register a new customer, save payment information, and use it for che
 Ability to save payment information to Stripe Link and use it for the checkout.
 
 #### Testing instructions
-* Navigate to WCPay Dev and check any of the two UPE checkboxes (_Enable UPE checkout (legacy)_ or _Enable Split UPE checkout_). 
+* Navigate to WCPay Dev and check any of the two UPE checkboxes (_Enable UPE checkout (legacy)_ or _Enable Split UPE checkout_).
 * Navigate to _Payments > Settings_
 * Check the _Link by Stripe_ checkbox in the _Express checkouts_ section
 * If the previous step is not possible and there's a message on the checkbox stating _To enable Link by Stripe, you must first disable WooPay_, then uncheck the WooPay payment method and try to check _Link by Stripe_ again
@@ -298,31 +298,31 @@ Ability to save payment information to Stripe Link and use it for the checkout.
 <img width="239" alt="image" src="https://user-images.githubusercontent.com/22319444/232049144-1cf8b31f-ea67-478f-abbc-a0ab335713b2.png">
 
 * In case page loading ended up with the email input field being empty, type any email that doesn't exist in the Stripe Link system and confirm that the checkbox from the screenshot above is successfully displayed as part of the Stripe Payment Element.
-* After providing all the informations, click _Place order_ and confirm that the checkout finished successfully. 
+* After providing all the informations, click _Place order_ and confirm that the checkout finished successfully.
 
 * Add a new product to the cart and go to the checkout page
 * Type in the email address that was previously saved to the Stripe Link account
 * Confirm that the Stripe autofill authentication modal appeared
-<img width="437" alt="image" src="https://user-images.githubusercontent.com/22319444/232052955-74fdfb1f-d152-4cb5-9db9-356c8467e906.png">
+  <img width="437" alt="image" src="https://user-images.githubusercontent.com/22319444/232052955-74fdfb1f-d152-4cb5-9db9-356c8467e906.png">
 
 
 * Enter `000000` and confirm, that the autofill modal now lists the address that was saved in the previous testing steps
-<img width="433" alt="image" src="https://user-images.githubusercontent.com/22319444/232052752-48d3e0df-2aad-4503-8e95-43e816bb8fc5.png">
+  <img width="433" alt="image" src="https://user-images.githubusercontent.com/22319444/232052752-48d3e0df-2aad-4503-8e95-43e816bb8fc5.png">
 
 
 * Confirm that all the billing fields (First Name, Last Name, Address Line 1, Address Line 2, City, State, Postcode and Country) are populated successfully from the saved Stripe Link account
 * Type in a phone number
 * When opening Card gateway, confirm that it's replaced with the Stripe Link element that refers to the card that was saved in the previous steps
-<img width="231" alt="image" src="https://user-images.githubusercontent.com/22319444/232052005-540a71aa-86ca-40fd-8570-aba19549a02f.png">
+  <img width="231" alt="image" src="https://user-images.githubusercontent.com/22319444/232052005-540a71aa-86ca-40fd-8570-aba19549a02f.png">
 
 * Click _Place order_ and confirm that the checkout ended up with a success
 * Navigate to WooCommerce -> Orders, find the order you've just made and confirm that it's in the _Processing_ status
-<img width="1563" alt="image" src="https://user-images.githubusercontent.com/22319444/232053474-2c237a98-b201-4d3a-a8bc-741820ce6de5.png">
+  <img width="1563" alt="image" src="https://user-images.githubusercontent.com/22319444/232053474-2c237a98-b201-4d3a-a8bc-741820ce6de5.png">
 
 
 
 ## Stripe Link - Checkout with Blocks
-Perform all the steps as for the classic checkout described above (except the note below), in the same sequence. Instead of classic checkout, create a Blocks checkout page and use it for the checkout. 
+Perform all the steps as for the classic checkout described above (except the note below), in the same sequence. Instead of classic checkout, create a Blocks checkout page and use it for the checkout.
 
 > Note: For the blocks checkout, the Stripe Link button will appear only after the Payment Element radio button is clicked and the element is opened.
 <img width="389" alt="image" src="https://user-images.githubusercontent.com/22319444/232053941-d8b5ffdc-7df0-44da-a3bb-44a0280eee12.png">
@@ -339,7 +339,7 @@ All of the following scenarios are to test the new UPE from Stripe. Tests requir
 * Provide complete and accurate credit card fields and checkout.
 * Confirm order complete page is shown.
 * In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully. 
+* Under transactions, confirm that the transaction details are recorded successfully.
 
 #### Saved Payment Method
 * Add regular item to cart and go to checkout as a logged in user.
@@ -375,10 +375,10 @@ All of the following scenarios are to test the new UPE from Stripe. Tests requir
 #### Manage Payment Methods
 * As a logged in user, go to My Account > Manage Payments > Add Payment Method
 * Select WooCommerce Payments, verify UPE iFrame is displayed
-* Enter all the fields, click on Add Payment Method. 
+* Enter all the fields, click on Add Payment Method.
 * Check that you are redirected to Manage Payments, there is a notice indicating the Payment Method was added and that you see it on the list.
-* Check that you can checkout using the newly saved payment method. 
-* Go back to Manage Payment Methods, check that you can set the payment method as default and delete it. 
+* Check that you can checkout using the newly saved payment method.
+* Go back to Manage Payment Methods, check that you can set the payment method as default and delete it.
 
 #### Giropay Checkout
 * Change store currency to Euros
@@ -405,11 +405,11 @@ All of the following scenarios are to test the new UPE from Stripe. Tests requir
 #### Toggle terms when saving payment methods
 
 ##### Expected outcome
-In blocks checkout with UPE enabled, the legal mandate is shown 
+In blocks checkout with UPE enabled, the legal mandate is shown
 * When saving payment methods
 * When a subscription product is in cart
 
-Additionally, 
+Additionally,
 Save payment method checkbox should not show up when a subscription product is in the cart
 
 <img width="827" alt="Screen Shot 2021-11-11 at 4 08 55 PM" src="https://user-images.githubusercontent.com/6216000/141284690-8b9494a2-5d39-41c4-9c62-4240410c7cb3.png">
@@ -428,10 +428,10 @@ In blocks checkout with UPE enabled, able to checkout
 Testing instructions
 1. Enable the UPE at checkout using the WCPay Dev Tools.
 2. Add the checkout block from [WooCommerce Blocks](https://woocommerce.com/products/woocommerce-gutenberg-products-block) plugin
-3. As a customer, add a regular product and a subscription product to the cart and proceed to a blocks checkout. 
+3. As a customer, add a regular product and a subscription product to the cart and proceed to a blocks checkout.
 4. Provide complete and accurate credit card fields and checkout.
 5. Confirm order complete page is shown.
-6. In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully. Under transactions, confirm that the transaction details are recorded successfully. 
+6. In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully. Under transactions, confirm that the transaction details are recorded successfully.
 
 ## Bancontact UPE method
 
@@ -541,7 +541,7 @@ The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring
 * Provide complete and accurate credit card fields and checkout.
 * Confirm order complete page is shown.
 * In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully. 
+* Under transactions, confirm that the transaction details are recorded successfully.
 
 #### New UPE Saved Payment Method
 * Enable Split UPE with deferred intent creation using the WCPay Dev Tools.
@@ -651,7 +651,7 @@ The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring
 * Navigate to Payments > Settings, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
 * Verify iDEAL is no longer in the list of _Payment methods_.
 
-#### New UPE - adding a new payment method 
+#### New UPE - adding a new payment method
 ##### Adding a regular card
 1. As a Shopper navigate to _My account -> Payment methods_ and click _Add payment method_ button.
 2. Fill the form in with card number `4242424242424242`, expiration date in future, and any CVC code.
@@ -703,11 +703,11 @@ The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring
 
 ##### Saved cards on checkout
 1. As a logged in shopper, add a regular product to the cart and proceed to blocks checkout
-2. Use credit card, check the save payment method checkbox and place order 
+2. Use credit card, check the save payment method checkbox and place order
 3. Confirm order complete page is shown
 4. Navigate to _My account > Payment methods_ and confirm the saved card appears on the list
 5. Add another product to the cart, proceed to checkout blocks, and place order using the previously saved credit card
-6. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully 
+6. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully
 
 ##### Placing order using any of the UPE payment methods
 > Note: in step 2, try to use different UPE method per testing round.
@@ -756,7 +756,7 @@ The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring
 3. Create a new user with the editor role
 4. Log to wp-admin using the newly created user credentials
 5. Make sure no error shows up
-6. Keep this tab open and execute again steps 3 and 4 while doing the [onboarding](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard) as an admin on another tab/browser repeat again after onboarding
+6. Keep this tab open and execute again steps 3 and 4 while doing the [onboarding](#onboard-via-woocommerce-setup-wizard) as an admin on another tab/browser repeat again after onboarding
 
 ## Onboard via WooCommerce setup wizard
 
@@ -796,15 +796,15 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 ## Manual capture
 
 1. Using Merchant account enable **Manual capture** on **Payments > Settings** page and save settings.
-![](![ArY-byq1_h.png](https://user-images.githubusercontent.com/1527164/188526579-ab24fd59-c4c2-41c8-9cb8-c46fe3dcf634.png))
+   ![](![ArY-byq1_h.png](https://user-images.githubusercontent.com/1527164/188526579-ab24fd59-c4c2-41c8-9cb8-c46fe3dcf634.png))
 1. Follow normal card checkout flow as a Shopper to make a purchase. Take a note of order number created.
 1. Using Merchant account go **WooCommerce > Orders** page and open the order created above. The order should have status `On Hold`.
 1. In the order sidebar choose **Capture charge** in Order actions dropdown and click `>` button next to it. After page reload the order should change status to `Processing` and notes should be added to the order about successful charge.
-![](![no0wYzvzEF.png](https://user-images.githubusercontent.com/1527164/188526578-5c1f6a56-04de-42a1-afec-a36c9558c49b.png))
+   ![](![no0wYzvzEF.png](https://user-images.githubusercontent.com/1527164/188526578-5c1f6a56-04de-42a1-afec-a36c9558c49b.png))
 
 ## Full refund
 
-1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card).
+1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#checkout-with-normal-credit-card).
 2. Click `Refund` button to activate refund UI.
 3. Update `Qty` and `Refund amount` fields to make sure all products and fees are refunded.
 4. Click `Refund via WooCommerce Payments` button to issue refund.
@@ -814,7 +814,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ## Partial refund
 
-1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-normal-credit-card).
+1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#checkout-with-normal-credit-card).
 2. Click `Refund` button to activate refund UI.
 3. Update `Qty` and `Refund amount` fields to make sure only part (not all) products and fees are refunded.
 4. Click `Refund via WooCommerce Payments` button to issue refund.
@@ -831,7 +831,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 4. Update `Qty` and `Refund amount` fields to make sure all or part of the products and fees are refunded.
 5. Click `Refund via WooCommerce Payments` button to issue refund.
 6. After page reload check order status (`Refunded`) and notes in the right sidebar. **Successful refund notes should be added**.
-7. Reload the order page, check that refund failure notes added to the order. 
+7. Reload the order page, check that refund failure notes added to the order.
 8. Go to **Payments > Transactions** page.
 9. Check transaction with `Refund failure` status is listed.
 
@@ -921,16 +921,16 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 #### Expected outcome
 
 - An order note is created when:
-  - A dispute is created
-  - A dispute is closed
-  - Dispute funds have been withdrawn
-  - Dispute funds have been reinstated
+    - A dispute is created
+    - A dispute is closed
+    - Dispute funds have been withdrawn
+    - Dispute funds have been reinstated
 - An orders status is changed to:
-  - `on-hold` when a dispute is created
-  - `completed` when a dispute is closed and the dispute is not a loss
-  - `refunded` when a dispute is closed and the dispute is a loss
+    - `on-hold` when a dispute is created
+    - `completed` when a dispute is closed and the dispute is not a loss
+    - `refunded` when a dispute is closed and the dispute is a loss
 - With WooCommerce 7.9+, expect a notice under order details that looks like this:
-<img width="963" alt="image" src="https://github.com/Automattic/woocommerce-payments/assets/3147296/ecd51feb-d085-4aa1-bb55-179673ec8141">
+  <img width="963" alt="image" src="https://github.com/Automattic/woocommerce-payments/assets/3147296/ecd51feb-d085-4aa1-bb55-179673ec8141">
 
 Testing Instructions
 
@@ -983,19 +983,19 @@ Please refer to the Call for testing post for credentials, or ask the release le
 1. Upload the version under test that was provided in the Call for testing
 2. Purchase a product using a test card for disputes (https://stripe.com/docs/testing#disputes)
 3. Visit Payments > Transactions and make sure that everything displayed looks correct
-   - Each column shows the expected value (amount, number, name, ...)
-   - `Order #`, `Customer`, and `Deposit date` columns have links to another place (like the Order details screen for the Order # column)
-   - None of the columns are blank or wrongly formatted (like N/A for the Order # column)
+    - Each column shows the expected value (amount, number, name, ...)
+    - `Order #`, `Customer`, and `Deposit date` columns have links to another place (like the Order details screen for the Order # column)
+    - None of the columns are blank or wrongly formatted (like N/A for the Order # column)
 4. Visit Payments > Disputes and make sure that everything displayed looks correct
-   - Please ignore disputes before September
-   - Each column shows the expected value (reason, status, dates, ...)
-   - `Order #` and `Customer` columns have links to another place (like the Order details screen for the Order # column)
-   - Each row has a link to the related dispute overview page
-   - None of the columns are blank or wrongly formatted
+    - Please ignore disputes before September
+    - Each column shows the expected value (reason, status, dates, ...)
+    - `Order #` and `Customer` columns have links to another place (like the Order details screen for the Order # column)
+    - Each row has a link to the related dispute overview page
+    - None of the columns are blank or wrongly formatted
 5. Visit Payments > Deposits and make sure that everything displayed looks correct
-   - Each column shows the expected value (amount, status, date, ...)
-   - Each row has a link to the transactions included in that particular deposit
-   - None of the columns are blank or wrongly formatted
+    - Each column shows the expected value (amount, status, date, ...)
+    - Each row has a link to the transactions included in that particular deposit
+    - None of the columns are blank or wrongly formatted
 
 ## Manual capture from Uncaptured tab in Transactions page
 1. Using Merchant account enable **Issue an authorization on checkout, and capture later** on _Transactions_ section of **Payments > Settings** page and save settings.
@@ -1047,13 +1047,13 @@ Please refer to the Call for testing post for credentials, or ask the release le
 4. Check the totals rendered at the bottom of the table are correct.
 
 ## WooCommerce Subscriptions integration test flows
-All of the flows in this section require [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) installed and active. 
+All of the flows in this section require [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) installed and active.
 
 [_Note: there are separate flows for integrated WCPay Subscriptions._](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions)
 
 
 ### Purchase subscription product
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Shopper purchase the product using a test card.
@@ -1062,7 +1062,7 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 5. Ensure 'Subscription' link and 'View' button are opening.
 
 ### Purchase free trial subscription
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. Modify the subscription: set 'Free trial' to e.g. 14 days, click 'Update' button in the top-right block on the product edit page.
@@ -1075,7 +1075,7 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 > **Note:** "Payment Request" option ( Apple Pay, Google Pay, etc. ) will be disabled for subscriptions with free trial if the product isn't virtual or downloadable. This is a limitation of checkout flow and not an issue.
 
 ### Purchase multiple subscriptions
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
 1. As a Merchant create 2 subscription products (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Shopper add both products to the cart and complete checkout.
@@ -1084,7 +1084,7 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 5. Ensure 'Subscription totals' section lists the subscription products with the correct price.
 
 ### Renew subscription
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
 1. Follow steps from 'Purchase subscription product'.
 2. As a Shopper, navigate to 'My account -> Subscriptions'.
@@ -1096,7 +1096,7 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 7. Complete the checkout and ensure the 'Related orders' section in the subscription has a new entry.
 
 ### Change subscription payment method to a new card
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
 1. Follow steps from 'Purchase subscription product'.
 2. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
@@ -1108,7 +1108,7 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 8. Ensure the 'Payment' line in the very first block is reflecting the card data you have provided.
 
 ### Change subscription payment method to saved card
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
 1. Follow steps from 'Add new payment method'.
 2. Follow steps from 'Purchase subscription product'.
@@ -1120,7 +1120,7 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 8. Ensure the 'Payment' line in the very first block is reflecting the card data you have provided.
 
 ### Set subscriptions default payment method
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
 Follow steps from 'Change payment method to saved card', except:
 1. Make 2 purchases of subscription products, so you get 2 entries in the subscription listing.
@@ -1128,14 +1128,14 @@ Follow steps from 'Change payment method to saved card', except:
 3. Ensure both subscription entries are using the selected payment method.
 
 ### Change subscriptions default payment method
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
 After completing steps from 'Set default payment method' change payment method again:
 1. Make sure to mark 'Update the payment method used for all of my current subscriptions (optional)' checkbox when changing the payment method.
 2. Ensure both subscription entries are using the new payment method.
 
 ### Renew subscription automatically
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
@@ -1152,7 +1152,7 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 13. As a Shopper, navigate to 'My account -> Subscriptions', and ensure the given subscription is updated and another order entry is attached to it under 'Related orders'.
 
 ### Renew subscription manually
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active. 
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
 1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
 2. As a Merchant navigate to 'WooCommerce -> Settings -> Subscriptions'
@@ -1223,7 +1223,7 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 
 ## Blocks: Checkout with Payment Request button
 
-1. Set-up Payment Request [as described above](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request).
+1. Set-up Payment Request [as described above](#checkout-with-payment-request).
 2. Add several products to cart and go the page with Cart block.
 3. Adjust cart settings if needed.
 4. Click Pay now button.
@@ -1256,7 +1256,7 @@ Repeat the instructions, but use the saved 3DS test card instead.
 
 1. Go to `WooCommerce -> Home`. You will see a generic inbox notification prompting the merchant to set up multi-currency. Clicking `Set up now ` will redirect the merchant to WP Admin on the "Multi-Currency" tab on the `WooCommerce > Settings` page.
 1. On the settings page, click the `Add Currencies` button. A modal should appear.
-1. Verify that the search box works as expected by searching for a currency and verifying that the currency list updates only the expected currency displays. 
+1. Verify that the search box works as expected by searching for a currency and verifying that the currency list updates only the expected currency displays.
 1. Verify that all the flags are displaying correctly.
 1. Tick the `Danish Krone` option in the currency list then click `Update selected`. The UI should update and Danish Krone should now be in the list of enabled currencies.
 1. Verify that currency code isn’t being duplicated in the modal and in the list.
@@ -1269,10 +1269,10 @@ Repeat the instructions, but use the saved 3DS test card instead.
 1. Save
 1. You should see no error or blank page in this process
 
-## Multi-currency: Add widget 
+## Multi-currency: Add widget
 
 1. In WP Admin, click on `Appearance > Widgets`. Verify you can see "Currency Switcher" in the list of available widgets.
-1. Click on the currency switcher widget and add it to the sidebar of the site. Tick both the `Display currency symbols` and `Display flags` options. 
+1. Click on the currency switcher widget and add it to the sidebar of the site. Tick both the `Display currency symbols` and `Display flags` options.
 1. Go to Settings -> General and change the default currency of the store from USD to EUR.
 1. Go to Settings -> Multi-Currency. Check that the default currency is Euros, and the rates displayed for the other currencies are roughly in line with the current currency conversion rates between Euros and each currency.
 1. Go to Settings -> General and change the default currency of the store back to USD.
@@ -1291,7 +1291,7 @@ If the users didn't complete the MC onboarding, the action button on the note on
 1. Open *WooCommerce > Home* page and click **Sell worldwide in multiple currencies** link in the **Things to do next** task list, or click the **Set up now** button in the **Sell worldwide in multiple currencies** titled note.
 1. Check the currency in the description matches the store currency.
 1. Follow the wizard tasks
-1. Check if the button shows the right amount 
+1. Check if the button shows the right amount
 1. Check if WooCommerce Multi-Currency tab settings match with the settings you've chosen in the onboarding wizard.
 1. Check if you can re-enter the onboarding wizard once you've completed the tasks.
 
@@ -1303,7 +1303,7 @@ If the users didn't complete the MC onboarding, the action button on the note on
 
 #### Status Reset
 
-Once you completed the onboarding wizard, you can delete the `wcpay_multi_currency_setup_completed` option to reset the onboarding status with this query: 
+Once you completed the onboarding wizard, you can delete the `wcpay_multi_currency_setup_completed` option to reset the onboarding status with this query:
 
 ```sql
 DELETE FROM wp_options where option_name = 'wcpay_multi_currency_setup_completed'
@@ -1329,7 +1329,7 @@ Users will have a configurable currency switcher on their widget areas, which th
 
 1. Go to Appearance -> Widgets in WP Admin, add a new block to the sidebar by clicking the plus icon at the bottom of the existing sidebar widgets, and selecting Currency Switcher.
 1. Click update on the top right corner of the page, then open a new tab on your site and verify that you can see the currency switcher in the sidebar.
-1. Go back to Appearance -> Widgets and open the settings pane on the right. Play with toggling the various settings on/off and verify that the preview of the widget updates accordingly 
+1. Go back to Appearance -> Widgets and open the settings pane on the right. Play with toggling the various settings on/off and verify that the preview of the widget updates accordingly
 1. After making some changes, click update, then go to a page on your site and verify the currency switcher style updated accordingly.
 1. Test changing the currency via the new widget that was added, and do a few quick smoke tests to make sure currency is converted as expected on the store and when purchasing a product.
 
@@ -1341,7 +1341,7 @@ Users will have a configurable currency switcher on their widget areas, which th
 
 ## Multi-currency: Check out as a guest shopper
 
-1. Go to the shop page on the site. Verify the currency switcher appears in the sidebar. Change the selected currency and verify that the page should reload and all items in the shop will now display in the selected currency. 
+1. Go to the shop page on the site. Verify the currency switcher appears in the sidebar. Change the selected currency and verify that the page should reload and all items in the shop will now display in the selected currency.
 1. Test toggling the `Display currency symbol` option and verify the currency symbol no longer displays in the currency switcher list. Do the same with the `Display flags` option.
 1. Add some items to the cart and go to the cart page, click `Proceed to checkout`, then click `Place order` on the checkout page. Use a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
 1. Order should be completed correctly.
