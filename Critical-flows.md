@@ -82,6 +82,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper | Payment Methods | Add a new payment method to an existing subscription |  :white_check_mark:   |
 | Shopper | Payment Methods | Shipping cost changes when switching shipping methods |  :white_check_mark:   |
 | Shopper | Stripe Link | [Saving payment details to Stripe Link and use them for the checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#stripe-link) |  :white_check_mark:   |
+| Shopper | WooPay | [Sign up to to WooPay and checkout with saved payment method](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#woopay) |  :white_check_mark:   |
 | Shopper | UPE | Regular Checkout |  :white_check_mark:   |
 | Shopper | UPE | Saved Payment Method|  :white_check_mark:   |
 | Shopper | UPE | Pay for Order Flow |  :white_check_mark:   |
