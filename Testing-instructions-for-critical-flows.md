@@ -92,8 +92,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 - Go to WooCommerce Payments pages and confirm that they are loading as expected.
 
 #### Checkout with a normal credit card
-- Follow the [checkout with normal credit card](#checkout-with-normal-credit-card) listed for the single site flow.
-
+- Follow the ["Regular checkout"](#regular-checkout) listed for the single site flow.
 
 ## Test checkout versions
 ### Merchant store setup
@@ -640,7 +639,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ## Full refund
 
-1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#checkout-with-normal-credit-card).
+1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#regular-checkout).
 2. Click `Refund` button to activate refund UI.
 3. Update `Qty` and `Refund amount` fields to make sure all products and fees are refunded.
 4. Click `Refund via WooCommerce Payments` button to issue refund.
@@ -650,7 +649,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ## Partial refund
 
-1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#checkout-with-normal-credit-card).
+1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#regular-checkout).
 2. Click `Refund` button to activate refund UI.
 3. Update `Qty` and `Refund amount` fields to make sure only part (not all) products and fees are refunded.
 4. Click `Refund via WooCommerce Payments` button to issue refund.
