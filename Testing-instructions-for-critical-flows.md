@@ -495,7 +495,7 @@ Ability to register a new customer, save payment information, and use it for che
   ![Screenshot 2023-08-18 at 2 13 48 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/3e33f25f-dfcc-472a-8127-925b0842691a)
 
 ### Testing instructions
-- As a customer, navigate to a product page for a product (any kind of product should work: simple, variable, virtual, subscription)
+- As a customer, navigate to a product page for a product (any non-subscription product should work: simple, variable, virtual)
 - Click "Buy with WooPay" next to the "Add to cart" CTA
 - Enter a new email address into the "sign up" email field, click "Continue"
   ![Screenshot 2023-08-18 at 2 33 10 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/39fc38f3-a40b-4106-bfc8-3ccc119d2484)
