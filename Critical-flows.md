@@ -16,14 +16,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant  | Onboarding         | [Multi site] Manual plugin installation and setup       | :white_check_mark:   |
 | Merchant  | Onboarding         | Plugin update (via plugins page)         | :white_check_mark:   |
 | Merchant  | Onboarding         | ~Switch from dev to live account~          | --                   |
-| Shopper   | Checkout           | Checkout with normal credit card           | :white_check_mark:   |
 | Shopper   | Checkout           | [Multi site] Checkout with normal credit card           | :white_check_mark:   |
-| Shopper   | Checkout           | Save card at checkout                      | :white_check_mark:   |
-| Shopper   | Checkout           | Checkout with saved card                   | :white_check_mark:   |
-| Shopper   | Checkout           | Checkout with SCA card                     | :white_check_mark:   |
-| Shopper   | Checkout           | Checkout failures (with various cards)     | :white_check_mark:   |
-| Shopper   | Checkout           | Checkout with Payment Request              | :white_check_mark:   |
-| Shopper   | Checkout           | Checkout with Payment Request (3DS card)   | :white_check_mark:   |
 | Shopper   | Payment methods    | Add new payment method                     | :white_check_mark:   |
 | Shopper   | Payment methods    | Delete payment method                      | :white_check_mark:   |
 | Merchant  | Order              | Manual capture                             | :white_check_mark:   |
@@ -60,17 +53,6 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper   | WC Subscriptions integration | Set default payment method                 | :white_check_mark:   |
 | Merchant  | WC Subscriptions integration | Renew subscription manually                | :white_check_mark:   |
 | Merchant  | WC Subscriptions integration | Renew subscription automatically           | :white_check_mark:   |
-| Merchant  | WooCommerce Blocks | Create a cart page with the Cart Block     | :white_check_mark:   |
-| Merchant  | WooCommerce Blocks | Create a cart page with the Checkout Block | :white_check_mark:   |
-| Shopper   | WooCommerce Blocks | Checkout with normal credit card           | :white_check_mark:   |
-| Shopper   | WooCommerce Blocks | Checkout with SCA card                     | :white_check_mark:   |
-| Shopper   | WooCommerce Blocks | Checkout failures (with various cards)     | :white_check_mark:   |
-| Shopper   | WooCommerce Blocks | Checkout with Payment Request              | :white_check_mark:   |
-| Shopper   | WooCommerce Blocks | Save card at checkout                      | :white_check_mark:   |
-| Shopper   | WooCommerce Blocks | Checkout with saved card.                  | :white_check_mark:   |
-| Shopper   | WooCommerce Blocks | ~Purchase subscription product~            | --                   |
-| Shopper   | WooCommerce Blocks | ~Purchaser free trial subscription~        | --                   |
-| Shopper   | WooCommerce Blocks | ~Purchase multiple subscriptions~          | --                   |
 | Merchant   | Multi-currency | Set up | :white_check_mark:   |
 | Merchant   | Multi-currency | Edit | :white_check_mark:     |
 | Merchant   | Multi-currency | Add widget | :white_check_mark:   |
@@ -78,33 +60,11 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant   | Multi-currency | Block Widget for Currency Switcher | :white_check_mark:   |
 | Shopper   | Multi-currency | Checkout as a guest shopper | :white_check_mark:   |
 | Shopper   | Multi-currency | Checkout as a logged-in shopper | :white_check_mark:   |
-| Shopper   | Payment Methods| Add credit card using other payment methods |  :white_check_mark:   |
 | Shopper | Payment Methods | Add a new payment method to an existing subscription |  :white_check_mark:   |
 | Shopper | Payment Methods | Shipping cost changes when switching shipping methods |  :white_check_mark:   |
-| Shopper | Stripe Link | [Saving payment details to Stripe Link and use them for the checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#stripe-link) |  :white_check_mark:   |
-| Shopper | WooPay | [Sign up to to WooPay and checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#woopay) |  :white_check_mark:   |
-| Shopper | UPE | Regular Checkout |  :white_check_mark:   |
-| Shopper | UPE | Saved Payment Method|  :white_check_mark:   |
-| Shopper | UPE | Pay for Order Flow |  :white_check_mark:   |
-| Shopper | UPE | Manage Payment Methods |  :white_check_mark:   |
-| Shopper | UPE | Giropay Checkout | :white_check_mark:   |
-| Shopper | UPE | Sofort Checkout | :white_check_mark:   |
-| Shopper | UPE | Toggle terms when saving payment methods | :white_check_mark:  |
-| Shopper | UPE | Bancontact UPE method | :white_check_mark:  |
-| Shopper | UPE | P24 UPE method | :white_check_mark:  |
-| Shopper | UPE | iDeal UPE method | :white_check_mark:  |
-| Shopper | New Deferred UPE | Regular Checkout |  :white_check_mark:   |
-| Shopper | New Deferred UPE | Saved Payment Method|  :white_check_mark:   |
-| Shopper | New Deferred UPE | Giropay Checkout | :white_check_mark:   |
-| Shopper | New Deferred UPE | Sofort Checkout | :white_check_mark:   |
-| Shopper | New Deferred UPE | Bancontact UPE method | :white_check_mark:  |
-| Shopper | New Deferred UPE | P24 UPE method | :white_check_mark:  |
-| Shopper | New Deferred UPE | iDeal UPE method | :white_check_mark:  |
-| Shopper | New Deferred UPE | Adding a new payment method | :white_check_mark:  |
-| Shopper | New Deferred UPE | Paying for order | :white_check_mark:  |
-| Shopper | New Deferred UPE | Changing payment method for a subscription | :white_check_mark:  |
-| Shopper | New Deferred UPE | Checkout with Blocks | :white_check_mark:  |
-
-
-
-
+| Shopper | Checkout | [Saving payment details to Stripe Link and use them for the checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#stripe-link) |  :white_check_mark:   |
+| Shopper | Checkout | [Sign up to to WooPay and checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#woopay) |  :white_check_mark:   |
+| Shopper | Checkout | "Legacy card" tests |  :white_check_mark:   |
+| Shopper | Checkout | "Legacy UPE" tests |  :white_check_mark:   |
+| Shopper | Checkout | "Split UPE" tests |  :white_check_mark:   |
+| Shopper | Checkout | "Deferred Intent UPE" tests |  :white_check_mark:   |
