@@ -3,40 +3,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ## Reference
 
 ### Shopper
-* [Checkout with normal credit card](#checkout-with-normal-credit-card)
-* [Save card at checkout](#save-card-at-checkout)
-* [Checkout with saved card](#checkout-with-saved-card)
-* [Checkout with SCA card](#checkout-with-sca-card)
-* [Checkout failures (with various cards)](#checkout-failures-with-various-cards)
-* [Checkout with Payment Request](#checkout-with-payment-request)
-* [Add credit card using other payment methods](#add-credit-card-using-other-payment-gateways)
-* [Add a new payment method to an existing subscription](#test-add-a-new-payment-method-to-an-existing-subscription)
-* [Shipping cost changes when switching shipping methods](#shipping-cost-changes-when-switching-shipping-methods)
-* [WooPay](#woopay)
-* [Stripe Link](#stripe-link)
-* [UPE - Regular Checkout](#regular-checkout)
-* [UPE - Saved Payment Method](#saved-payment-method)
-* [UPE - Pay for Order Flow](#pay-for-order-flow)
-* [UPE - Manage Payment Methods](#manage-payment-methods)
-* [UPE - Giropay Checkout](#giropay-checkout)
-* [UPE - Sofort Checkout](#sofort-checkout)
-* [UPE - Toggle terms when saving payment methods](#toggle-terms-when-saving-payment-methods)
-* [UPE - Checkout with blocks](#checkout-with-blocks)
-* [UPE - Bancontact method](#bancontact-upe-method)
-* [UPE - P24 method](#p24-upe-method)
-* [UPE - iDeal method](#ideal-upe-method)
-* [New Deferred UPE - Regular Checkout](#new-upe-regular-checkout)
-* [New Deferred UPE - Saved Payment Method](#new-upe-saved-payment-method)
-* [New Deferred UPE - Giropay Checkout](#new-upe-giropay-checkout)
-* [New Deferred UPE - Sofort Checkout](#new-upe-sofort-checkout)
-* [New Deferred UPE - Bancontact method](#new-upe-bancontact-method)
-* [New Deferred UPE - P24 method](#new-upe-p24-method)
-* [New Deferred UPE - iDeal method](#new-upe-ideal-method)
-* [New Deferred UPE - adding a new payment method](#new-upe---adding-a-new-payment-method)
-* [New Deferred UPE - paying for order](#new-upe---paying-for-order)
-* [New Deferred UPE - change payment method for a subscription](#new-upe---subscription-payment-method-change)
-* [New Deferred UPE - Checkout with Blocks](#new-upe---checkout-with-blocks)
-
 
 
 ### Merchant
@@ -85,20 +51,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Renew subscription automatically](#renew-subscription-automatically)
 * [Renew subscription manually](#renew-subscription-manually)
 
-### Blocks: Merchant
-
-* [Blocks: Create a Cart page with the Cart Block](#blocks-create-a-cart-page-with-the-cart-block)
-* [Blocks: Create a Checkout page with the Checkout Block](#blocks-create-a-checkout-page-with-the-checkout-block)
-
-### Blocks: Shopper
-
-* [Blocks: Checkout with normal credit card](#blocks-checkout-with-normal-credit-card)
-* [Blocks: Checkout with SCA card](#blocks-checkout-with-sca-card)
-* [Blocks: Checkout failures (with various cards)](#blocks-checkout-failures-with-various-cards)
-* ~[Blocks: Checkout with Payment Request](#blocks-checkout-with-payment-request-button)~
-* [Blocks: Save card at checkout](#blocks-save-card-at-checkout)
-* [Blocks: Checkout with saved card](#blocks-checkout-with-saved-card)
-
 ### Multi-currency: Merchant
 
 * [Multi-currency: Set up](#multi-currency-set-up)
@@ -140,35 +92,116 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 - Follow the [checkout with normal credit card](#checkout-with-normal-credit-card) listed for the single site flow.
 
 
-## Checkout with normal credit card
+## Test checkout versions
+### Merchant store setup
+* Ensure that "Credit card / Debit card" is the only checked payment method in "WooCommerce > Payments > WooPayments > Payments accepted on checkout"
+* The tests below test both "shortcode checkout" and "blocks checkout". Set up two separate pages to test with on your store. Add the checkout block from [WooCommerce Blocks](https://woocommerce.com/products/woocommerce-gutenberg-products-block) plugin.
+  1. As a merchant, navigate to **Pages > Add new**.
+  2. Add the Checkout block to the page.
+  3. Make sure the Checkout block is rendered without any errors.
+  4. Save the page.
+  5. Go to the store page and add a product to your cart.
+  6. Go to the newly created Checkout page.
+  7. Make sure the newly created Checkout page is loaded without any errors.
 
-1. Make sure WooCommerce is installed and configured on the site and site has at least one simple product.
-1. Go to the Payments &raquo; Settings page, and disable the "Enable payments via saved cards" setting.
-1. Go to the store page, add a product to the cart and proceed to checkout.
-1. Fill in form details and checkout using one of the test cards (e.g. 4242 4242 4242 4242). Do not save card details.
-1. Order should be submitted successfully.
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326039-247ce680-e331-11eb-8c0f-bf03c1d598cf.png">
 
-## Save card at checkout
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326400-889faa80-e331-11eb-85b4-3f0e78268a4b.png">
 
-1. Make sure WooCommerce is installed and configured on the site and site has at least one simple product.
-1. Go to the Payments &raquo; Settings page, and make sure the "Enable payments via saved cards" setting is enabled.
-1. Go to the store page, add a product to the cart and proceed to checkout.
-1. Fill in form details and checkout using one of the test cards (e.g. 4242 4242 4242 4242). Check Save payment information checkbox.
-   ![](![lwiNMoKXdJ.png](https://user-images.githubusercontent.com/1527164/188526582-3b52f2ab-e237-4cfa-9186-d427b51e2995.png))
-1. Order should be submitted successfully.
+### "Legacy card" tests
+* Ensure that "Enable UPE checkout (legacy)", "Enable Split UPE checkout", and "Enable Split UPE checkout with deferred intent creation" are unchecked in the WCPay Dev Tools.
 
-## Checkout with saved card
+* Test the "Regular checkout" experience with shortcode checkout
+* Test the "Regular checkout" experience with blocks checkout
+* Test the "Checkout with SCA card" experience with shortcode checkout
+* Test the "Checkout with SCA card" experience with blocks checkout
+* Test the "Checkout failures (with various cards)" experience with shortcode checkout
+* Test the "Checkout failures (with various cards)" experience with blocks checkout
+* Test the "Checkout & save payment method" experience with shortcode checkout
+* Test the "Checkout & save payment method" experience with blocks checkout
+* Test the "Pay for order" experience with shortcode checkout
+* Test the "Pay for order" experience with blocks checkout
+* Test the "Manage payment method with regular card" experience
+* Test the "Delete payment method" experience
+* Test the "Manage payment method with 3DSv2 card" experience
+* Test the "Manage payment method with declined 3DSv2 card" experience
 
-1. Save card information in the store using testing instructions above.
-1. Go to the store page, add a product to the cart and proceed to checkout.
-1. Select the previously saved card from the list and place the order.
-1. Order should be submitted successfully.
+### "Legacy UPE" tests
+* Enable "Enable UPE checkout (legacy)" using the WCPay Dev Tools.
+* Ensure that "Enable Split UPE checkout" and "Enable Split UPE checkout with deferred intent creation" are unchecked in the WCPay Dev Tools.
 
-## Checkout with SCA card
+* Test the "Regular checkout" experience with shortcode checkout
+* Test the "Regular checkout" experience with blocks checkout
+* Test the "Checkout with SCA card" experience with shortcode checkout
+* Test the "Checkout with SCA card" experience with blocks checkout
+* Test the "Checkout failures (with various cards)" experience with shortcode checkout
+* Test the "Checkout failures (with various cards)" experience with blocks checkout
+* Test the "Checkout & save payment method" experience with shortcode checkout
+* Test the "Checkout & save payment method" experience with blocks checkout
+* Test the "Pay for order" experience with shortcode checkout
+* Test the "Pay for order" experience with blocks checkout
+* Test the "Giropay checkout" experience with shortcode checkout
+* Test the "P24 checkout" experience with blocks checkout
+* Test the "Sofort checkout" experience with shortcode checkout
+* Test the "Bancontact checkout" experience with blocks checkout
+* Test the "iDeal checkout" experience with shortcode checkout
+[//]: # (no need to test the "Toggle terms when saving payment methods" on blocks checkout)
+* Test the "Toggle terms when saving payment methods" experience with shortcode checkout
+* Test the "Subscription checkout & renewal" experience with shortcode checkout
+* Test the "Subscription checkout & renewal" experience with blocks checkout
+* Test the "Subscription checkout with Link & payment method change" experience with shortcode checkout
+* Test the "Subscription checkout with Link & payment method change" experience with blocks checkout
+* Test the "Manage payment method with regular card" experience
+* Test the "Delete payment method" experience
+* Test the "Manage payment method with 3DSv2 card" experience
+* Test the "Manage payment method with declined 3DSv2 card" experience
 
-Follow the steps for checkout with normal card (above) but use one of the SCA cards: https://stripe.com/docs/testing#regulatory-cards. When placing the order an additional modal should be displayed to confirm card authorisation.
+### "Split UPE" tests
+* Enable "Enable Split UPE checkout" using the WCPay Dev Tools.
+* Ensure that "Enable UPE checkout (legacy)" and "Enable Split UPE checkout with deferred intent creation" are unchecked in the WCPay Dev Tools.
 
-## Checkout failures (with various cards)
+* Test the "Regular checkout" experience with shortcode checkout
+* Test the "Regular checkout" experience with blocks checkout
+* Test the "Checkout with SCA card" experience with shortcode checkout
+* Test the "Checkout with SCA card" experience with blocks checkout
+* Test the "Checkout failures (with various cards)" experience with shortcode checkout
+* Test the "Checkout failures (with various cards)" experience with blocks checkout
+* Test the "Checkout & save payment method" experience with shortcode checkout
+* Test the "Checkout & save payment method" experience with blocks checkout
+* Test the "Pay for order" experience with shortcode checkout
+* Test the "Pay for order" experience with blocks checkout
+* Test the "Giropay checkout" experience with shortcode checkout
+* Test the "P24 checkout" experience with blocks checkout
+* Test the "Sofort checkout" experience with shortcode checkout
+* Test the "Bancontact checkout" experience with blocks checkout
+* Test the "iDeal checkout" experience with shortcode checkout
+  [//]: # (no need to test the "Toggle terms when saving payment methods" on blocks checkout)
+* Test the "Toggle terms when saving payment methods" experience with shortcode checkout
+* Test the "Subscription checkout & renewal" experience with shortcode checkout
+* Test the "Subscription checkout & renewal" experience with blocks checkout
+* Test the "Subscription checkout with Link & payment method change" experience with shortcode checkout
+* Test the "Subscription checkout with Link & payment method change" experience with blocks checkout
+* Test the "Manage payment method with regular card" experience
+* Test the "Delete payment method" experience
+* Test the "Manage payment method with 3DSv2 card" experience
+* Test the "Manage payment method with declined 3DSv2 card" experience
+
+## Individual checkout version test scenarios
+The individual scenarios below are each referenced in the section above.
+
+### Regular Checkout
+* Add regular product to cart and go to checkout as a guest.
+* Confirm that card fields are displayed.
+* Fill the form with missing credit card fields, submit form, confirm errors are displayed.
+* Fill the form with card number `4242424242424242`, future expiration date, and any CVC code, submit the form.
+* Confirm order complete page is shown.
+* As a merchant, under _WooCommerce > Orders_, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully.
+
+### Checkout with SCA card
+Follow the steps for regular checkout (above) but use one of the SCA cards: https://stripe.com/docs/testing#regulatory-cards. When placing the order an additional modal should be displayed to confirm card authorisation.
+
+### Checkout failures (with various cards)
 
 **Note:** When testing card failures, make sure you keep the errors under 10 failures in a lapse of 5 minutes. Passing this threshold results in the Card Testing Prevention flag being enabled for your account, which will prevent you from using test cards when testing other flows. This flag can be lifted, but it's simpler to avoid it.
 
@@ -184,6 +217,195 @@ Follow the steps for checkout with a normal card but using the following test ca
 | 4000000000000119 | Error: An error occurred while processing your card. Try again in a little bit. |
 | 4242424242424241 | Your card number is invalid.                                                    |
 
+### Checkout & save payment method
+* As a merchant, go to the _Payments > Settings_ page, and make sure the "Enable payments via saved cards" setting is enabled.
+* Add regular product to cart and go to checkout as a logged in user.
+* Confirm that card fields are displayed.
+* Fill the form with card number `4242424242424242`, future expiration date, and any CVC code.
+* Check the "save payment method" option and checkout.
+* Confirm order complete page is shown.
+* As a merchant, under _WooCommerce > Orders_, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully.
+* Back as a customer, add another item to cart and go to checkout to confirm that the saved payment method is displayed.
+* Confirm you can successfully checkout with that saved payment method.
+
+Repeat the instructions, but use a 3DS test card instead (please ensure to use the 3DS card for the saved payment method as well): `4000002500003155`.
+
+### Pay for Order
+* Add a product and go to the checkout page
+* Pay with a declined card `4000000000000002` - the error should occur which is expected
+* Navigate to _My account -> Orders_ and click _Pay_ button in _Actions_ column for the latest order
+* Select 'Use a new payment method', fill the form but do not fill some of the inputs.
+* Click on 'Pay for Order', check that you see the errors displayed.
+* Fill out the form, check the box 'Save payment information to my account for future purchases.', click on 'Pay for Order', verify the order is placed.
+* Check that the payment method has been saved, for example from _My Account > Payment Methods_.
+* Set the order again to "Pending Payment" and test with a card that requires confirmation (`4000002500003155`).
+* Test without saving the payment method.
+* Unless you're testing "Legacy card" scenario, repeat steps 1-6 but this time, pay with any non-card payment method (e.g. giropay, P24, EPS)
+
+### Toggle terms when saving payment methods
+* As a customer, add a subscription product to the cart and proceed the checkout page.
+* Ensure that the legal mandate is present underneath the payment fields inside on the card page.
+* Ensure the "save payment information to my account for future purchases" checkbox is not shown.
+* Remove any subscription products from the cart and add a regular product.
+* Proceed to the checkout and note that when the save payment checkbox is checked, the legal mandate appears.
+* Confirm that this mandate disappears if the checkbox is unchecked.
+
+<img width="827" alt="Screen Shot 2021-11-11 at 4 08 55 PM" src="https://user-images.githubusercontent.com/6216000/141284690-8b9494a2-5d39-41c4-9c62-4240410c7cb3.png">
+
+### Subscription checkout & renewal
+* Install and enable the Subscriptions plugin.
+* Create a subscription product.
+* Change store currency to Euros
+* Add Giropay payment method from _WooCommerce > Settings > Payments > Payment Methods_
+* Add the subscription product to the cart and continue with checkout.
+* Change the currency to "EUR"
+* Ensure that only "Credit card / debit card" payment method is displayed at checkout
+* Checkout and confirm the subscription was successfully processed in the admin area.
+* Confirm that the subscription was processed successfully from the customer's _My Account > Subscriptions_ area.
+* Check ability to renew now on subscription.
+* Change renewal date to be sooner if desired (min of 1 hour ahead) and confirm subscription automatically renews.
+
+### Subscription checkout with Link & payment method change
+* Install and enable the Subscriptions plugin.
+* Create a subscription product.
+* Enable "Stripe Link" as a payment method
+* Add the subscription product to the cart and continue with checkout.
+* Purchase a subscription (using a different customer account as the test before) with Stripe Link.
+* Go to _My account -> Subscriptions_ and find the subscription you just purchased. Click _View_
+* On the opened details page, click _Change payment_
+* Use a new card payment method and fill the form in with card number `4242424242424242`, future expiration date, and any CVC code.
+* Click Change payment method and confirm that you are successfully redirected back to the subscription's details page
+* Confirm that on the details page, in the _Payment_ row, you see the details of the card you just added
+* Check ability to renew now on subscription.
+* Change renewal date to be sooner if desired (min of 1 hour ahead) and confirm subscription automatically renews.
+
+### Giropay Checkout
+* Change store currency to Euros
+* Add Giropay payment method from WooCommerce > Settings > Payments > Payment Methods
+* Add a regular product to cart
+* Go to checkout, confirm UPE fields are displayed with option to select Giropay.
+* Select Giropay and checkout
+* Approve the transaction from the Stripe test page
+* Confirm order complete page is shown.
+* As a merchant, under WooCommerce > Orders, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully.
+
+### Sofort Checkout
+* Change store currency to Euros
+* Add Sofort payment method from WooCommerce > Settings > Payments > Payment Methods
+* Add a regular product to cart
+* Go to checkout, confirm UPE fields are displayed with option to select Sofort.
+* Select Sofort and a valid country and checkout
+* Approve the transaction from the Stripe test page
+* Confirm order complete page is shown.
+* As a merchant, under WooCommerce > Orders, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully.
+
+### Bancontact checkout
+* If EUR is your default currency, navigate to WooCommerce > Settings > General and change the currency to USD.
+* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
+* Navigate to _Payments > Settings_.
+* Click _Add payment method_, verify Bancontact is in the modal, along with its icon.
+* Select Bancontact, a notice should appear stating that Euros are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
+* Verify Bancontact and its logo are now in the _Payment methods_ area.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, Bancontact should not appear.
+* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, Bancontact should appear.
+* Select Bancontact.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the Bancontact logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to _Payments > Settings_, then click the trash can icon to delete Bancontact. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify Bancontact is no longer in the list of _Payment methods_.
+
+### P24 checkout
+* If Polish zloty is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove PLN as a currency.
+* Navigate to _Payments > Settings_.
+* Click _Add payment method_, verify P24 is in the modal, along with its icon.
+* Select P24, a notice should appear stating that PLN are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
+* Verify PLN and its logo are now in the _Payment methods_ area.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify PLN is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR or PLN, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, P24 should not appear.
+* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, P24 should appear.
+* Switch your currency to PLN, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, P24 should appear.
+* Select P24.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the P24 logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to _Payments > Settings_, then click the trash can icon to delete P24. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify P24 is no longer in the list of _Payment methods_.
+
+### iDeal checkout
+* If EUR is an enabled currency in your store, navigate to _WooCommerce > Settings > Multi-Currency_ and remove EUR as a currency.
+* Navigate to _Payments > Settings_.
+* Click _Add payment method_, verify iDEAL is in the modal, along with its icon.
+* Select iDEAL, a notice should appear stating that EUR are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
+* Verify iDEAL and its logo are now in the _Payment methods_ area.
+* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
+* On the frontend, add an item to your cart, and go to checkout.
+* Verify your currency *is not* EUR, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, iDEAL should not appear.
+* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, iDEAL should appear.
+* Select iDEAL.
+* Complete checkout/place order.
+* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
+* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Find your order and select it.
+* Click _Refund_, and then increase a line item in your order to 1.
+* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the iDEAL logo.
+* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
+* Do the same for the Payment refund.
+* Navigate to _Payments > Settings_, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify iDEAL is no longer in the list of _Payment methods_.
+
+### Manage payment method with regular card
+* As a Shopper navigate to _My account -> Payment methods_ and click _Add payment method_ button.
+* Fill the form in with card number `4242424242424242`, future expiration date, and any CVC code.
+* Click _Add payment method_ button.
+* Observe _Payment method successfully added._ success message.
+* Observe the payment method listed on the payment methods page: ![](![SuZZsx2JMH.png](https://user-images.githubusercontent.com/1527164/188526572-baeffaec-0a9b-45c6-86c8-428f75c97ac2.png))
+* Use the newly saved payment method to purchase a simple product
+
+### Delete payment method
+* After a payment method being added in 'Add new payment method', note the 'Delete' button located on the right side of the payment method entry.
+* Click the 'Delete' button.
+* Observe 'Payment method deleted.' success message.
+* Observe the payment method is not listed anymore: ![](![1ZfoqvNcFF.png](https://user-images.githubusercontent.com/1527164/188526574-88210f9e-7fcb-4fab-a710-de94bcd5b904.png))
+
+### Manage payment method with 3DSv2 card
+* As a Shopper navigate to _My account -> Payment methods_ and click _Add payment method_ button.
+* Fill the form in with card number `4000000000003220`, future expiration date, and any CVC code
+* Click _Add payment method_ button
+* Observe the 3DS authentication pop-up modal appears correctly
+* Fail the authentication and confirm that the user sees the error notice `We are unable to authenticate your payment method. Please choose a different payment method and try again.`
+* Click _Add payment method_ button once more and confirm that the authentication pop-up modal appears as expected
+* Complete the authentication
+* Observe _Payment method successfully added._ success message.
+* Observe the payment method listed on the payment methods page.
+* Use the newly saved payment method to purchase a simple product
+
+### Manage payment method with declined 3DSv2 card
+* Click _Add payment method_ button on the payment methods page
+* Fill the form in with card number `4000000000000002 `, future expiration date, and any CVC code
+* Confirm the error notice `Error: Your card was declined.` is displayed.
+
+
+
 ## Checkout with Payment Request
 
 > Payment Request without the live account can only be tested with Chrome browser and its **Payment Request Button** feature.
@@ -194,21 +416,6 @@ Follow the steps for checkout with a normal card but using the following test ca
 3. Add a real valid credit card to [Chrome Payment settings](chrome://settings/payments). Test card used to work but no longer. See https://github.com/Automattic/woocommerce-payments/issues/4092.
 
 > **Note:** "Payment Request" option ( Apple Pay, Google Pay, etc. ) will be disabled for subscriptions with free trial if the product isn't virtual or downloadable. This is a limitation of checkout flow and not an issue.
-
-## Add credit card using other payment gateways
-
-**Expected outcome:**
-Customers should be able to add credit cards to their account using other payment gateways without errors poping out (in Stripe's context)
-
-Testing Instructions
-- Have WC Payments installed and configured
-- Have some other Credit Card Payment method installed and configured
-- Log in as a customer
-- Go to My account > Payment Methods
-- Click on Add Payment Method
-- Fill the other gateway Credit Card details
-- Try to submit
-- The error "Your card number is incomplete" should not show up
 
 ## Test add a new payment method to an existing subscription
 
@@ -328,406 +535,6 @@ Perform all the steps as for the classic checkout described above (except the no
 <img width="389" alt="image" src="https://user-images.githubusercontent.com/22319444/232053941-d8b5ffdc-7df0-44da-a3bb-44a0280eee12.png">
 
 
-## Test UPE
-All of the following scenarios are to test the new UPE from Stripe. Tests require at least one regular product and one subscription product in the store.
-
-#### Regular Checkout
-* Add regular product to cart and go to checkout as a guest.
-* Confirm that UPE fields are displayed.
-* Attempt submitting with missing credit card fields and confirm errors are displayed.
-* Attempt to submit with invalid credit card fields and confirm errors are displayed.
-* Provide complete and accurate credit card fields and checkout.
-* Confirm order complete page is shown.
-* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
-
-#### Saved Payment Method
-* Add regular item to cart and go to checkout as a logged in user.
-* Confirm that UPE fields are displayed.
-* Provide complete and accurate credit card fields.
-* Check the save payment method option and checkout.
-* Confirm order complete page is shown.
-* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully. (There is a known issue here that customer data is not recorded.)
-* Back as a customer, add another item to cart and go to checkout to confirm that the saved payment method is displayed.
-* Confirm you can successfully checkout with that saved payment method.
-
-#### Pay for Order Flow
-* Create an order from WooCommerce > Orders > New Order. Or change an existing order to 'Pending Payment'
-* Click on 'Customer Payment Page', You should see UPE form.
-* Note: There is a bug here, not related to UPE that always show the form, even when 'Use a new payment method' is not selected.
-* Select 'Use a new payment method', fill the form but do not fill some of the inputs.
-* Click on 'Pay for Order', check that you see the errors displayed.
-* Fill out the form, check the box 'Save payment information to my account for future purchases.', click on 'Pay for Order', verify the order is placed.
-* Check that the payment method has been saved, for example from My Account > Payment Methods.
-* Set the order again to Pending Payment and test with a card that requires confirmation (4000002500003155).
-* Test without saving the payment method.
-
-#### Subscription with UPE
-* Install and enable the Subscriptions plugin.
-* Create a subscription product.
-* Add the subscription product to the cart and continue with checkout.
-* Checkout and confirm the subscription was successfully processed in the admin area.
-* Confirm that the subscription was processed successfully from the customer's My Account > Subscriptions area.
-* Check ability to renew now on subscription.
-* Change renewal date to be sooner if desired (min of 1 hour ahead) and confirm subscription automatically renews.
-
-#### Manage Payment Methods
-* As a logged in user, go to My Account > Manage Payments > Add Payment Method
-* Select WooCommerce Payments, verify UPE iFrame is displayed
-* Enter all the fields, click on Add Payment Method.
-* Check that you are redirected to Manage Payments, there is a notice indicating the Payment Method was added and that you see it on the list.
-* Check that you can checkout using the newly saved payment method.
-* Go back to Manage Payment Methods, check that you can set the payment method as default and delete it.
-
-#### Giropay Checkout
-* Change store currency to Euros
-* Add Giropay payment method from WooCommerce > Settings > Payments > Payment Methods
-* Add a regular product to cart
-* Go to checkout, confirm UPE fields are displayed with option to select Giropay.
-* Select Giropay and checkout
-* Approve the transaction from the Stripe test page
-* Confirm order complete page is shown.
-* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
-
-#### Sofort Checkout
-* Change store currency to Euros
-* Add Sofort payment method from WooCommerce > Settings > Payments > Payment Methods
-* Add a regular product to cart
-* Go to checkout, confirm UPE fields are displayed with option to select Sofort.
-* Select Sofort and a valid country and checkout
-* Approve the transaction from the Stripe test page
-* Confirm order complete page is shown.
-* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
-
-#### Toggle terms when saving payment methods
-
-##### Expected outcome
-In blocks checkout with UPE enabled, the legal mandate is shown
-* When saving payment methods
-* When a subscription product is in cart
-
-Additionally,
-Save payment method checkbox should not show up when a subscription product is in the cart
-
-<img width="827" alt="Screen Shot 2021-11-11 at 4 08 55 PM" src="https://user-images.githubusercontent.com/6216000/141284690-8b9494a2-5d39-41c4-9c62-4240410c7cb3.png">
-
-Testing instructions
-1. Enable the UPE at checkout using the WCPay Dev Tools.
-2. Add the checkout block from [WooCommerce Blocks](https://woocommerce.com/products/woocommerce-gutenberg-products-block) plugin
-3. As a customer, add a subscription product to the cart and proceed to a blocks checkout. Note that the above legal mandate is present underneath the payment fields inside the UPE and the "save payment information to my account for future purchases" checkbox is not shown.
-4. Remove any subscription products from the cart and add a regular product. Proceed to the blocks checkout and note that when the save payment checkbox is checked, the legal mandate appears. Confirm that this mandate disappears if the checkbox is unchecked
-
-#### Checkout with Blocks
-
-##### Expected outcome
-In blocks checkout with UPE enabled, able to checkout
-
-Testing instructions
-1. Enable the UPE at checkout using the WCPay Dev Tools.
-2. Add the checkout block from [WooCommerce Blocks](https://woocommerce.com/products/woocommerce-gutenberg-products-block) plugin
-3. As a customer, add a regular product and a subscription product to the cart and proceed to a blocks checkout.
-4. Provide complete and accurate credit card fields and checkout.
-5. Confirm order complete page is shown.
-6. In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully. Under transactions, confirm that the transaction details are recorded successfully.
-
-## Bancontact UPE method
-
-**Expected outcome**
-Enable ability to add Bancontact UPE method for merchants.
-
-#### Testing instructions
-
-* If EUR is your default currency, navigate to WooCommerce > Settings > General and change the currency to USD.
-* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
-* Navigate to Payments > Settings.
-* Click _Add payment method_, verify Bancontact is in the modal, along with its icon.
-* Select Bancontact, a notice should appear stating that Euros are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
-* Verify Bancontact and its logo are now in the _Payment methods_ area.
-* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
-* On the frontend, add an item to your cart, and go to checkout.
-* Verify your currency *is not* EUR, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, Bancontact should not appear.
-* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, Bancontact should appear.
-* Select Bancontact.
-* Complete checkout/place order.
-* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
-* Once order is received, navigate to WooCommerce > Orders in the admin.
-* Find your order and select it.
-* Click _Refund_, and then increase a line item in your order to 1.
-* Click _Refund via WooCommerce Payments_, verify your refund completed.
-* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the Bancontact logo.
-* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
-* Do the same for the Payment refund.
-* Navigate to Payments > Settings, then click the trash can icon to delete Bancontact. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
-* Verify Bancontact is no longer in the list of _Payment methods_.
-
-## P24 UPE method
-
-#### Expected outcome
-Enable ability to add P24 UPE method for merchants.
-
-#### Testing instructions
-* If Polish zloty is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove PLN as a currency.
-* Navigate to Payments > Settings.
-* Click _Add payment method_, verify P24 is in the modal, along with its icon.
-* Select P24, a notice should appear stating that PLN are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
-* Verify PLN and its logo are now in the _Payment methods_ area.
-* Navigate to WooCommerce > Settings > Multi-Currency and verify PLN is now an enabled currency in your store.
-* On the frontend, add an item to your cart, and go to checkout.
-* Verify your currency *is not* EUR or PLN, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, P24 should not appear.
-* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, P24 should appear.
-* Switch your currency to PLN, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, P24 should appear.
-* Select P24.
-* Complete checkout/place order.
-* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
-* Once order is received, navigate to WooCommerce > Orders in the admin.
-* Find your order and select it.
-* Click _Refund_, and then increase a line item in your order to 1.
-* Click _Refund via WooCommerce Payments_, verify your refund completed.
-* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the P24 logo.
-* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
-* Do the same for the Payment refund.
-* Navigate to Payments > Settings, then click the trash can icon to delete P24. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
-* Verify P24 is no longer in the list of _Payment methods_.
-
-## iDeal UPE method
-
-#### Expected outcome
-Enable ability to add iDeal UPE method for merchants.
-
-#### Testing instructions
-* Under dev tools the boxes for _Enable UPE checkout_ and _Add UPE additional payment methods_ need to be checked.
-* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
-* Navigate to Payments > Settings.
-* Click _Add payment method_, verify iDEAL is in the modal, along with its icon.
-* Select iDEAL, a notice should appear stating that EUR are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
-* Verify iDEAL and its logo are now in the _Payment methods_ area.
-* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
-* On the frontend, add an item to your cart, and go to checkout.
-* Verify your currency *is not* EUR, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, iDEAL should not appear.
-* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, iDEAL should appear.
-* Select iDEAL.
-* Complete checkout/place order.
-* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
-* Once order is received, navigate to WooCommerce > Orders in the admin.
-* Find your order and select it.
-* Click _Refund_, and then increase a line item in your order to 1.
-* Click _Refund via WooCommerce Payments_, verify your refund completed.
-* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the iDEAL logo.
-* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
-* Do the same for the Payment refund.
-* Navigate to Payments > Settings, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
-* Verify iDEAL is no longer in the list of _Payment methods_.
-
-
-## Test new deferred intent UPE
-
-The following scenarios are to test Stripe's new UPE payment flow with deferred server-side payment intent confirmation. Tests require at least one regular product in the store. The checkout experience differs from the regular UPE flow, due to all of the payment methods appearing in separate radio buttons at checkout, as opposed to the nested "Popular payment methods" section.
-
-![Screenshot 2023-05-08 at 2 52 07 PM](https://user-images.githubusercontent.com/1694446/236917822-2a7df2dd-09b6-41da-8b03-b07bba156600.png)
-
-_Split UPE payment methods at checkout_
-
-The new deferred intent UPE can be enabled with the WCPay Dev Tools, by ensuring that the checkbox labelled "Enable Split UPE checkout with deferred intent creation" is selected.
-
-#### New UPE Regular Checkout
-* Enable Split UPE with deferred intent creation using the WCPay Dev Tools.
-* Add regular product to cart and go to checkout as a guest.
-* Confirm that credit card payment method and fields are displayed.
-* Attempt submitting checkout with missing credit card fields and confirm errors are displayed.
-* Attempt to submit with invalid credit card fields and confirm errors are displayed.
-* Provide complete and accurate credit card fields and checkout.
-* Confirm order complete page is shown.
-* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
-
-#### New UPE Saved Payment Method
-* Enable Split UPE with deferred intent creation using the WCPay Dev Tools.
-* Add regular item to cart and go to checkout as a logged in user.
-* Confirm that credit card payment method and fields are displayed.
-* Provide complete and accurate credit card fields.
-* Check the save payment method option and checkout.
-* Confirm order complete page is shown.
-* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully. (There is a known issue here that customer data is not recorded.)
-* Back as a customer, add another item to cart and go to checkout to confirm that the saved payment method is displayed.
-* Confirm you can successfully checkout with that saved payment method.
-
-#### New UPE Giropay Checkout
-* Enable Split UPE with deferred intent creation using the WCPay Dev Tools.
-* Change store currency to Euros
-* Add Giropay payment method from WooCommerce > Settings > Payments > Payment Methods
-* Add a regular product to cart
-* Go to checkout, confirm UPE fields are displayed with option to select Giropay.
-* Select Giropay and checkout
-* Approve the transaction from the Stripe test page
-* Confirm order complete page is shown.
-* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
-
-#### New UPE Sofort Checkout
-* Enable Split UPE with deferred intent creation using the WCPay Dev Tools.
-* Change store currency to Euros
-* Add Sofort payment method from WooCommerce > Settings > Payments > Payment Methods
-* Add a regular product to cart
-* Go to checkout, confirm UPE fields are displayed with option to select Sofort.
-* Select Sofort and a valid country and checkout
-* Approve the transaction from the Stripe test page
-* Confirm order complete page is shown.
-* In the admin area, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
-
-#### New UPE Bancontact method
-* If EUR is your default currency, navigate to WooCommerce > Settings > General and change the currency to USD.
-* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
-* Navigate to Payments > Settings.
-* Click _Add payment method_, verify Bancontact is in the modal, along with its icon.
-* Select Bancontact, a notice should appear stating that Euros are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
-* Verify Bancontact and its logo are now in the _Payment methods_ area.
-* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
-* On the frontend, add an item to your cart, and go to checkout.
-* Verify your currency *is not* EUR, Bancontact should not appear.
-* Switch your currency to EUR, Bancontact payment method should now appear.
-* Select Bancontact.
-* Complete checkout/place order.
-* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
-* Once order is received, navigate to WooCommerce > Orders in the admin.
-* Find your order and select it.
-* Click _Refund_, and then increase a line item in your order to 1.
-* Click _Refund via WooCommerce Payments_, verify your refund completed.
-* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the Bancontact logo.
-* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
-* Do the same for the Payment refund.
-* Navigate to Payments > Settings, then click the trash can icon to delete Bancontact. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
-* Verify Bancontact is no longer in the list of _Payment methods_.
-
-#### New UPE P24 method
-* If Polish zloty is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove PLN as a currency.
-* Navigate to Payments > Settings.
-* Click _Add payment method_, verify P24 is in the modal, along with its icon.
-* Select P24, a notice should appear stating that PLN are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
-* Verify PLN and its logo are now in the _Payment methods_ area.
-* Navigate to WooCommerce > Settings > Multi-Currency and verify PLN is now an enabled currency in your store.
-* On the frontend, add an item to your cart, and go to checkout.
-* Verify your currency *is not* EUR or PLN, P24 should not appear.
-* Switch your currency to EUR, P24 payment method should now appear.
-* Switch your currency to PLN, P24 payment method should still appear.
-* Select P24.
-* Complete checkout/place order.
-* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
-* Once order is received, navigate to WooCommerce > Orders in the admin.
-* Find your order and select it.
-* Click _Refund_, and then increase a line item in your order to 1.
-* Click _Refund via WooCommerce Payments_, verify your refund completed.
-* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the P24 logo.
-* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
-* Do the same for the Payment refund.
-* Navigate to Payments > Settings, then click the trash can icon to delete P24. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
-* Verify P24 is no longer in the list of _Payment methods_.
-
-#### New UPE iDeal method
-* Under dev tools the boxes for _Enable UPE checkout_ and _Add UPE additional payment methods_ need to be checked.
-* If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
-* Navigate to Payments > Settings.
-* Click _Add payment method_, verify iDEAL is in the modal, along with its icon.
-* Select iDEAL, a notice should appear stating that EUR are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
-* Verify iDEAL and its logo are now in the _Payment methods_ area.
-* Navigate to WooCommerce > Settings > Multi-Currency and verify EUR is now an enabled currency in your store.
-* On the frontend, add an item to your cart, and go to checkout.
-* Verify your currency *is not* EUR, iDEAL payment method should not appear.
-* Switch your currency to EUR, iDEAL payment method should now appear.
-* Select iDEAL.
-* Complete checkout/place order.
-* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
-* Once order is received, navigate to WooCommerce > Orders in the admin.
-* Find your order and select it.
-* Click _Refund_, and then increase a line item in your order to 1.
-* Click _Refund via WooCommerce Payments_, verify your refund completed.
-* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the iDEAL logo.
-* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
-* Do the same for the Payment refund.
-* Navigate to Payments > Settings, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
-* Verify iDEAL is no longer in the list of _Payment methods_.
-
-#### New UPE - adding a new payment method
-##### Adding a regular card
-1. As a Shopper navigate to _My account -> Payment methods_ and click _Add payment method_ button.
-2. Fill the form in with card number `4242424242424242`, expiration date in future, and any CVC code.
-3. Click _Add payment method_ button.
-4. Observe _Payment method successfully added._ success message.
-5. Observe the payment method listed on the payment methods page.
-
-##### Adding a 3DSv2 card
-1. Click _Add payment method_ button on the payment methods page
-2. Fill the form in with card number `4000000000003220`, expiration date in future, and any CVC code
-3. Click _Add payment method_ button
-4. Observe the 3DS authentication pop-up modal appears correctly
-5. Fail the authentication and confirm that the user sees the error notice `We are unable to authenticate your payment method. Please choose a different payment method and try again.`
-6. Click _Add payment method_ button once more and confirm that the authentication pop-up modal appears as expected
-5. Complete the authentication
-6. Observe _Payment method successfully added._ success message.
-7. Observe the payment method listed on the payment methods page.
-
-##### Adding a declined 3DSv2 card
-1. Click _Add payment method_ button on the payment methods page
-2. Fill the form in with card number `4000000000000002 `, expiration date in future, and any CVC code
-3. Confirm the error notice `Error: Your card was declined.` is displayed.
-
-#### New UPE - paying for order
-1. Add a product and go to the shortcode checkout page
-2. Pay with a declined `4000000000000002` - the error should occur which is expected
-3. Navigate to _My account -> Orders_ and click _Pay_ button in _Actions_ column for the latest order
-4. Select 'Use a new payment method', fill the form but do not fill some of the inputs.
-5. Click on 'Pay for Order', check that you see the errors displayed.
-6. Fill out the form, check the box 'Save payment information to my account for future purchases.', click on 'Pay for Order', verify the order is placed.
-7. Check that the payment method has been saved, for example from My Account > Payment Methods.
-8. Repeat steps 1-6 but this time, pay with any non-card payment method (e.g. giropay, P24, EPS)
-
-#### New UPE - subscription payment method change
-1. Purchase a subscription
-2. Go to _My account -> Subscriptions_ and find the subscription you just purchased. Click _View_
-3. On the opened details page, click _Change payment_
-4. Use a new card payment method and insert all the details of the default card
-5. Click Change payment method and confirm that you are successfully redirected back to the subscription's details page
-6. Confirm that on the details page, in the _Payment_ row, you see the details of the card you just added
-
-#### New UPE - Checkout with Blocks
-##### Placing order using card
-1. Add a regular product to the cart and proceed to blocks checkout
-2. Purchase the product with the credit card
-3. Confirm order complete page is shown
-4. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully
-5. Under transactions, confirm that the transaction details are recorded successfully
-
-##### Saved cards on checkout
-1. As a logged in shopper, add a regular product to the cart and proceed to blocks checkout
-2. Use credit card, check the save payment method checkbox and place order
-3. Confirm order complete page is shown
-4. Navigate to _My account > Payment methods_ and confirm the saved card appears on the list
-5. Add another product to the cart, proceed to checkout blocks, and place order using the previously saved credit card
-6. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully
-
-##### Placing order using any of the UPE payment methods
-> Note: in step 2, try to use different UPE method per testing round.
-1. Add a regular product to the cart and proceed to blocks checkout
-2. Purchase the product with any UPE payment method of your choice (e.g. giropay, iDEAL, Bancontact)
-3. Complete authentication if needed
-4. Confirm order complete page is shown
-5. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully
-6. Under transactions, confirm that the transaction details are recorded successfully
-
-##### Placing order using 3D Secure card
-1. Add a regular product to the cart and proceed to blocks checkout
-2. Use `4000002760003184` card to place order
-3. Fail the authentication when 3DS pop-up modal appears on the screen
-4. Confirm that the error notice is successfully shown to the user on the checkout page after the transaction failure
-5. Navigate to _WooCommerce > Orders_ and confirm that the latest order has status `Failed`
-6. Go back to the blocks checkout page, use the same `4000002760003184` card but complete the authentication this time
-7. Confirm order complete page is shown
-8. Navigate to _WooCommerce > Orders_ and confirm that the latest order was created successfully
-
 ### Checkout from Product Page
 
 1. Go to product page and select product options (quantity and other params if required by product).
@@ -834,22 +641,6 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 7. Reload the order page, check that refund failure notes added to the order.
 8. Go to **Payments > Transactions** page.
 9. Check transaction with `Refund failure` status is listed.
-
-## Add new payment method
-
-1. As a Shopper navigate to 'My account -> Payment methods' and click 'Add payment method' button.
-2. Observe the following form:![](![lU-pibu08y.png](https://user-images.githubusercontent.com/1527164/188526575-be8579b3-0952-480f-a686-21d54fa86874.png)).
-3. Fill the form in with card number `4242424242424242`, expiration date in future, and any CVC code.
-4. Click 'Add payment method' button.
-5. Observe 'Payment method successfully added.' success message.
-6. Observe the payment method listed: ![](![SuZZsx2JMH.png](https://user-images.githubusercontent.com/1527164/188526572-baeffaec-0a9b-45c6-86c8-428f75c97ac2.png))
-
-## Delete payment method
-
-1. After a payment method being added in 'Add new payment method', note the 'Delete' button located on the right side of the payment method entry.
-2. Click the 'Delete' button.
-3. Observe 'Payment method deleted.' success message.
-4. Observe the payment method is not listed anymore: ![](![1ZfoqvNcFF.png](https://user-images.githubusercontent.com/1527164/188526574-88210f9e-7fcb-4fab-a710-de94bcd5b904.png))
 
 ## View transactions
 
@@ -1163,94 +954,6 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 7. Observe 2 buttons for 'Actions'. Click 'Renew now' button.
 8. Ensure you are landed to the checkout page and can complete the checkout.
 9. Navigate to 'My account -> Subscriptions -> View Subscription' and ensure the subscription is updated and a new order entry is attached under 'Related orders'.
-
-## Blocks: Create a Cart page with the Cart Block
-
-1. As a merchant, navigate to **Pages > Add new**.
-2. Add the Cart block to the page.
-3. Make sure the Cart block is rendered without any errors.
-
-<img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125325969-10d18000-e331-11eb-8647-45c4cb6f6e5d.png">
-
-4. Save the page.
-5. Go to the store page and add a product to your cart.
-6. Go to the newly created Cart page.
-7. Make sure the newly created Cart page is loaded without any errors.
-
-<img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326502-a5d47900-e331-11eb-8ecd-7a24c5891e43.png">
-
-## Blocks: Create a Checkout page with the Checkout Block
-
-1. As a merchant, navigate to **Pages > Add new**.
-2. Add the Checkout block to the page.
-3. Make sure the Checkout block is rendered without any errors.
-
-<img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326039-247ce680-e331-11eb-8c0f-bf03c1d598cf.png">
-
-4. Save the page.
-5. Go to the store page and add a product to your cart.
-6. Go to the newly created Checkout page.
-7. Make sure the newly created Checkout page is loaded without any errors.
-
-<img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326400-889faa80-e331-11eb-85b4-3f0e78268a4b.png">
-
-## Blocks: Checkout with normal credit card
-
-1. Add products to the cart.
-2. Open a test page with 'Checkout' block.
-3. Provide details necessary for the checkout to complete.
-4. Using '4242424242424242' for the card, a future date, and a CVC code, complete checkout.
-5. Ensure you are landed on to order overview page.
-
-## Blocks: Checkout with SCA card
-
-1. Add products to the cart.
-2. Open a test page with 'Checkout' block.
-3. Provide details necessary for the checkout to complete.
-4. Using '4000002760003184' for the card, a future date, and a CVC code, complete checkout.
-5. Ensure the 3D Secure verification dialog has shown and complete the authentication.
-6. Ensure you are landed on to order overview page.
-
-## Blocks: Checkout failures (with various cards)
-
-**Note:** When testing card failures, make sure you keep the errors under 10 failures in a lapse of 5 minutes. Passing this threshold results in the Card Testing Prevention flag being enabled for your account, which will prevent you from using test cards when testing other flows. This flag can be lifted, but it's simpler to avoid it.
-
-1. Add products to the cart.
-2. Open a test page with 'Checkout' block.
-3. Provide details necessary for the checkout to complete.
-4. Using card numbers from 'Checkout failures (with various cards)', a future date, and a CVC code, try to complete the checkout.
-5. Ensure you are getting the 'Something went wrong. Please contact us to get assistance.' error mesage.
-
-## Blocks: Checkout with Payment Request button
-
-1. Set-up Payment Request [as described above](#checkout-with-payment-request).
-2. Add several products to cart and go the page with Cart block.
-3. Adjust cart settings if needed.
-4. Click Pay now button.
-5. Pick saved card from Chrome payment UI.
-6. Order should be completed successfully.
-
-## Blocks: Save card at checkout
-
-1. Add products to the cart.
-2. Open a test page with 'Checkout' block.
-3. Fill in form details and checkout using the non-3DS test card `4242424242424242`. Check the **Save payment information to my account for future purchases** checkbox.
-
-<img width="493" alt="image" src="https://user-images.githubusercontent.com/13835680/125323391-40cb5400-e32e-11eb-9409-9d0cb823c58f.png">
-
-4. Order should be submitted successfully.
-
-Repeat the instructions, but use a 3DS test card instead: `4000002500003155`.
-
-## Blocks: Checkout with saved card
-
-1. Save card information in the store using testing instructions above.
-1. Go to the store page, add a product to the cart and proceed to checkout.
-1. Open a test page with 'Checkout' block.
-1. Select the previously saved non-3DS card from the list and place the order.
-1. Order should be submitted successfully.
-
-Repeat the instructions, but use the saved 3DS test card instead.
 
 ## Multi-currency: Set up
 
