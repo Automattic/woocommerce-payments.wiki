@@ -3,7 +3,10 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ## Reference
 
 ### Shopper
-
+* [Test checkout versions - "Legacy card" tests](#legacy-card-tests)
+* [Test checkout versions - "Legacy UPE" tests](#legacy-upe-tests)
+* [Test checkout versions - "Split UPE" tests](#split-upe-tests)
+* [Test checkout versions - "Deferred Intent UPE" tests](#deferred-intent-upe-tests)
 
 ### Merchant
 * [Open admin area as non-admin](#open-admin-area-as-non-admin)
