@@ -111,7 +111,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ### "Legacy card" tests
 * Ensure you went through the ["Merchant store setup" section](#merchant-store-setup) above
 * Ensure that "Enable UPE checkout (legacy)", "Enable Split UPE checkout", and "Enable Split UPE checkout with deferred intent creation" are unchecked in the WCPay Dev Tools.
-
 * Test the "Regular checkout" experience with shortcode checkout
 * Test the "Regular checkout" experience with blocks checkout
 * Test the "Checkout with SCA card" experience with shortcode checkout
@@ -120,7 +119,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the "Checkout failures (with various cards)" experience with blocks checkout
 * Test the "Checkout & save payment method" experience with shortcode checkout
 * Test the "Checkout & save payment method" experience with blocks checkout
-* Test the "Pay for order" experience with shortcode checkout
 * Test the "Pay for order" experience with blocks checkout
 * Test the "Manage payment method with regular card" experience
 * Test the "Delete payment method" experience
@@ -131,7 +129,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Ensure you went through the ["Merchant store setup" section](#merchant-store-setup) above
 * Enable "Enable UPE checkout (legacy)" using the WCPay Dev Tools.
 * Ensure that "Enable Split UPE checkout" and "Enable Split UPE checkout with deferred intent creation" are unchecked in the WCPay Dev Tools.
-
 * Test the "Regular checkout" experience with shortcode checkout
 * Test the "Regular checkout" experience with blocks checkout
 * Test the "Checkout with SCA card" experience with shortcode checkout
@@ -140,15 +137,14 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the "Checkout failures (with various cards)" experience with blocks checkout
 * Test the "Checkout & save payment method" experience with shortcode checkout
 * Test the "Checkout & save payment method" experience with blocks checkout
-* Test the "Pay for order" experience with shortcode checkout
 * Test the "Pay for order" experience with blocks checkout
 * Test the "Giropay checkout" experience with shortcode checkout
 * Test the "P24 checkout" experience with blocks checkout
 * Test the "Sofort checkout" experience with shortcode checkout
 * Test the "Bancontact checkout" experience with blocks checkout
 * Test the "iDeal checkout" experience with shortcode checkout
-[//]: # (no need to test the "Toggle terms when saving payment methods" on blocks checkout)
 * Test the "Toggle terms when saving payment methods" experience with shortcode checkout
+* Test the "Toggle terms when saving payment methods" experience with blocks checkout
 * Test the "Subscription checkout & renewal" experience with shortcode checkout
 * Test the "Subscription checkout & renewal" experience with blocks checkout
 * Test the "Subscription checkout with Link & payment method change" experience with shortcode checkout
@@ -162,7 +158,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Ensure you went through the ["Merchant store setup" section](#merchant-store-setup) above
 * Enable "Enable Split UPE checkout" using the WCPay Dev Tools.
 * Ensure that "Enable UPE checkout (legacy)" and "Enable Split UPE checkout with deferred intent creation" are unchecked in the WCPay Dev Tools.
-
 * Test the "Regular checkout" experience with shortcode checkout
 * Test the "Regular checkout" experience with blocks checkout
 * Test the "Checkout with SCA card" experience with shortcode checkout
@@ -171,14 +166,42 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the "Checkout failures (with various cards)" experience with blocks checkout
 * Test the "Checkout & save payment method" experience with shortcode checkout
 * Test the "Checkout & save payment method" experience with blocks checkout
-* Test the "Pay for order" experience with shortcode checkout
 * Test the "Pay for order" experience with blocks checkout
 * Test the "Giropay checkout" experience with shortcode checkout
 * Test the "P24 checkout" experience with blocks checkout
 * Test the "Sofort checkout" experience with shortcode checkout
 * Test the "Bancontact checkout" experience with blocks checkout
 * Test the "iDeal checkout" experience with shortcode checkout
-  [//]: # (no need to test the "Toggle terms when saving payment methods" on blocks checkout)
+* Test the "Toggle terms when saving payment methods" experience with shortcode checkout
+* Test the "Toggle terms when saving payment methods" experience with shortcode checkout
+* Test the "Subscription checkout & renewal" experience with shortcode checkout
+* Test the "Subscription checkout & renewal" experience with blocks checkout
+* Test the "Subscription checkout with Link & payment method change" experience with shortcode checkout
+* Test the "Subscription checkout with Link & payment method change" experience with blocks checkout
+* Test the "Manage payment method with regular card" experience
+* Test the "Delete payment method" experience
+* Test the "Manage payment method with 3DSv2 card" experience
+* Test the "Manage payment method with declined 3DSv2 card" experience
+
+### "Deferred Intent UPE" tests
+* Ensure you went through the ["Merchant store setup" section](#merchant-store-setup) above
+* Enable "Enable Split UPE checkout with deferred intent creation" using the WCPay Dev Tools.
+* Ensure that "Enable UPE checkout (legacy)" and "Enable Split UPE checkout" are unchecked in the WCPay Dev Tools.
+* Test the "Regular checkout" experience with shortcode checkout
+* Test the "Regular checkout" experience with blocks checkout
+* Test the "Checkout with SCA card" experience with shortcode checkout
+* Test the "Checkout with SCA card" experience with blocks checkout
+* Test the "Checkout failures (with various cards)" experience with shortcode checkout
+* Test the "Checkout failures (with various cards)" experience with blocks checkout
+* Test the "Checkout & save payment method" experience with shortcode checkout
+* Test the "Checkout & save payment method" experience with blocks checkout
+* Test the "Pay for order" experience with blocks checkout
+* Test the "Giropay checkout" experience with shortcode checkout
+* Test the "P24 checkout" experience with blocks checkout
+* Test the "Sofort checkout" experience with shortcode checkout
+* Test the "Bancontact checkout" experience with blocks checkout
+* Test the "iDeal checkout" experience with shortcode checkout
+* Test the "Toggle terms when saving payment methods" experience with shortcode checkout
 * Test the "Toggle terms when saving payment methods" experience with shortcode checkout
 * Test the "Subscription checkout & renewal" experience with shortcode checkout
 * Test the "Subscription checkout & renewal" experience with blocks checkout
