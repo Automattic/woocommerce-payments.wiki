@@ -18,8 +18,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Full refund](#full-refund)
 * [Partial refund](#partial-refund)
 * [Refund failure](#refund-failure)
-* [Add new payment method](#add-new-payment-method)
-* [Delete payment method](#delete-payment-method)
 * [View transactions](#view-transactions)
 * [Filter transactions](#filter-transactions)
 * [Search transactions](#search-transactions)
