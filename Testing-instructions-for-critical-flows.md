@@ -166,6 +166,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with blocks checkout
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with shortcode checkout
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with blocks checkout
+* Test the "WooPay checkout" experience with shortcode checkout
+* Test the "WooPay checkout" experience with blocks checkout
 * Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
 * Test the ["Giropay checkout"](#giropay-checkout) experience with shortcode checkout
 * Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
@@ -195,6 +197,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with blocks checkout
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with shortcode checkout
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with blocks checkout
+* Test the "WooPay checkout" experience with shortcode checkout
+* Test the "WooPay checkout" experience with blocks checkout
 * Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
 * Test the ["Giropay checkout"](#giropay-checkout) experience with shortcode checkout
 * Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
@@ -399,6 +403,34 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Navigate to _Payments > Settings_, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
 * Verify iDEAL is no longer in the list of _Payment methods_.
 
+### WooPay checkout
+#### Requirements
+- Merchant account must be US-based
+- WooPay must be enabled at checkout (Via _WooCommerce > WooPayments Settings > Express checkouts_)
+  ![2023-08-18 14 10 31](https://github.com/Automattic/woocommerce-payments/assets/273592/c071d9b1-cace-473c-8483-110c0523a361)
+- WooPay must be enabled on the product page (Via _WooCommerce > WooPayments Settings > Express checkouts > WooPay > "Customize"_)
+  ![Screenshot 2023-08-18 at 2 13 48 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/3e33f25f-dfcc-472a-8127-925b0842691a)
+
+#### WooPay testing instructions
+- As a customer, navigate to a product page for a product (any kind of product should work: simple, variable, virtual, subscription)
+- Click "Buy with WooPay" next to the "Add to cart" CTA
+- Enter a new email address into the "sign up" email field, click "Continue"
+  ![Screenshot 2023-08-18 at 2 33 10 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/39fc38f3-a40b-4106-bfc8-3ccc119d2484)
+- Enter a valid phone number, click "verify your account"
+- Enter the OTP code you received on the phone number previously entered
+- Wait to be redirected to the checkout
+- Fill in the details for the shipping address, card details
+- Click "Place order"
+- You should be redirected to the "Order success" page on the merchant's site
+  ![Screenshot 2023-08-18 at 2 26 46 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/884927f0-e7cf-4967-bf62-1c49ff0106a1)
+- Add a new product to the cart
+- Go to the checkout page
+- Enter the email address you previously entered on the "Email" field on checkout
+- You should be prompted to log into WooPay (or be redirected directly to checkout, based on your browser's settings)
+- Once landed on WooPay you should have the payment method/shipping address you used previously
+- Click "Place order"
+- You should be redirected to the "Order success" page on the merchant's site
+
 ### Manage payment method with regular card
 * As a Shopper navigate to _My account -> Payment methods_ and click _Add payment method_ button.
 * Fill the form in with card number `4242424242424242`, future expiration date, and any CVC code.
@@ -481,34 +513,7 @@ First of all you'll need at least two shipping methods for at least one shipping
 * In Shipping Method, chose "Free shipping"
 * Shipping now should costs $0. Total should be $20.
 
-## WooPay
-
-### Expected outcome
-Ability to register a new customer, save payment information, and use it for checkout.
-
-### Requirements
-- Merchant account must be US-based
-- Ensure that on the dev tools, you have either "Enable Split UPE checkout" or "Enable Split UPE checkout with deferred intent creation". "Enable UPE checkout (legacy)" will not work.
-- WooPay must be enabled at checkout (Via WooCommerce > WooPayments Settings > Express checkouts)
-  ![2023-08-18 14 10 31](https://github.com/Automattic/woocommerce-payments/assets/273592/c071d9b1-cace-473c-8483-110c0523a361)
-- WooPay must be enabled on the product page (Via WooCommerce > WooPayments Settings > Express checkouts > WooPay > "Customize")
-  ![Screenshot 2023-08-18 at 2 13 48 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/3e33f25f-dfcc-472a-8127-925b0842691a)
-
-### Testing instructions
-- As a customer, navigate to a product page for a product (any non-subscription product should work: simple, variable, virtual)
-- Click "Buy with WooPay" next to the "Add to cart" CTA
-- Enter a new email address into the "sign up" email field, click "Continue"
-  ![Screenshot 2023-08-18 at 2 33 10 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/39fc38f3-a40b-4106-bfc8-3ccc119d2484)
-- Enter a valid phone number, click "verify your account"
-- Enter the OTP code you received on the phone number previously entered
-- Wait to be redirected to the checkout
-- Fill in the details for the shipping address, card details
-- Click "Place order"
-- You should be redirected to the "Order success" page on the merchant's site
-  ![Screenshot 2023-08-18 at 2 26 46 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/884927f0-e7cf-4967-bf62-1c49ff0106a1)
-
 ## Stripe Link
-
 #### Expected outcome
 Ability to save payment information to Stripe Link and use it for the checkout.
 
