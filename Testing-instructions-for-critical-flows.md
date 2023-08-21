@@ -166,8 +166,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with blocks checkout
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with shortcode checkout
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with blocks checkout
-* Test the "WooPay checkout" experience with shortcode checkout
-* Test the "WooPay checkout" experience with blocks checkout
+* Test the ["WooPay checkout"](#woopay-checkout) experience with shortcode checkout
+* Test the ["WooPay checkout"](#woopay-checkout) experience with blocks checkout
 * Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
 * Test the ["Giropay checkout"](#giropay-checkout) experience with shortcode checkout
 * Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
@@ -197,8 +197,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with blocks checkout
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with shortcode checkout
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with blocks checkout
-* Test the "WooPay checkout" experience with shortcode checkout
-* Test the "WooPay checkout" experience with blocks checkout
+* Test the ["WooPay checkout"](#woopay-checkout) experience with shortcode checkout
+* Test the ["WooPay checkout"](#woopay-checkout) experience with blocks checkout
 * Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
 * Test the ["Giropay checkout"](#giropay-checkout) experience with shortcode checkout
 * Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
