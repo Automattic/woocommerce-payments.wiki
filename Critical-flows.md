@@ -63,7 +63,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper | Payment Methods | Add a new payment method to an existing subscription |  :white_check_mark:   |
 | Shopper | Payment Methods | Shipping cost changes when switching shipping methods |  :white_check_mark:   |
 | Shopper | Checkout | [Saving payment details to Stripe Link and use them for the checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#stripe-link) |  :white_check_mark:   |
-| Shopper | Checkout | [Sign up to to WooPay and checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#woopay) |  :white_check_mark:   |
+| Shopper | Checkout | [Sign up to to WooPay and checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#woopay-checkout) |  :white_check_mark:   |
 | Shopper | Checkout | [[Checkout versions] "Legacy card" tests](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#legacy-card-tests) |  :white_check_mark:   |
 | Shopper | Checkout | [[Checkout versions] "Legacy UPE" tests](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#legacy-upe-tests) |  :white_check_mark:   |
 | Shopper | Checkout | [[Checkout versions] "Split UPE" tests](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#split-upe-tests) |  :white_check_mark:   |
