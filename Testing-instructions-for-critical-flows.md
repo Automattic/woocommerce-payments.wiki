@@ -294,7 +294,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Checkout and confirm the subscription was successfully processed in the admin area.
 * Confirm that the subscription was processed successfully from the customer's _My Account > Subscriptions_ area.
 * Check ability to renew now on subscription.
-* Change renewal date to be sooner if desired (min of 1 hour ahead) and confirm subscription automatically renews.
+* Change renewal date to be sooner if desired (min of 1 hour ahead, see instructions [here](https://woocommerce.com/document/subscriptions/add-or-modify-a-subscription/#section-3)) and confirm subscription automatically renews.
 
 ### Subscription checkout with Link & payment method change
 * Install and enable the Subscriptions plugin.
