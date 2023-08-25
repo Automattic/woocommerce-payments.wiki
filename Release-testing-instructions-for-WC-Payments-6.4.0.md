@@ -1,7 +1,7 @@
 ## Allow users to continue onboarding if exited
 
 **Testing instructions:**
-On a clean site
+On a clean site without an WooPayments account
 - Click on Payments in the sidebar and see the Welcome page.
 - Click on "Finish setup".
 - Connect your store to Jetpack.
