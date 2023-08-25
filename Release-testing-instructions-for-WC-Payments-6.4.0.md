@@ -16,7 +16,7 @@ On a clean site without an WooPayments account
 - Without entering anything, click on "Return to site" and accept when prompted for confirmation.
 - At this time you'll be redirected to the Payments dashboard and your account will appear as "Restricted" with Payments and Deposits as Disabled.
 - Make sure you see a task prompting you to finish your registration.
-![image](https://github.com/Automattic/woocommerce-payments/assets/2612426/7281d1b3-5f25-4da9-9f17-6453ace1f982)
+![image](https://user-images.githubusercontent.com/2612426/263255945-92502880-28ab-49ff-9c28-dc4d23aa2710.png)
 - Click on "Complete registration" and be redirected to the same step that you left in the "Verify your personal details" screen.
 - Complete the process in Stripe.
 - Be redirected to the Payments dashboard. Confirm the task prompting you to finish the registration is not there and your account status is not "Restricted" anymore.
