@@ -185,7 +185,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Manage payment method with declined 3DSv2 card"](#manage-payment-method-with-declined-3dsv2-card) experience
 
 ## Individual checkout version test scenarios
-The individual scenarios below are each referenced in the ["Legacy card" tests](#legacy-card-tests), ["Legacu UPE" tests](#legacy-upe-tests), ["Split UPE" tests](#split-upe-tests), ["Deferred Intent UPE" tests](#deferred-intent-upe-tests) sections above, as well as the smoke tests.
+The individual scenarios below are each referenced in the ["Legacy card" tests](#legacy-card-tests), ["Legacy UPE" tests](#legacy-upe-tests), ["Deferred Intent UPE" tests](#deferred-intent-upe-tests) sections above, as well as the smoke tests.
 
 ### Add credit card using other payment gateways
 Expected outcome: Customers should be able to add credit cards to their account using other payment gateways without errors poping out (in Stripe's context)
