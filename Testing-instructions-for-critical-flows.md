@@ -500,7 +500,7 @@ First of all you'll need at least two shipping methods for at least one shipping
 Ability to save payment information to Stripe Link and use it for the checkout.
 
 #### Testing instructions
-* Navigate to WCPay Dev and check any of the two UPE checkboxes (_Enable UPE checkout (legacy)_ or _Enable Split UPE checkout_).
+* Navigate to WCPay Dev and check any of the _ Enable Split UPE checkout with deferred intent creation_ checkbox, ensure that "Enable UPE checkout (legacy)" and "Enable Split UPE checkout" are unchecked.
 * Navigate to _Payments > Settings_
 * Check the _Link by Stripe_ checkbox in the _Express checkouts_ section
 * If the previous step is not possible and there's a message on the checkbox stating _To enable Link by Stripe, you must first disable WooPay_, then uncheck the WooPay payment method and try to check _Link by Stripe_ again
