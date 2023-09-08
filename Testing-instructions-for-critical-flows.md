@@ -3,7 +3,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ## Reference
 
 ### Shopper
-* [Test checkout versions - "Legacy card" tests](#legacy-card-tests)
+* [Test checkout versions - "Legacy UPE" tests](#legacy-upe-tests)
 * [Test checkout versions - "Deferred Intent UPE" tests](#deferred-intent-upe-tests)
 
 ### Merchant
@@ -106,9 +106,10 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326400-889faa80-e331-11eb-85b4-3f0e78268a4b.png">
 
-### "Legacy card" tests
+### "Legacy UPE" tests
 * Ensure you went through the ["Merchant store setup" section](#merchant-store-setup) above
-* Ensure that "Enable UPE checkout (legacy)", "Enable Split UPE checkout", and "Enable Split UPE checkout with deferred intent creation" are unchecked in the WCPay Dev Tools.
+* Enable "Enable UPE checkout (legacy)" using the WCPay Dev Tools.
+* Ensure that "Enable Split UPE checkout" and "Enable Split UPE checkout with deferred intent creation" are unchecked in the WCPay Dev Tools.
 * Test the ["Regular checkout"](#regular-checkout) experience with shortcode checkout
 * Test the ["Regular checkout"](#regular-checkout) experience with blocks checkout
 * Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with shortcode checkout
@@ -118,6 +119,17 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with shortcode checkout
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with blocks checkout
 * Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
+* Test the ["Giropay checkout"](#giropay-checkout) experience with shortcode checkout
+* Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
+* Test the ["Sofort checkout"](#sofort-checkout) experience with shortcode checkout
+* Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
+* Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
+* Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
+* Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with blocks checkout
+* Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with shortcode checkout
+* Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with blocks checkout
+* Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with shortcode checkout
+* Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with blocks checkout
 * Test the ["Manage payment method with regular card"](#manage-payment-method-with-regular-card) experience
 * Test the ["Delete payment method"](#delete-payment-method) experience
 * Test the ["Manage payment method with 3DSv2 card"](#manage-payment-method-with-3dsv2-card) experience
