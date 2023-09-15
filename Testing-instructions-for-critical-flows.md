@@ -711,10 +711,14 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
     - A dispute is closed
     - Dispute funds have been withdrawn
     - Dispute funds have been reinstated
-- An orders status is changed to:
+- An order's status is changed to:
     - `on-hold` when a dispute is created
     - `completed` when a dispute is closed and the dispute is not a loss
     - `refunded` when a dispute is closed and the dispute is a loss
+- The order refund button should change to:
+    - `disabled` when a dispute is created
+    - `enabled` when a dispute is closed and the dispute is not a loss
+    - Not visible when a dispute is is closed and the dispute is a loss
 - With WooCommerce 7.9+, expect a notice under order details that looks like this:
   <img width="963" alt="image" src="https://github.com/Automattic/woocommerce-payments/assets/3147296/ecd51feb-d085-4aa1-bb55-179673ec8141">
 
