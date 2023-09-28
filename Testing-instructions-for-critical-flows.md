@@ -367,6 +367,26 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Navigate to _Payments > Settings_, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
 * Verify iDEAL is no longer in the list of _Payment methods_.
 
+### Affirm Checkout
+* Add Affirm payment method from WooCommerce > Settings > Payments > Payments accepted on checkout
+* Add a regular product to cart
+* Go to checkout, confirm UPE fields are displayed with option to select Affirm.
+* Select Affirm and checkout
+* Approve the transaction from the Stripe test page
+* Confirm order complete page is shown.
+* As a merchant, under WooCommerce > Orders, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully.
+
+### Afterpay Checkout
+* Add Afterpay payment method from WooCommerce > Settings > Payments > Payments accepted on checkout
+* Add a regular product to cart
+* Go to checkout, confirm UPE fields are displayed with option to select Afterpay.
+* Select Afterpay and checkout
+* Approve the transaction from the Stripe test page
+* Confirm order complete page is shown.
+* As a merchant, under WooCommerce > Orders, confirm that the latest order was created successfully.
+* Under transactions, confirm that the transaction details are recorded successfully.
+
 ### WooPay checkout
 #### Requirements
 - Merchant account must be US-based
