@@ -124,6 +124,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Sofort checkout"](#sofort-checkout) experience with shortcode checkout
 * Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
 * Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
+* Test the ["Affirm checkout"](#affirm-checkout) experience with blocks checkout
+* Test the ["Afterpay checkout"](#afterpay-checkout) experience with shortcode checkout
 * Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
 * Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with blocks checkout
 * Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with shortcode checkout
@@ -155,6 +157,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Sofort checkout"](#sofort-checkout) experience with shortcode checkout
 * Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
 * Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
+* Test the ["Affirm checkout"](#affirm-checkout) experience with shortcode checkout
+* Test the ["Afterpay checkout"](#afterpay-checkout) experience with blocks checkout
 * Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
 * Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
 * Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with shortcode checkout
