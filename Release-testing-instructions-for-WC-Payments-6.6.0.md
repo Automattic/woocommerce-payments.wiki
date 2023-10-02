@@ -9,6 +9,8 @@
 
 ### WooPay First Party Authentication Checkout
 
+**Note: Skip for Oct 3rd testing round**
+
 #### New WooPay User
 1. Update the `wp_options` table to add an option with `option_name` = `_wcpay_feature_woopay_first_party_auth` and `option_value` = `1` (you can use a plugin like [Options View](https://wordpress.org/plugins/options-view/) to do this or edit the DB/use the CLI.
 2. Ensure [WooPay is enabled](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#requirements) on the product and cart page.
