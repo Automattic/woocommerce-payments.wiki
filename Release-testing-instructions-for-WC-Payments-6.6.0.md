@@ -1,4 +1,3 @@
-{Replace with testing instructions}
 ### Deferred intent creation UPE supports SEPA
 
 * Navigate to Payments -> Settings and in the Payment methods cart, choose SEPA to be enabled. Save the settings. 
