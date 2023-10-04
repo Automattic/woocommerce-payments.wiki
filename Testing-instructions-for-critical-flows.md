@@ -372,7 +372,8 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Verify iDEAL is no longer in the list of _Payment methods_.
 
 ### Affirm Checkout
-* Add Affirm payment method from WooCommerce > Settings > Payments > Payments accepted on checkout
+* Add Affirm payment method from WooCommerce > Settings > Payments > Payments accepted on checkout.
+* Reload the page and verify that the checkbox next to Affirm is checked. If it is not checked and the text 'More Information needed' appears, follow the instructions in the [public docs](https://woocommerce.com/document/woopayments/payment-methods/buy-now-pay-later/#contact-support) to provide the missing details.
 * Add regular product(s) to cart until you reach the minimum transaction of 50 USD.
 * Go to checkout, confirm UPE fields are displayed with option to select Affirm.
 * Select Affirm and checkout
@@ -383,6 +384,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 
 ### Afterpay Checkout
 * Add Afterpay payment method from WooCommerce > Settings > Payments > Payments accepted on checkout
+* Reload the page and verify that the checkbox next to Affirm is checked. If it is not checked and the text 'More Information needed' appears, follow the instructions in the [public docs](https://woocommerce.com/document/woopayments/payment-methods/buy-now-pay-later/#contact-support) to provide the missing details.
 * Add a regular product to cart
 * Go to checkout, confirm UPE fields are displayed with option to select Afterpay.
 * Select Afterpay and checkout
