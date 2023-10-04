@@ -373,7 +373,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 
 ### Affirm Checkout
 * Add Affirm payment method from WooCommerce > Settings > Payments > Payments accepted on checkout
-* Add a regular product to cart
+* Add regular product(s) to cart until you reach the minimum transaction of 50 USD.
 * Go to checkout, confirm UPE fields are displayed with option to select Affirm.
 * Select Affirm and checkout
 * Approve the transaction from the Stripe test page
