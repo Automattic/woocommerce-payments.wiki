@@ -404,11 +404,12 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 #### WooPay testing instructions
 - As a customer, navigate to a product page for a product (any kind of product should work: simple, variable, virtual, subscription)
 - Click "Buy with WooPay" next to the "Add to cart" CTA
+- Customer should be redirected to the WooPay checkout page and presented with a login form. Note: If you click the button very quickly after page load you will get the OTP modal to complete the email and OTP steps and then get redirected.
 - Enter a new email address into the "sign up" email field, click "Continue"
-  ![Screenshot 2023-08-18 at 2 33 10 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/39fc38f3-a40b-4106-bfc8-3ccc119d2484)
+![Screenshot 2023-10-05 at 9 13 50 PM](https://github.com/Automattic/woocommerce-payments/assets/68524302/39afa798-b91b-4fae-966e-be50f605e4a1)
 - Enter a valid phone number, click "verify your account"
 - Enter the OTP code you received on the phone number previously entered
-- Wait to be redirected to the checkout
+- The full checkout form should now load
 - Fill in the details for the shipping address, card details
 - Click "Place order"
 - You should be redirected to the "Order success" page on the merchant's site
