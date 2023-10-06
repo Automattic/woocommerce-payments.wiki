@@ -6,6 +6,7 @@
 * Choose SEPA, insert the test `AT611904300234573201` account number
 * Place an order and confirm, that you were successfully redirected to the order received page
 
+---
 
 ### WooPay First Party Authentication Checkout
 
@@ -38,6 +39,7 @@
 7. Click "Place order"
 8. You should be redirected to the "Order success" page on the merchant's site
 
+---
 
 ### Enable transaction dispute details feature for all merchants (PR [#7365](https://github.com/Automattic/woocommerce-payments/pull/7365))
 
