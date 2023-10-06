@@ -6,7 +6,7 @@
 * Choose SEPA, insert the test `AT611904300234573201` account number
 * Place an order and confirm, that you were successfully redirected to the order received page
 
----
+----
 
 ### WooPay First Party Authentication Checkout
 
@@ -39,7 +39,7 @@
 7. Click "Place order"
 8. You should be redirected to the "Order success" page on the merchant's site
 
----
+----
 
 ### Enable transaction dispute details feature for all merchants (PR [#7365](https://github.com/Automattic/woocommerce-payments/pull/7365))
 
@@ -76,7 +76,8 @@
    * `View dispute details` button.
 9. Click `View dispute details` to view the read-only "Challenge dispute" screen.
 
-![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/358caa70-e81f-479c-b6c6-4d1c02da1a12)
+![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/4cab56ca-0229-41b1-8e70-a932ec1f6564)
+
 
 
 
@@ -94,7 +95,8 @@
    * `View dispute details` button.
 9. Click `View dispute details` to view the read-only "Challenge dispute" screen.
 
-![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/836e1e6b-34cd-4192-919b-d176343dab79)
+![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/6ad2418c-6c65-4a22-9943-dc1f7bd45c8a)
+
 
 
 
@@ -112,7 +114,8 @@
    * `Disputed: Lost` status.
    * A message beginning with `This dispute was accepted and lost on {date}`.
 
-![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/e18da91f-d716-40e9-b0d3-79334b5585c1)
+![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/0f0ac0b4-d921-4626-b43f-af3a69165a43)
+
 
 
 
@@ -130,7 +133,8 @@
    * `View submitted evidence` button.
 9. Click `View submitted evidence` to view the read-only "Challenge dispute" screen.
 
-![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/64df4e85-82c1-4614-971a-330dfe506684)
+![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/ecb56cdf-3a73-489b-ae55-45e048eb56ee)
+
 
 
 
@@ -148,7 +152,8 @@
    * Steps to Resolve.
    * A `Submit evidence` and `Issue refund` button.
 
-![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/2bbf36ba-4e51-4aa0-a725-488e80533ee5)
+![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/8a1ce976-f795-461c-94bb-06e8d83f1118)
+
 
 
 
@@ -165,7 +170,8 @@
    * `View submitted evidence` button.
 9. Click `View dispute details` to view the read-only "Challenge dispute" screen.
 
-![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/7755dc01-a4c7-4126-8bf6-56a9178d19d1)
+![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/2666f293-1261-4848-9397-4cf2fc59eaed)
+
 
 
 
@@ -182,7 +188,8 @@
    * `View submitted evidence` button.
 9. Click `View dispute details` to view the read-only "Challenge dispute" screen.
 
-![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/840be9e8-7f89-40bc-aad4-7751dc165277)
+![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/3dd8c00c-788f-473c-916e-26942c3099c5)
+
 
 
 #### Transaction dispute details show when an inquiry order is refunded
@@ -201,7 +208,8 @@
    * A message beginning with `This inquiry was closed on {date}`.
 
 
-![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/42702552-ffd0-425c-95e5-44f2a2f2dbe0)
+![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/2f4c034f-390c-4650-aeec-b05c8a72b7b4)
+
 
 
 
@@ -217,4 +225,4 @@
    * A `Continue with challenge` button.
 9. Click `Continue with challenge` to view the "Challenge dispute" screen.
 
-![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/702fae95-478c-4c63-b364-7ff9cf3cc104)
+![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/f6ce31f7-d514-4dd9-94c2-54ba2b6be149)
