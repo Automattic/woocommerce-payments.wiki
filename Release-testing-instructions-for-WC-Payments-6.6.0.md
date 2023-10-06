@@ -37,3 +37,181 @@
 6. On the WooPay checkout you should have the payment method/shipping address you used previously
 7. Click "Place order"
 8. You should be redirected to the "Order success" page on the merchant's site
+
+
+### Enable transaction dispute details feature for all merchants (PR [#7365](https://github.com/Automattic/woocommerce-payments/pull/7365))
+
+#### Transaction dispute details show when a dispute is awaiting a response
+1. As a shopper, create a disputed order by purchasing a test product using the card `4000000000000259` at checkout.
+2. As a merchant, navigate to Payments -> Disputes and **click** the row for the dispute you just created. You will be taken to the "Transaction Details" screen.
+3. Ensure the "Transaction Details" screen contains the following details similar to the screenshot below:
+   * `Disputed: Needs response` status.
+   * A notice below the transaction details header with the wording: `The cardholder claims this is {reason for dispute}`.
+   * Dispute details including:
+     * Dispute amount.
+     * Disputed on date.
+     * Reason.
+     * Respond by.
+   * Steps to Resolve.
+   * A `Challenge dispute` and `Accept dispute` button.
+
+![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/7714e869-a3ac-4e3a-9492-84bec9ff7a84)
+
+
+
+#### Transaction dispute details show when a dispute is challenged and won
+1. As a shopper, create a disputed order by purchasing a test product using the card `4000000000000259` at checkout.
+2. As a merchant, navigate to Payments -> Disputes and **click** the row for the dispute you just created. You will be taken to the "Transaction Details" screen.
+3. Click the `Challenge dispute` button. You will be taken to the "Challenge dispute" screen
+4. Select any product type.
+5. Add `winning_evidence` to the `Additional details` field.
+6. Click `Submit evidence` and OK the browser dialog box
+7. Navigate to Payments -> Disputes and **click** the row for the dispute you just challenged (you may have to change the table filters), now with the status `Won`. You will be taken to the "Transaction Details" screen. 
+8. Ensure the "Transaction Details" screen contains the following details similar to the screenshot below:
+   * `Disputed: Won` status.
+   * A message beginning with `Good news! You won this dispute on {date}`.
+   * `View dispute details` button.
+9. Click `View dispute details` to view the read-only "Challenge dispute" screen.
+
+![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/358caa70-e81f-479c-b6c6-4d1c02da1a12)
+
+
+
+#### Transaction dispute details show when a dispute is challenged and lost
+1. As a shopper, create a disputed order by purchasing a test product using the card `4000000000000259` at checkout.
+2. As a merchant, navigate to Payments -> Disputes and **click** the row for the dispute you just created. You will be taken to the "Transaction Details" screen.
+3. Click the `Challenge dispute` button. You will be taken to the "Challenge dispute" screen
+4. Select any product type.
+5. Add `losing_evidence` to the `Additional details` field.
+6. Click `Submit evidence` and OK the browser dialog box
+7. Navigate to Payments -> Disputes and **click** the row for the dispute you just challenged (you may have to change the table filters), now with the status `Lost`. You will be taken to the "Transaction Details" screen. 
+8. Ensure the "Transaction Details" screen contains the following details similar to the screenshot below:
+   * `Disputed: Lost` status.
+   * A message beginning with `This dispute was lost on {date}`.
+   * `View dispute details` button.
+9. Click `View dispute details` to view the read-only "Challenge dispute" screen.
+
+![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/836e1e6b-34cd-4192-919b-d176343dab79)
+
+
+
+
+#### Transaction dispute details show when a dispute is accepted
+1. As a shopper, create a disputed order by purchasing a test product using the card `4000000000000259` at checkout.
+2. As a merchant, navigate to Payments -> Disputes and **click** the row for the dispute you just created. You will be taken to the "Transaction Details" screen.
+3. Click the `Accept dispute` button.
+4. Ensure the “Accept the dispute?” modal includes:
+   * A message with a correctly-rendered dispute fee (e.g. `$15 USD`).
+   * A `Cancel` button.
+   * An `Accept` button.
+5. Click `Accept` and wait a few moments.
+6. Ensure the "Transaction Details" screen is refreshed with the following details similar to the screenshot below:
+   * `Disputed: Lost` status.
+   * A message beginning with `This dispute was accepted and lost on {date}`.
+
+![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/e18da91f-d716-40e9-b0d3-79334b5585c1)
+
+
+
+#### Transaction dispute details show when a dispute is under review
+1. As a shopper, create a disputed order by purchasing a test product using the card `4000000000000259` at checkout.
+2. As a merchant, navigate to Payments -> Disputes and **click** the row for the dispute you just created. You will be taken to the "Transaction Details" screen.
+3. Click the `Challenge dispute` button. You will be taken to the "Challenge dispute" screen.
+4. Select any product type.
+5. Don’t add any other details.
+6. Click `Submit evidence` and OK the browser dialog box
+7. Navigate to Payments -> Disputes and **click** the row for the dispute you just challenged (you may have to change the table filters), now with the status `Under review`. You will be taken to the "Transaction Details" screen. 
+8. Ensure the "Transaction Details" screen contains the following details similar to the screenshot below:
+   * `Disputed: Under review` status.
+   * A message beginning with `You submitted evidence for this dispute on {date}`.
+   * `View submitted evidence` button.
+9. Click `View submitted evidence` to view the read-only "Challenge dispute" screen.
+
+![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/64df4e85-82c1-4614-971a-330dfe506684)
+
+
+
+#### Transaction dispute details show when an inquiry awaiting a response
+1. As a shopper, create a disputed order by purchasing a test product using the card `4000000000001976` at checkout.
+2. As a merchant, navigate to Payments -> Disputes and **click** the row for the dispute you just created. You will be taken to the "Transaction Details" screen.
+3. Ensure the "Transaction Details" screen contains the following details similar to the screenshot below:
+   * `Inquiry: Needs response` status.
+   * A notice below the transaction details header with the wording: `The cardholder claims this is {reason for dispute}`.
+   * Dispute details including:
+     * Dispute amount.
+     * Disputed on date.
+     * Reason.
+     * Respond by.
+   * Steps to Resolve.
+   * A `Submit evidence` and `Issue refund` button.
+
+![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/2bbf36ba-4e51-4aa0-a725-488e80533ee5)
+
+
+
+#### Transaction dispute details show when an inquiry is closed
+1. As a shopper, create a disputed order by purchasing a test product using the card `4000000000001976` at checkout.
+2. As a merchant, navigate to Payments -> Disputes and **click** the row for the dispute you just created. You will be taken to the "Transaction Details" screen.
+3. Click the `Submit evidence` button. You will be taken to the "Challenge dispute" screen.
+4. Add `winning_evidence` to the `Additional details` field.
+5. Click `Submit evidence` and OK the browser dialog box.
+6. Navigate to Payments -> Disputes and **click** the row for the dispute you just challenged, now with the status `Inquiry: Closed`. You will be taken to the "Transaction Details" screen. 
+7. Ensure the "Transaction Details" screen contains the following details similar to the screenshot below:
+   * `Inquiry: Closed` status.
+   * A message beginning with `This inquiry was closed on {date}`.
+   * `View submitted evidence` button.
+9. Click `View dispute details` to view the read-only "Challenge dispute" screen.
+
+![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/7755dc01-a4c7-4126-8bf6-56a9178d19d1)
+
+
+
+#### Transaction dispute details show when an inquiry is under review
+1. As a shopper, create a disputed order by purchasing a test product using the card `4000000000001976` at checkout.
+2. As a merchant, navigate to Payments -> Disputes and **click** the row for the dispute you just created. You will be taken to the "Transaction Details" screen.
+3. Click the `Submit evidence` button. You will be taken to the "Challenge dispute" screen.
+4. Don’t add any other details.
+5. Click `Submit evidence` and OK the browser dialog box.
+6. Navigate to Payments -> Disputes and **click** the row for the dispute you just challenged (you may have to change the table filters), now with the status `Inquiry: Under review`. You will be taken to the "Transaction Details" screen. 
+7. Ensure the "Transaction Details" screen contains the following details similar to the screenshot below:
+   * `Inquiry: under review` status.
+   * A message beginning with `You submitted evidence for this inquiry on {date}`.
+   * `View submitted evidence` button.
+9. Click `View dispute details` to view the read-only "Challenge dispute" screen.
+
+![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/840be9e8-7f89-40bc-aad4-7751dc165277)
+
+
+#### Transaction dispute details show when an inquiry order is refunded
+1. As a shopper, create a disputed order by purchasing a test product using the card `4000000000001976` at checkout.
+2. As a merchant, navigate to Payments -> Disputes and **click** the row for the dispute you just created. You will be taken to the "Transaction Details" screen.
+3. Click `Issue refund` .
+4. Ensure the “Issue a refund?” modal includes:
+   * A message explaining the process of issuing a refund.
+   * A `Cancel` button.
+   * A `View order to issue refund` button.
+5. Click `View order to issue refund` to be taken to the "Edit order" screen.
+6. Click `Refund`, include the purchase price and shipping price in the refund, and click the `Refund {amount} via WooPayments` button. OK the browser dialog.
+7. Navigate to Payments -> Disputes and **click** the row for the dispute you just refunded, now with the status `Inquiry: Closed`. You will be taken to the "Transaction Details" screen. 
+8. Ensure the "Transaction Details" screen contains the following details similar to the screenshot below:
+   * `Inquiry: Closed` status.
+   * A message beginning with `This inquiry was closed on {date}`.
+
+
+![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/42702552-ffd0-425c-95e5-44f2a2f2dbe0)
+
+
+
+#### Transaction dispute details show when a draft dispute challenge exists
+1. As a shopper, create a disputed order by purchasing a test product using the card `4000000000000259` at checkout.
+2. As a merchant, navigate to Payments -> Disputes and **click** the row for the dispute you just created. You will be taken to the "Transaction Details" screen.
+3. Click the `Challenge dispute` button. You will be taken to the "Challenge dispute" screen
+4. Select any product type.
+5. Click the `Save for later` button.
+6. Navigate to Payments -> Disputes and **click** the row for the dispute you just challenged (you may have to change the table filters). You will be taken to the "Transaction Details" screen. 
+7. Ensure the "Transaction Details" screen contains the following details similar to the screenshot below:
+   * A notice with a message starting with: `You initiated a challenge to this dispute`.
+   * A `Continue with challenge` button.
+9. Click `Continue with challenge` to view the "Challenge dispute" screen.
+
+![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/702fae95-478c-4c63-b364-7ff9cf3cc104)
