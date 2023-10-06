@@ -55,7 +55,8 @@
    * Steps to Resolve.
    * A `Challenge dispute` and `Accept dispute` button.
 
-![Image](https://github.com/orgs/Automattic/projects/578/assets/3147296/7714e869-a3ac-4e3a-9492-84bec9ff7a84)
+![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/fa0da948-f376-4e9c-aa8b-aeaf82228039)
+
 
 
 
