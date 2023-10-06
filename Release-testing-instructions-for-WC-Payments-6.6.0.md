@@ -183,7 +183,7 @@
 5. Click `Submit evidence` and OK the browser dialog box.
 6. Navigate to Payments -> Disputes and **click** the row for the dispute you just challenged (you may have to change the table filters), now with the status `Inquiry: Under review`. You will be taken to the "Transaction Details" screen. 
 7. Ensure the "Transaction Details" screen contains the following details similar to the screenshot below:
-   * `Inquiry: under review` status.
+   * `Inquiry: Under review` status.
    * A message beginning with `You submitted evidence for this inquiry on {date}`.
    * `View submitted evidence` button.
 9. Click `View dispute details` to view the read-only "Challenge dispute" screen.
