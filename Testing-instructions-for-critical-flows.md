@@ -726,8 +726,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 1. As a Shopper make a test purchase using card '4000000000002685'.
 2. After the order is completed, at merchant's email should arrive an email with the title 'You have a disputed payment for ... (ch_...)'.
 3. Ensure the email properly states the order total in 'The disputed charge is for ... USD. This amount, plus a $15.00 USD ...'.
-4. Ensure the 'View and respond' link from the email is properly opening.
-5. Ensure the links (Order and Transaction ID) on the dispute overview page are opening.
+4. Ensure the 'View and respond' link from the email is properly opening to the transaction details page showing the dispute details.
 
 ## Add order notes and update order status when disputes are created or closed
 
@@ -754,7 +753,7 @@ Testing Instructions
 * Purchase a product using a [dispute-specific test card](https://stripe.com/docs/testing#disputes)
 * Navigate to the order page as admin (WooCommerce > Orders)
 * Ensure the order has been set to `on-hold` and there is an order note indicating a dispute was created and that links to the correct dispute page
-* Using the dispute link in the order note, navigate to the dispute page and make sure everything looks good
+* Using the dispute link in the order note, navigate to the transaction detail page and make sure dispute details are listed
 * Accept the dispute
 * Navigate back to the order page as admin
 * Ensure there is a new order note indicating the dispute was closed and the order has an appropriate status
