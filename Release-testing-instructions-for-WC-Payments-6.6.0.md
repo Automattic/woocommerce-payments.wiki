@@ -223,3 +223,29 @@
 9. Click `Continue with challenge` to view the "Challenge dispute" screen.
 
 ![image](https://github.com/Automattic/woocommerce-payments/assets/3147296/f6ce31f7-d514-4dd9-94c2-54ba2b6be149)
+
+
+### Requesting JCB capability
+
+#### Successfully request a JCB capability
+* Onboard a Japanese account.
+* Navigate to Payments -> Settings and scroll down to the Payment Methods section.
+* Ensure a notice for requesting the JCB capability is display on top of Payment Methods.
+* Click the Enable JCB button and verify the notice disappears along with a success message on bottom left.
+* Refresh the page and navigate to Payment Methods.
+* Verify the capability is requested and the notice text is changed.
+
+![image](https://github.com/Automattic/woocommerce-payments/assets/8667118/72538408-921d-4856-932a-414e36e0f101)
+
+#### Dismiss the JCB capability request notice
+* Onboard a Japanese account.
+* Navigate to Payments -> Settings and scroll down to the Payment Methods section.
+* Ensure a notice for requesting the JCB capability is display on top of Payment Methods.
+* Click the dismiss icon on the top right corner.
+* Verify a modal is displayed warning you the notice won't be shown again.
+* Click Yes button.
+* Verify the notice is hidden.
+* Refresh the page and verify the notice is not displayed anymore.
+
+![image](https://github.com/Automattic/woocommerce-payments/assets/8667118/3b7699cf-193f-42fc-b2f8-d8f659df67b3)
+
