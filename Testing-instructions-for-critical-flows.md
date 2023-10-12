@@ -3,8 +3,37 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ## Reference
 
 ### Shopper
-* [Test checkout versions - "Legacy UPE" tests](#legacy-upe-tests)
-* [Test checkout versions - "Deferred Intent UPE" tests](#deferred-intent-upe-tests)
+* Ensure you went through the ["Merchant store setup" section](#merchant-store-setup)
+* Enable "Enable Split UPE checkout with deferred intent creation" using the WCPay Dev Tools.
+* Ensure that "Enable UPE checkout (legacy)" and "Enable Split UPE checkout" are unchecked in the WCPay Dev Tools.
+* Test the ["Regular checkout"](#regular-checkout) experience with shortcode checkout
+* Test the ["Regular checkout"](#regular-checkout) experience with blocks checkout
+* Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with shortcode checkout
+* Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with blocks checkout
+* Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with shortcode checkout
+* Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with blocks checkout
+* Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with shortcode checkout
+* Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with blocks checkout
+* Test the ["WooPay checkout"](#woopay-checkout) experience with shortcode checkout
+* Test the ["WooPay checkout"](#woopay-checkout) experience with blocks checkout
+* Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
+* Test the ["Giropay checkout"](#giropay-checkout) experience with shortcode checkout
+* Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
+* Test the ["Sofort checkout"](#sofort-checkout) experience with shortcode checkout
+* Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
+* Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
+* Test the ["Affirm checkout"](#affirm-checkout) experience with shortcode checkout
+* Test the ["Afterpay checkout"](#afterpay-checkout) experience with blocks checkout
+* Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
+* Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
+* Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with shortcode checkout
+* Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with blocks checkout
+* Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with shortcode checkout
+* Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with blocks checkout
+* Test the ["Manage payment method with regular card"](#manage-payment-method-with-regular-card) experience
+* Test the ["Delete payment method"](#delete-payment-method) experience
+* Test the ["Manage payment method with 3DSv2 card"](#manage-payment-method-with-3dsv2-card) experience
+* Test the ["Manage payment method with declined 3DSv2 card"](#manage-payment-method-with-declined-3dsv2-card) experience
 
 ### Merchant
 * [Open admin area as non-admin](#open-admin-area-as-non-admin)
@@ -106,72 +135,9 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326400-889faa80-e331-11eb-85b4-3f0e78268a4b.png">
 
-### "Legacy UPE" tests
-* Ensure you went through the ["Merchant store setup" section](#merchant-store-setup) above
-* Enable "Enable UPE checkout (legacy)" using the WCPay Dev Tools.
-* Ensure that "Enable Split UPE checkout" and "Enable Split UPE checkout with deferred intent creation" are unchecked in the WCPay Dev Tools.
-* Test the ["Regular checkout"](#regular-checkout) experience with shortcode checkout
-* Test the ["Regular checkout"](#regular-checkout) experience with blocks checkout
-* Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with shortcode checkout
-* Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with blocks checkout
-* Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with shortcode checkout
-* Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with blocks checkout
-* Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with shortcode checkout
-* Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with blocks checkout
-* Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
-* Test the ["Giropay checkout"](#giropay-checkout) experience with shortcode checkout
-* Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
-* Test the ["Sofort checkout"](#sofort-checkout) experience with shortcode checkout
-* Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
-* Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
-* Test the ["Affirm checkout"](#affirm-checkout) experience with blocks checkout
-* Test the ["Afterpay checkout"](#afterpay-checkout) experience with shortcode checkout
-* Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
-* Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with blocks checkout
-* Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with shortcode checkout
-* Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with blocks checkout
-* Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with shortcode checkout
-* Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with blocks checkout
-* Test the ["Manage payment method with regular card"](#manage-payment-method-with-regular-card) experience
-* Test the ["Delete payment method"](#delete-payment-method) experience
-* Test the ["Manage payment method with 3DSv2 card"](#manage-payment-method-with-3dsv2-card) experience
-* Test the ["Manage payment method with declined 3DSv2 card"](#manage-payment-method-with-declined-3dsv2-card) experience
-
-### "Deferred Intent UPE" tests
-* Ensure you went through the ["Merchant store setup" section](#merchant-store-setup) above
-* Enable "Enable Split UPE checkout with deferred intent creation" using the WCPay Dev Tools.
-* Ensure that "Enable UPE checkout (legacy)" and "Enable Split UPE checkout" are unchecked in the WCPay Dev Tools.
-* Test the ["Regular checkout"](#regular-checkout) experience with shortcode checkout
-* Test the ["Regular checkout"](#regular-checkout) experience with blocks checkout
-* Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with shortcode checkout
-* Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with blocks checkout
-* Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with shortcode checkout
-* Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with blocks checkout
-* Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with shortcode checkout
-* Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with blocks checkout
-* Test the ["WooPay checkout"](#woopay-checkout) experience with shortcode checkout
-* Test the ["WooPay checkout"](#woopay-checkout) experience with blocks checkout
-* Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
-* Test the ["Giropay checkout"](#giropay-checkout) experience with shortcode checkout
-* Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
-* Test the ["Sofort checkout"](#sofort-checkout) experience with shortcode checkout
-* Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
-* Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
-* Test the ["Affirm checkout"](#affirm-checkout) experience with shortcode checkout
-* Test the ["Afterpay checkout"](#afterpay-checkout) experience with blocks checkout
-* Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
-* Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
-* Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with shortcode checkout
-* Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with blocks checkout
-* Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with shortcode checkout
-* Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with blocks checkout
-* Test the ["Manage payment method with regular card"](#manage-payment-method-with-regular-card) experience
-* Test the ["Delete payment method"](#delete-payment-method) experience
-* Test the ["Manage payment method with 3DSv2 card"](#manage-payment-method-with-3dsv2-card) experience
-* Test the ["Manage payment method with declined 3DSv2 card"](#manage-payment-method-with-declined-3dsv2-card) experience
 
 ## Individual checkout version test scenarios
-The individual scenarios below are each referenced in the ["Legacy UPE" tests](#legacy-upe-tests), ["Deferred Intent UPE" tests](#deferred-intent-upe-tests) sections above, as well as the smoke tests.
+The individual scenarios below are each referenced in the ["Shopper" tests](#shopper) section above, as well as the smoke tests.
 
 ### Add credit card using other payment gateways
 Expected outcome: Customers should be able to add credit cards to their account using other payment gateways without errors poping out (in Stripe's context)
@@ -239,7 +205,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Check that the payment method has been saved, for example from _My Account > Payment Methods_.
 * Set the order again to "Pending Payment" and test with a card that requires confirmation (`4000002500003155`).
 * Test without saving the payment method.
-* Unless you're testing "Legacy card" scenario, repeat steps 1-6 but this time, pay with any non-card payment method (e.g. giropay, P24, EPS)
+* Repeat steps 1-6 but this time, pay with any non-card payment method (e.g. giropay, P24, EPS)
 
 ### Toggle terms when saving payment methods
 * As a customer, add a subscription product to the cart and proceed the checkout page.
@@ -509,7 +475,6 @@ First of all you'll need at least two shipping methods for at least one shipping
 Ability to save payment information to Stripe Link and use it for the checkout.
 
 #### Testing instructions
-* Navigate to WCPay Dev and check any of the _ Enable Split UPE checkout with deferred intent creation_ checkbox, ensure that "Enable UPE checkout (legacy)" and "Enable Split UPE checkout" are unchecked.
 * Navigate to _Payments > Settings_
 * Check the _Link by Stripe_ checkbox in the _Express checkouts_ section
 * If the previous step is not possible and there's a message on the checkbox stating _To enable Link by Stripe, you must first disable WooPay_, then uncheck the WooPay payment method and try to check _Link by Stripe_ again
