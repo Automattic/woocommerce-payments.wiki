@@ -64,5 +64,4 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper | Payment Methods | Shipping cost changes when switching shipping methods |  :white_check_mark:   |
 | Shopper | Checkout | [Saving payment details to Stripe Link and use them for the checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#stripe-link) |  :white_check_mark:   |
 | Shopper | Checkout | [Sign up to to WooPay and checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#woopay-checkout) |  :white_check_mark:   |
-| Shopper | Checkout | [[Checkout versions] "Legacy UPE" tests](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#legacy-upe-tests) |  :white_check_mark:   |
-| Shopper | Checkout | [[Checkout versions] "Deferred Intent UPE" tests](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#deferred-intent-upe-tests) |  :white_check_mark:   |
+| Shopper | Checkout | [Shopper tests](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#shopper) |  :white_check_mark:   |
