@@ -758,8 +758,7 @@ Testing Instructions
 
 ## Transaction / Dispute / Deposit details for large dataset
 
-We prepared one JN site with a "large" dataset: https://accused-hoopoe.jurassic.ninja/wp-admin/.
-Please refer to the Call for testing post for credentials, or ask the release lead in case it's missing.
+Please refer to the "Call for testing" post for the test site and its credentials, or ask the release lead if it's missing.
 
 1. Upload the version under test that was provided in the Call for testing
 2. Purchase a product using a test card for disputes (https://stripe.com/docs/testing#disputes)
