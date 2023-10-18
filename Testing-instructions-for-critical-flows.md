@@ -41,6 +41,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Onboard via WooCommerce Task List](#onboard-via-woocommerce-task-list)
 * [Manual plugin installation and setup](#manual-plugin-installation)
 * [Plugin update (via plugins page)](#plugin-update-via-plugins-page)
+* [Progressive Onboard via Payments Connect](#progressive-onboard-via-payments-connect)
 * [Manual capture](#manual-capture)
 * [Full refund](#full-refund)
 * [Partial refund](#partial-refund)
@@ -578,7 +579,45 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 3. After KYC flow completion you should be redirected back to the setup payment methods task screen.
 4. Go to **Payments > Settings** page to confirm the account is created and its status displayed.
 
-![](![68VvG7tIAP.png](https://user-images.githubusercontent.com/1527164/188526580-060f881d-4a0b-485e-bfb4-d86bacee6a10.png))
+## Progressive Onboard via Payments Connect
+
+_Note: this flow downloads and installs the latest plugin version from WordPress.org._
+
+1. Create a new site and finish the setup wizard using a United States address as a store address and selecting WooPayments on **Business Details** step.
+2. Ensure that `Enable the WCPay dev mode` is checked in the WCPay Dev Tools settings.
+3. Ensure that `Enable Progressive Onboarding` is checked in WCPay Dev Tools settings.
+
+![WCPay Dev Tools settings page](https://github.com/Automattic/woocommerce-payments/assets/8830539/840f3b36-e25a-4c6a-874b-2e7774219b20)
+
+4. Click on the **Payments** menu item to go to the **Payments Connect** page.
+5. Click on the **Finish setup** button and you should be redirected to the Progressive Onboarding wizard.
+
+![The Payments Connect page](https://github.com/Automattic/woocommerce-payments/assets/8830539/356bf903-49dc-43ec-b0bf-8ed2ed991234)
+
+6. Make sure you see a notice that "Dev mode is enabled, only test accounts will be created."
+
+![Progressive Onboarding Wizard - start](https://github.com/Automattic/woocommerce-payments/assets/8830539/ba72c0d8-d53e-42b7-a39b-e6d1809b8160)
+
+7. Make sure that the first radio option **I’d like to set up payments on my own store** is selected and click on **Continue**.
+8. You should now see the second step asking for personal details like first and last name, email, and phone number. Fill in all the fields and click on **Continue**.
+
+![Progressive Onboarding Wizard - personal details](https://github.com/Automattic/woocommerce-payments/assets/8830539/733999cf-7800-4349-9e66-741359e99d8f)
+
+9. You should now see the third step asking for business details like business's legal name, website, country, etc. Some fields might be prefilled. Fill in all the fields and make sure that for the business legal structure field (labeled **What type of legal entity is your business?**) you choose the **Individual** select option. Click on **Continue**.
+
+![Progressive Onboarding Wizard - business details](https://github.com/Automattic/woocommerce-payments/assets/8830539/f33bd8a9-4f23-4143-a0b6-fcb76c414b89)
+
+10. You should now see the final step of the wizard asking for an estimated annual Ecommerce revenue and timeline for taking your store live. Choose the **Less than 250k** option for the select field labeled with **What is your estimated annual Ecommerce revenue (USD)?**, and **Within 1 month** for the select field labeled with **What is the estimated timeline for taking your store live?**. Click on **Continue**.
+
+![Progressive Onboarding Wizard - final step](https://github.com/Automattic/woocommerce-payments/assets/8830539/b9fef30a-7d31-414b-81b0-32b658212f3e)
+
+11. You should see a loading step and then be redirected to the Stripe KYC.
+12. In the Stripe KYC, the legal personal name and email address should be already filled with what you provided in the WooPayments wizard.
+13. Click on **Continue** and you will be taken _directly_ to the last step of the Stripe KYC with an **Agree and submit** button. You _should not be required_ to provide bank account details or other documents.
+14. Click on the **Agree and submit** button and you will be redirected to the **Payments > Overview** page (with the menu 'Payments' active).
+15. Go to the **Account details** page section and make sure that **Payments** are **enabled**.
+
+![Progressive Onboarding account - payments enabled](https://github.com/Automattic/woocommerce-payments/assets/8830539/dd8467bb-9917-4d87-96ef-b5239df8903e)
 
 ## Manual plugin installation and setup
 
