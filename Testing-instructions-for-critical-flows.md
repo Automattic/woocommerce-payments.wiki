@@ -19,7 +19,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
 * Test the ["Giropay checkout"](#giropay-checkout) experience with shortcode checkout
 * Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
-* Test the ["Sofort checkout"](#sofort-checkout) experience with shortcode checkout
 * Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
 * Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
 * Test the ["Affirm checkout"](#affirm-checkout) experience with shortcode checkout
@@ -256,16 +255,6 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * As a merchant, under WooCommerce > Orders, confirm that the latest order was created successfully.
 * Under transactions, confirm that the transaction details are recorded successfully.
 
-### Sofort Checkout
-* Change store currency to Euros
-* Add Sofort payment method from WooCommerce > Settings > Payments > Payment Methods
-* Add a regular product to cart
-* Go to checkout, confirm UPE fields are displayed with option to select Sofort.
-* Select Sofort and a valid country and checkout
-* Approve the transaction from the Stripe test page
-* Confirm order complete page is shown.
-* As a merchant, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
 
 ### Bancontact checkout
 * If EUR is your default currency, navigate to WooCommerce > Settings > General and change the currency to USD.
