@@ -4,3 +4,13 @@
 - Go to **WooCommerce → Home** and find **Set up WooPayments** task, it should be marked as complete.
 - Click on it and wait a little bit.
 - Should redirect to the payments overview page.
+
+### UGX Currency Checkout flows
+Test with two scenarios
+- Setup a store with UGX currency and valid prices in UGX
+- Setup multi-currency with UGX
+In both the scenarios, test the following flows
+- Shopper is able to checkout with UGX and correct amounts are charged both normal products and Subscriptions
+- Validate the amount on Stripe vs WCPay
+- Validate that the correct amount is charged and  displayed on Order Edit, Transactions, Transactions Export and other Merchant screens 
+- Test further post order processes such as Disputes, Refunds etc. and validate the amounts and formatting.
