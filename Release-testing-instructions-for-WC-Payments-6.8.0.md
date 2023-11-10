@@ -13,4 +13,4 @@ In both the scenarios, test the following flows
 - Shopper is able to checkout with UGX and correct amounts are charged both normal products and Subscriptions
 - Validate the amount on Stripe vs WCPay
 - Validate that the correct amount is charged and  displayed on Order Edit, Transactions, Transactions Export and other Merchant screens 
-- Test further post order processes such as Disputes, Refunds etc. and validate the amounts and formatting.
+- Test further processes such as Disputes, Refunds etc. and validate the amounts and formatting.
