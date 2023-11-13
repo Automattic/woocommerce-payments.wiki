@@ -16,7 +16,7 @@
 
 ### UGX Currency Checkout flows
 Test with two scenarios
-- Set up a store in a supported country. Set up multi-currency with UGX.
+- Set up a store in a supported country with 1) default store currency UGX  2) Any default currency, test with UGX in multi-currency setup.
 - Shopper is able to checkout with UGX and correct amounts are charged for both normal products and Subscriptions
 - Validate the amount on Stripe vs WCPay
 - Validate that the correct amount is charged and  displayed on Order Edit, Transactions, Transactions Export and other Merchant screens 
