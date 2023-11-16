@@ -9,7 +9,7 @@
 | Shopper   | Checkout           | Checkout with UPE on block checkout.                                             | :white_check_mark:   |
 | Shopper   | Checkout           | Buy a subscription product.                                                      | :white_check_mark:   |
 | Shopper   | Checkout           | [Checkout with saved card.](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout--save-payment-method)                                                        | :white_check_mark:   |
-| Shopper   | Checkout           | Payment request button checkout.                                                 | :white_check_mark:   |
+| Shopper   | Checkout           | [Payment request button checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request).                                                 | :white_check_mark:   |
 | Shopper   | Account            | [Add a new payment method to an existing subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#test-add-a-new-payment-method-to-an-existing-subscription)                             | :white_check_mark:   |
 | Shopper   | Checkout           | [Add credit card using other payment methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-credit-card-using-other-payment-gateways)                                      | :white_check_mark:   |
 | Other     | Other              | Other tests you may find necessary for this release                              | :white_check_mark:   |
