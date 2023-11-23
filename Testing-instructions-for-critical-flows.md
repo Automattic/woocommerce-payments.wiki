@@ -21,8 +21,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
 * Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
 * Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
-* Test the ["Affirm checkout"](#affirm-checkout) experience with shortcode checkout
-* Test the ["Afterpay checkout"](#afterpay-checkout) experience with blocks checkout
 * Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
 * Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
 * Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with shortcode checkout
@@ -326,28 +324,6 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Do the same for the Payment refund.
 * Navigate to _Payments > Settings_, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
 * Verify iDEAL is no longer in the list of _Payment methods_.
-
-### Affirm Checkout
-* Add Affirm payment method from WooCommerce > Settings > Payments > Payments accepted on checkout.
-* Reload the page and verify that the checkbox next to Affirm is checked. If it is not checked and the text 'More Information needed' appears, follow the instructions in the [public docs](https://woocommerce.com/document/woopayments/payment-methods/buy-now-pay-later/#contact-support) to provide the missing details.
-* Add regular product(s) to cart until you reach the minimum transaction of 50 USD.
-* Go to checkout, confirm UPE fields are displayed with option to select Affirm.
-* Select Affirm and checkout
-* Approve the transaction from the Stripe test page
-* Confirm order complete page is shown.
-* As a merchant, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
-
-### Afterpay Checkout
-* Add Afterpay payment method from WooCommerce > Settings > Payments > Payments accepted on checkout
-* Reload the page and verify that the checkbox next to Afterpay is checked. If it is not checked and the text 'More Information needed' appears, follow the instructions in the [public docs](https://woocommerce.com/document/woopayments/payment-methods/buy-now-pay-later/#contact-support) to provide the missing details.
-* Add a regular product to cart
-* Go to checkout, confirm UPE fields are displayed with option to select Afterpay.
-* Select Afterpay and checkout
-* Approve the transaction from the Stripe test page
-* Confirm order complete page is shown.
-* As a merchant, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
 
 ### WooPay checkout
 #### Requirements
