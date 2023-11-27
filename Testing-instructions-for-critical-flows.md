@@ -38,7 +38,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Onboard via WooCommerce Task List](#onboard-via-woocommerce-task-list)
 * [Manual plugin installation and setup](#manual-plugin-installation)
 * [Plugin update (via plugins page)](#plugin-update-via-plugins-page)
-* [Onboard via Payments Connect](#progressive-onboard-via-payments-connect)
+* [Onboard via Payments Connect](#onboard-via-payments-connect)
 * [Manual capture](#manual-capture)
 * [Full refund](#full-refund)
 * [Partial refund](#partial-refund)
