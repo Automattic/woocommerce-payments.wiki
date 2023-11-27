@@ -590,6 +590,22 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ![Onboarding account - complete](https://github.com/Automattic/woocommerce-payments/assets/79862886/3fd2e8bc-c000-4cfe-a3ff-8faa9d88ec80)
 
+## Onboard via Payments Connect as a builder
+
+1. Create a new site and finish setup wizard using United States address as a store address _without_ selecting WooCommerce Payments on **Business Details** step.
+2. Go to **Plugins > Add New** on your WordPress site. Click on **Upload plugin** and upload the current WooPayments testing plugin .zip file. Activate the installed WooPayments plugin.
+3. Click on the **Payments** menu item to go to the **Payments Connect** page.
+4. Click on the **Finish setup** button and you should be redirected to the Onboarding wizard.
+5. Make sure you **do not** see a notice that "Dev mode is enabled, only test accounts will be created."
+6. Select the second radio option **I’m building a store for someone else...** is selected and click on **Continue**.
+7. You should be redirected to the Stripe KYC.
+8. Leave the KYC process immediately by clicking Return to WooPayments.
+9. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** and **Deposits** are **disabled**.
+10. Click "Finish setup" button on the top of the Overview page, and you'll be redirected to the Stripe KYC again.
+11. Fill in all the data in the Stripe KYC and click on **Agree and submit** button. 
+12. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** are **enabled**.
+13. Check that the account has test mode enabled (notice on top of the overview page).
+
 ## Manual plugin installation and setup
 
 1. Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on **Business Details** step.
