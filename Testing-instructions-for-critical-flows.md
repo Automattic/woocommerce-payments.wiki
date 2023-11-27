@@ -574,8 +574,14 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 11. You should see a loading step and then be redirected to the Stripe KYC.
 12. Leave the KYC process immediately by clicking Return to WooPayments.
-13. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** and **Deposits** are **disabled**.
+
+![Onboarding Wizard - Stripe KYC](https://github.com/Automattic/woocommerce-payments/assets/79862886/b9516adf-02aa-4ba4-9afd-4b64ffa2339d)
+
+13. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** are **disabled**.
 14. Click "Finish setup" button on the top of the Overview page, and you'll be redirected to the Stripe KYC again.
+
+![Onboarding Wizard - Finish Setup task](https://github.com/Automattic/woocommerce-payments/assets/79862886/ba344efa-8530-47d5-9d44-6ec096d72734)
+
 15. In the Stripe KYC, the legal personal name and email address should be already filled with what you provided in the WooPayments wizard.
 16. Click on **Continue** and you will be taken _directly_ to the last step of the Stripe KYC with an **Agree and submit** button. You _should not be required_ to provide bank account details or other documents.
 17. Click on the **Agree and submit** button and you will be redirected to the **Payments > Overview** page (with the menu 'Payments' active).
@@ -583,14 +589,16 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ![Onboarding finish - enable payments only](https://github.com/Automattic/woocommerce-payments/assets/8830539/5771632b-7b09-4669-952c-f30679bbab61)
 
-
 19. Go to the **Account details** page section and make sure that **Payments** are **enabled**.
 
 ![Onboarding account - payments enabled](https://github.com/Automattic/woocommerce-payments/assets/8830539/dd8467bb-9917-4d87-96ef-b5239df8903e)
 
-20. Click "Set up Payments" button, you should be redirected to the Stripe KYC.
+20. Click "Start receiving deposits" button, you should be redirected to the Stripe KYC.
+
+![Onboarding account - start receiving deposits](https://github.com/Automattic/woocommerce-payments/assets/79862886/af4258b3-05af-456e-bc52-b79aafb44b6a)
+
 21. Provide all the details on the Stripe KYC, such as birth date, address, test bank account etc and click "Submit".
-22. You should be redirected to the Payments -> Overview page, check that both Payments and Deposits are enabled (it may take a few mins for Stripe webhook to arrive).
+22. You should be redirected to the Payments -> Overview page, check that both Payments and Deposits are enabled (it may take a few mins for Stripe webhook to arrive, in that case you need to refresh the page after few mins).
 
 ![Onboarding account - complete](https://github.com/Automattic/woocommerce-payments/assets/79862886/3fd2e8bc-c000-4cfe-a3ff-8faa9d88ec80)
 
