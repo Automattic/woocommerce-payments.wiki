@@ -10,7 +10,6 @@
 - Check the "Issue an authorization on checkout, and capture later" checkbox
 - A confirmation modal is shown with the relevant text
 - If you cancel, then nothing has changed for the appearance of the payment methods
-- If you try again to check the checkbox and confirm your choice, you should now see that the appearance of UPE (non-CC) methods has changed
-instead of a checkbox to enable/disable, there's a warning icon that shows a tooltip when hovering over it
+- If you try again to check the checkbox and confirm your choice, you should now see that the appearance of UPE (non-CC) methods has changed and instead of a checkbox to enable/disable, there's a warning icon that shows a tooltip when hovering over it
 - If you uncheck the "Issue an authorization on checkout, and capture later" checkbox, you should not see a confirmation modal and the appearance should be back to normal for all payment methods
 
