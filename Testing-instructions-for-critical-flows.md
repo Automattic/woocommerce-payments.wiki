@@ -400,13 +400,13 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 ## Test add a new payment method to an existing subscription
 
 **Expected outcome:**
-I am able to successfully change a subscription's payment method via My Account when UPE is enabled.
+I am able to successfully change a subscription's payment method via My Account.
 
 Testing instructions
 
 Make sure that Manual Renewal Payments is disabled
 
-* As a Merchant, ensure UPE checkout is enabled via WCPay Dev and the WooCommerce Subscriptions plugin is installed.
+* As a Merchant, ensure the WooCommerce Subscriptions plugin is installed.
 * As a Shopper, purchase any subscription product.
 * Navigate to **My account → Subscriptions** and open the newly created subscription entry.
 * Observe 3 buttons for “Actions”. Click “Change payment” button.
@@ -1019,7 +1019,7 @@ If the users didn't complete the MC onboarding, the action button on the note on
 1. Check if WooCommerce Multi-Currency tab settings match with the settings you've chosen in the onboarding wizard.
 1. Check if you can re-enter the onboarding wizard once you've completed the tasks.
 
-#### Upe enabled manual testing
+#### Upe manual testing
 
 1. Enable some UPE methods to pre-add currencies to the enabled currencies list
 1. Open the onboarding wizard
