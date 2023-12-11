@@ -4,8 +4,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### Shopper
 * Ensure you went through the ["Merchant store setup" section](#merchant-store-setup)
-* Enable "Enable Split UPE checkout with deferred intent creation" using the WCPay Dev Tools.
-* Ensure that "Enable UPE checkout (legacy)" and "Enable Split UPE checkout" are unchecked in the WCPay Dev Tools.
 * Test the ["Regular checkout"](#regular-checkout) experience with shortcode checkout
 * Test the ["Regular checkout"](#regular-checkout) experience with blocks checkout
 * Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with shortcode checkout
