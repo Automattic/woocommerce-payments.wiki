@@ -639,6 +639,8 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 1. In the order sidebar choose **Capture charge** in Order actions dropdown and click `>` button next to it. After page reload the order should change status to `Processing` and notes should be added to the order about successful charge.
    ![](![no0wYzvzEF.png](https://user-images.githubusercontent.com/1527164/188526578-5c1f6a56-04de-42a1-afec-a36c9558c49b.png))
 
+**Note:** when trying to change order status to "Cancelled" before capturing a payment, a modal should appear to indicate that authorization will be cancelled. If approved, order form will be submitted to process status change.
+
 ## Full refund
 
 1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#regular-checkout).
