@@ -24,3 +24,47 @@ Test 2:
 - If you cancel, then nothing has changed for the appearance of the payment methods
 - If you try again to check the checkbox and confirm your choice, you should now see that the appearance of UPE (non-CC) methods has changed and instead of a checkbox to enable/disable, there's a warning icon that shows a tooltip when hovering over it
 - If you uncheck the "Issue an authorization on checkout, and capture later" checkbox, you should not see a confirmation modal and the appearance should be back to normal for all payment methods
+
+### Fix incorrect amounts caused by zero-decimal currencies on JS CSV export
+
+PR 7863.
+
+**Prerequisites**
+- Link a Japanese account to your store.
+- Place an order for a product in Japanese Yen. ( If using the above account you shouldn't create a new order )
+
+**Case 1**
+- Go to Payments -> Transactions.
+- Click the Download button to export the CSV.
+- Verify that the amount and fees are no longer displayed 100 times lower than intended.
+
+**Case 2**
+- Go to Payments -> Deposits.
+- Click the Download button to export the CSV.
+- Verify that the amount and fees are no longer displayed 100 times lower than intended.
+
+https://github.com/Automattic/woocommerce-payments/assets/8667118/7fef0481-d4a6-4e69-9e5c-793bbe9e252b
+
+### Introduce additional columns to the Transaction list UI
+
+PR 7813.
+
+**Case 1**
+- Go to `Payment` -> `Transactions`.
+- Confirm that the column labels are updated, and new columns are added.
+- Verify that all details of the new columns are displayed correctly.
+
+**Case 2**
+- Go to `Payment` -> `Transactions`.
+- Click the three dots button on the top right corner of the table.
+- Confirm that the column labels are updated and new columns are added to the list of available fields.
+- Toggle the button for the new fields and verify that they are displayed correctly on the transactions list table.
+
+**Case 3**
+- Go to Payment -> Transactions.
+- Confirm that you have no more than 25 transactions.
+- Click the Download button on the top right corner.
+- Check that the column labels are updated, and the new columns are included in the exported CSV file.
+- Ensure that the details for the new fields are correctly displayed in the CSV.
+
+https://github.com/Automattic/woocommerce-payments/assets/8667118/c643326e-be9c-4ff6-9f8a-9781ca17e77e
