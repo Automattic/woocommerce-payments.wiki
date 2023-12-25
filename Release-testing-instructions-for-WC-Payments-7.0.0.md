@@ -1,3 +1,15 @@
+### Test mode notice in page order detail (PR 7898)
+
+Test 1:
+
+- Navigate to WP Admin -> WooCommerce -> Orders, and see an order is paid with WooPayments in the test/dev mode.
+- Expectation: See this notice: "WooPayments was in test mode when this order was placed. [Learn more about test mode](https://woo.com/document/woopayments/testing-and-troubleshooting/testing/)." - [screenshot](https://github.com/Automattic/woocommerce-payments/assets/10045087/7404258a-4257-4c07-a1ba-7002800bf56f).
+
+Test 2: 
+
+- Navigate to another order detail page for an order with disputed payment in the test/dev mode.
+- Expectation: see both the test mode notice (above) and dispute notice like [this screenshot](https://github.com/Automattic/woocommerce-payments/assets/10045087/04ecc01a-23c0-4b8e-b084-5895fb4ceaa3)
+
 ### Tests from different areas to be done separately from the critical flows (contact @tikarimov in case of any questions)
 - Navigate to WooCommerce -> Settings -> Multi-currency and remove all currencies other than USD
 - Navigate to Payments -> Settings, disable all methods other than credit card
@@ -12,4 +24,3 @@
 - If you cancel, then nothing has changed for the appearance of the payment methods
 - If you try again to check the checkbox and confirm your choice, you should now see that the appearance of UPE (non-CC) methods has changed and instead of a checkbox to enable/disable, there's a warning icon that shows a tooltip when hovering over it
 - If you uncheck the "Issue an authorization on checkout, and capture later" checkbox, you should not see a confirmation modal and the appearance should be back to normal for all payment methods
-
