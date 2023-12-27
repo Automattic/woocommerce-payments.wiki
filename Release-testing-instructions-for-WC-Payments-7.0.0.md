@@ -33,13 +33,8 @@ PR 7863.
 - Link a Japanese account to your store.
 - Place an order for a product in Japanese Yen. ( If using the above account you shouldn't create a new order )
 
-**Case 1**
+**Testing**
 - Go to Payments -> Transactions.
-- Click the Download button to export the CSV.
-- Verify that the amount and fees are no longer displayed 100 times lower than intended.
-
-**Case 2**
-- Go to Payments -> Deposits.
 - Click the Download button to export the CSV.
 - Verify that the amount and fees are no longer displayed 100 times lower than intended.
 
