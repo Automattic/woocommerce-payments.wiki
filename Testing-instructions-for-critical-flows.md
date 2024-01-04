@@ -717,6 +717,8 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ## View deposits
 
+This should be tested on a long-lived site to ensure there is an existing history of deposits.
+
 1. As a Merchant, navigate to 'Payments -> Deposits'.
 2. Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.
 3. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
