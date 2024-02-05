@@ -38,3 +38,29 @@ add_action( 'wp_login',  'do_api_call_w_cookies_on_wp_login' );
 3. Fill out the checkout form and use a test card that requires authentication (such as `4000002500003155` or `4000 0027 6000 3184`), don't forget to check the account creation checkbox
 4. Submit the order and authorize it
 5. Expectation: The order should be paid successfully.
+
+### Check translations are loading properly - PR 8050
+
+Repeat the testing steps below for two different languages.
+
+#### Testing steps
+
+1. Go to `WP admin dashboard > Settings > General`, and change language to one of the languages supported by WooPayments: https://woo.com/document/woopayments/customization-and-translation/translations/
+
+2. Go to WP updates page: /wp-admin/update-core.php, at the bottom of the page a button to update translations should appear (the text of the button can be in selected language if language pack for WordPress is already installed), click it to load new language pack.
+
+Example for German language (Deutsch)
+
+![image](https://github.com/Automattic/woocommerce-payments/assets/3139099/5a3b73be-7ba0-4df3-8982-8eb6b35c7a40)
+
+
+3. Check the output of the language pack installation. WooPayments should be listed (see screenshot below).
+
+![image](https://github.com/Automattic/woocommerce-payments/assets/3139099/217d4caa-8c8c-4eba-bf5c-1a0e31c8d40e)
+
+
+4. Check that translations for WooPayments appeared in UI. E.g. go to `Payments > Overview` page (first menu item).
+
+![image](https://github.com/Automattic/woocommerce-payments/assets/3139099/7f20d4f9-d2fb-4fff-9ee1-b3ede4687534)
+
+
