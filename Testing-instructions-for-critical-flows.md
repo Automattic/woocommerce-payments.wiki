@@ -243,6 +243,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 
 ### Giropay Checkout
 * Change store currency to Euros
+* Change store billing country to Germany
 * Add Giropay payment method from WooCommerce > Settings > Payments > Payment Methods
 * Add a regular product to cart
 * Go to checkout, confirm UPE fields are displayed with option to select Giropay.
@@ -254,6 +255,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 
 
 ### Bancontact checkout
+* Change store billing country to Belgium
 * If EUR is your default currency, navigate to WooCommerce > Settings > General and change the currency to USD.
 * If EUR is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove EUR as a currency.
 * Navigate to _Payments > Settings_.
@@ -278,6 +280,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Verify Bancontact is no longer in the list of _Payment methods_.
 
 ### P24 checkout
+* Change store billing country to Poland
 * If Polish zloty is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove PLN as a currency.
 * Navigate to _Payments > Settings_.
 * Click _Add payment method_, verify P24 is in the modal, along with its icon.
@@ -302,6 +305,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Verify P24 is no longer in the list of _Payment methods_.
 
 ### iDeal checkout
+* Change store billing country to the Netherlands
 * If EUR is an enabled currency in your store, navigate to _WooCommerce > Settings > Multi-Currency_ and remove EUR as a currency.
 * Navigate to _Payments > Settings_.
 * Click _Add payment method_, verify iDEAL is in the modal, along with its icon.
