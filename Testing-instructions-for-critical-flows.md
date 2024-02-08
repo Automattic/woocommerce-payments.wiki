@@ -19,6 +19,12 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
 * Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
 * Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
+* Test the ["Klarna checkout"](#klarna-checkout) experience with shortcode checkout
+* Test the ["Klarna checkout"](#klarna-checkout) experience with blocks checkout
+* Test the ["Affirm checkout"](#affirm-checkout) experience with shortcode checkout
+* Test the ["Affirm checkout"](#affirm-checkout) experience with blocks checkout
+* Test the ["Afterpay checkout"](#afterpay-checkout) experience with shortcode checkout
+* Test the ["Afterpay checkout"](#afterpay-checkout) experience with blocks checkout
 * Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
 * Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
 * Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with shortcode checkout
@@ -48,7 +54,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Download transactions as CSV file](#download-transactions-as-csv-file)
 * [View transaction details](#view-transaction-details)
 * [View deposits](#view-deposits)
-
 * [Dispute created notifications](#dispute-created-notifications)
 * [Add order notes and update order status when disputes are created or closed](#add-order-notes-and-update-order-status-when-disputes-are-created-or-closed)
 * [Save evidence](#save-evidence)
@@ -120,13 +125,13 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ### Merchant store setup
 * Ensure that "Credit card / Debit card" is the only checked payment method in "WooCommerce > Payments > WooPayments > Payments accepted on checkout"
 * The tests below test both "shortcode checkout" and "blocks checkout". Set up two separate pages to test with on your store. Add the checkout block from [WooCommerce Blocks](https://woocommerce.com/products/woocommerce-gutenberg-products-block) plugin.
-  1. As a merchant, navigate to **Pages > Add new**.
-  2. Add the Checkout block to the page.
-  3. Make sure the Checkout block is rendered without any errors.
-  4. Save the page.
-  5. Go to the store page and add a product to your cart.
-  6. Go to the newly created Checkout page.
-  7. Make sure the newly created Checkout page is loaded without any errors.
+    1. As a merchant, navigate to **Pages > Add new**.
+    2. Add the Checkout block to the page.
+    3. Make sure the Checkout block is rendered without any errors.
+    4. Save the page.
+    5. Go to the store page and add a product to your cart.
+    6. Go to the newly created Checkout page.
+    7. Make sure the newly created Checkout page is loaded without any errors.
 
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/13835680/125326039-247ce680-e331-11eb-8c0f-bf03c1d598cf.png">
 
@@ -318,15 +323,79 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Select iDEAL.
 * Complete checkout/place order.
 * You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
-* Once order is received, navigate to WooCommerce > Orders in the admin.
+* Once order is received, navigate to _WooCommerce > Orders_ in the admin.
 * Find your order and select it.
 * Click _Refund_, and then increase a line item in your order to 1.
 * Click _Refund via WooCommerce Payments_, verify your refund completed.
 * Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the iDEAL logo.
 * Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
 * Do the same for the Payment refund.
-* Navigate to _Payments > Settings_, then click the trash can icon to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Navigate to _Payments > Settings_, then de-select the checkbox to delete iDEAL. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
 * Verify iDEAL is no longer in the list of _Payment methods_.
+
+### Klarna checkout
+As a merchant, ensure "Klarna" is enabled in the WooPayments settings, at _Payments > Settings_ in the "Payment methods" section.
+If you onboarded on Stripe with a US-based account, you can follow the instructions below. If the account you onboarded with is not US-based, you'll need to change billing country/currency accordingly.
+* On the frontend, add an item to your cart, and go to checkout.
+  * Ensure that the presentment currency is "USD" via the currency widget (in case of multi-currency sites) or via _WooCommerce > Settings > General_, "Currency" section (in case of single currency site)
+* Enter a US-based billing address
+* Verify "Klarna" and its logo are now in the _Payment methods_ area
+* Select "Klarna" from the list of available payment methods
+* Click "Place order"
+* You'll be redirected to the Klarna testing page
+* Select "Pay now in full with card"
+* Pay with Klarna. You'll be redirected back to the merchant's site.
+* As a merchant, navigate to _WooCommerce > Orders_.
+* Find your order and select it.
+* On the order page, ensure the order details states "Payment via Klarna" under the order number.
+* On the order page, click the "Refund" button.
+* Increase the item quantity to 1 for the item to be refunded
+* Click the "Refund _{amount}_ via WooPayments (Klarna)", verify the refund completed.
+* Navigate to _Payments > Transactions_, you should see your payment and payment refund listed for the order. Verify both have the Klarna logo.
+* Navigate to _Payments > Settings_, then de-select the checkbox to delete Klarna. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify Klarna is no longer in the list of Payment methods at checkout.
+
+### Affirm checkout
+As a merchant, ensure "Affirm" is enabled in the WooPayments settings, at _Payments > Settings_ in the "Payment methods" section.
+If you onboarded on Stripe with a US-based account, you can follow the instructions below. If the account you onboarded with is not US-based, you'll need to change billing country/currency accordingly.
+* On the frontend, add at least $50 worth of items to your cart, and go to checkout.
+    * Ensure that the presentment currency is "USD" via the currency widget (in case of multi-currency sites) or via _WooCommerce > Settings > General_, "Currency" section (in case of single currency site)
+* Enter a US-based billing address
+* Verify "Affirm" and its logo are now in the _Payment methods_ area
+* Select "Affirm" from the list of available payment methods
+* Click "Place order"
+* You'll be redirected to the Affirm testing page
+* Click "Authorize test payment". You'll be redirected back to the merchant's site.
+* As a merchant, navigate to _WooCommerce > Orders_.
+* Find your order and select it.
+* On the order page, ensure the order details states "Payment via Affirm" under the order number.
+* On the order page, click the "Refund" button.
+* Increase the item quantity to 1 for the item to be refunded
+* Click the "Refund _{amount}_ via WooPayments (Affirm)", verify the refund completed.
+* Navigate to _Payments > Transactions_, you should see your payment and payment refund listed for the order. Verify both have the Affirm logo.
+* Navigate to _Payments > Settings_, then de-select the checkbox to delete Affirm. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify Affirm is no longer in the list of Payment methods at checkout.
+
+### Afterpay checkout
+As a merchant, ensure "Afterpay" is enabled in the WooPayments settings, at _Payments > Settings_ in the "Payment methods" section.
+If you onboarded on Stripe with a US-based account, you can follow the instructions below. If the account you onboarded with is not US-based, you'll need to change billing country/currency accordingly.
+* On the frontend, add an item to your cart, and go to checkout.
+    * Ensure that the presentment currency is "USD" via the currency widget (in case of multi-currency sites) or via _WooCommerce > Settings > General_, "Currency" section (in case of single currency site)
+* Enter a US-based billing address
+* Verify "Afterpay" and its logo are now in the _Payment methods_ area
+* Select "Afterpay" from the list of available payment methods
+* Click "Place order"
+* You'll be redirected to the Afterpay testing page
+* Click "Authorize test payment". You'll be redirected back to the merchant's site.
+* As a merchant, navigate to _WooCommerce > Orders_.
+* Find your order and select it.
+* On the order page, ensure the order details states "Payment via Afterpay" under the order number.
+* On the order page, click the "Refund" button.
+* Increase the item quantity to 1 for the item to be refunded
+* Click the "Refund _{amount}_ via WooPayments (Afterpay)", verify the refund completed.
+* Navigate to _Payments > Transactions_, you should see your payment and payment refund listed for the order. Verify both have the Afterpay logo.
+* Navigate to _Payments > Settings_, then click the trash can icon to delete Afterpay. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
+* Verify Afterpay is no longer in the list of Payment methods at checkout.
 
 ### WooPay checkout
 #### Requirements
@@ -341,7 +410,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 - Click "Buy with WooPay" next to the "Add to cart" CTA
 - Customer should be redirected to the WooPay checkout page and presented with a login form. Note: If you click the button very quickly after page load you will get the OTP modal to complete the email and OTP steps and then get redirected.
 - Enter a new email address into the "sign up" email field, click "Continue"
-![Screenshot 2023-10-05 at 9 13 50 PM](https://github.com/Automattic/woocommerce-payments/assets/68524302/39afa798-b91b-4fae-966e-be50f605e4a1)
+  ![Screenshot 2023-10-05 at 9 13 50 PM](https://github.com/Automattic/woocommerce-payments/assets/68524302/39afa798-b91b-4fae-966e-be50f605e4a1)
 - Enter a valid phone number, click "verify your account"
 - Enter the OTP code you received on the phone number previously entered
 - The full checkout form should now load
@@ -617,7 +686,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 8. Leave the KYC process immediately by clicking Return to WooPayments.
 9. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** and **Deposits** are **disabled**.
 10. Click "Finish setup" button on the top of the Overview page, and you'll be redirected to the Stripe KYC again.
-11. Fill in all the data in the Stripe KYC and click on **Agree and submit** button. 
+11. Fill in all the data in the Stripe KYC and click on **Agree and submit** button.
 12. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** are **enabled**. It may take a few mins for webhook to arrive, so you may need to refresh the page in a few mins. Right after the redirect status is Pending Verification.
 13. Check that the account has test mode enabled (notice on top of the overview page).
 14. Click "Set up payments" in Set up real payments for your store section, it will open a popup, click Continue
