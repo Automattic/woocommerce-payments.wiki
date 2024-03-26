@@ -644,7 +644,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ![Onboarding Wizard - Finish Setup task](https://github.com/Automattic/woocommerce-payments/assets/79862886/ba344efa-8530-47d5-9d44-6ec096d72734)
 
-12. In the Stripe KYC, the legal personal name and email address should be already filled with what you provided in the WooPayments wizard.
+12. In the Stripe KYC, the country, business type and industry should be already filled with what you provided in the WooPayments wizard.
 13. Click on **Continue** and you will be taken _directly_ to the last step of the Stripe KYC with an **Agree and submit** button. You _should not be required_ to provide bank account details or other documents.
 14. Click on the **Agree and submit** button and you will be redirected to the **Payments > Overview** page (with the menu 'Payments' active).
 15. You will see a popup window asking you if you want to setup payments and deposits or just enable payments. Click on "Start selling" and the popup window will close.
