@@ -681,13 +681,13 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 9. Fill in all the data in the Stripe KYC and click on **Agree and submit** button.
 10. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** are **enabled**. It may take a few mins for webhook to arrive, so you may need to refresh the page in a few mins. Right after the redirect status is Pending Verification.
 11. Check that the account has test mode enabled (notice on top of the overview page).
-12. Click "Set up payments" in Set up real payments for your store section, it will open a popup, click Continue
+12. Click "Set up payments" in the notice, it will open a popup, click Continue
 
-![Onboarding as builder - go live](https://github.com/Automattic/woocommerce-payments/assets/79862886/3226184c-42dc-46f7-951c-a06ea8aeb8ab)
+![Onboarding as builder - go live](https://github.com/Automattic/woocommerce-payments/assets/79862886/1b3f110f-e216-471e-bd0d-b7a1a40850b9)
 
 13. Verify you are redirected to the onboarding wizard.
 
-![Onboarding as builder - select merchant path](https://github.com/Automattic/woocommerce-payments/assets/79862886/d23d0df9-1a66-4f07-9f9a-74c9ed89828c)
+![Onboarding as builder - select merchant path](https://github.com/Automattic/woocommerce-payments/assets/79862886/4bb6bcc1-71cc-47bb-9c57-c2154a058c54)
 
 ## Manual plugin installation and setup
 
