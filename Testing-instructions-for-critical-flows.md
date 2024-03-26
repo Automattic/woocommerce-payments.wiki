@@ -626,13 +626,13 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ![The Payments Connect page](https://github.com/Automattic/woocommerce-payments/assets/79862886/bcfc7b79-251b-4df7-bd33-c80842333a53)
 
-6. You should now see the step asking for business details like business's legal name, website, country, etc. Some fields might be prefilled. Fill in all the fields and make sure that for the business legal structure field (labeled **What type of legal entity is your business?**) you choose the **Individual** select option. Click on **Continue**.
+6. You should now see the step asking for business details, such as country, business type and business industry. Some fields might be prefilled. Fill in all the fields and make sure that for the business legal structure field (labeled **What type of legal entity is your business?**) you choose the **Individual** select option. Click on **Continue**.
 
-![Onboarding Wizard - business details](https://github.com/Automattic/woocommerce-payments/assets/8830539/f33bd8a9-4f23-4143-a0b6-fcb76c414b89)
+![Onboarding Wizard - business details](https://github.com/Automattic/woocommerce-payments/assets/11770181/9a339dec-6fa9-4b5e-8ecf-ac27b6132afd)
 
 7. You should now see the final step of the wizard asking for an estimated annual Ecommerce revenue and timeline for taking your store live. Choose the **Less than 250k** option for the select field labeled with **What is your estimated annual Ecommerce revenue (USD)?**, and **Within 1 month** for the select field labeled with **What is the estimated timeline for taking your store live?**. Click on **Continue**.
 
-![Onboarding Wizard - final step](https://github.com/Automattic/woocommerce-payments/assets/8830539/b9fef30a-7d31-414b-81b0-32b658212f3e)
+![Onboarding Wizard - final step](https://github.com/Automattic/woocommerce-payments/assets/11770181/48680dc9-e035-42c1-b341-2080c37feb97)
 
 8. You should see a loading step and then be redirected to the Stripe KYC.
 9. Leave the KYC process immediately by clicking Return to WooPayments.
