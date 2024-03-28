@@ -3,10 +3,10 @@
 | Merchant  | Onboarding         | Onboard via WooCommerce setup wizard                                             | :white_check_mark:   |
 | Merchant  | Admin              | Check pages: Overview, Deposits, Transactions, Disputes, Settings.               | :white_check_mark:   |
 | Merchant  | Admin              | [Execute manual subscription renewal](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-manually).                                             | :white_check_mark:   |
-| Shopper   | Checkout           | Checkout on classic checkout.                                                    | :white_check_mark:   |
-| Shopper   | Checkout           | Checkout on block checkout.                                                      | :white_check_mark:   |
-| Shopper   | Checkout           | Checkout with UPE on classic checkout.                                           | :white_check_mark:   |
-| Shopper   | Checkout           | Checkout with UPE on block checkout.                                             | :white_check_mark:   |
+| Shopper   | Checkout           | Checkout with card on classic checkout.                                                    | :white_check_mark:   |
+| Shopper   | Checkout           | Checkout with card block checkout.                                                      | :white_check_mark:   |
+| Shopper   | Checkout           | Checkout with a UPE payment method on classic checkout.                                           | :white_check_mark:   |
+| Shopper   | Checkout           | Checkout with a UPE payment method on block checkout.                                             | :white_check_mark:   |
 | Shopper   | Checkout           | Buy a subscription product.                                                      | :white_check_mark:   |
 | Shopper   | Checkout           | [Checkout with saved card.](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout--save-payment-method)                                                        | :white_check_mark:   |
 | Shopper   | Checkout           | [Payment request button checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request).                                                 | :white_check_mark:   |
