@@ -624,7 +624,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 4. Click on the **Payments** menu item to go to the **Payments Connect** page. Make sure you see a notice that "Sanbdox mode is enabled, only test accounts will be created."
 5. Click on the **Verify business details** button and you should be redirected to the Onboarding wizard.
 
-![The Payments Connect page](https://github.com/Automattic/woocommerce-payments/assets/79862886/bcfc7b79-251b-4df7-bd33-c80842333a53)
+![The Payments Connect page](https://github.com/Automattic/woocommerce-payments/assets/79862886/88ce3353-4b05-45a7-835d-395e60a5e9bb)
 
 6. You should now see the step asking for business details, such as country, business type and business industry. Some fields might be prefilled. Fill in all the fields and make sure that for the business legal structure field (labeled **What type of legal entity is your business?**) you choose the **Individual** select option. Click on **Continue**.
 
