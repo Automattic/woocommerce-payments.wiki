@@ -2,6 +2,7 @@
 
 ### As the merchant (configuration)
 
+1. Make sure your store is set up with a US-based address, otherwise the Stripe Billing option in (4) won't be available.
 1. Make sure you have WC Subscriptions installed on your test store.
 2. Make sure you have a subscription product available, a simple subscription is sufficient.
 3. Go to **Payments &rarr; Settings**, scroll down to **Advanced Settings**, and tick **Enable Stripe Billing for future subscriptions**.
