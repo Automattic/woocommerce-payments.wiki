@@ -35,6 +35,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Delete payment method"](#delete-payment-method) experience
 * Test the ["Manage payment method with 3DSv2 card"](#manage-payment-method-with-3dsv2-card) experience
 * Test the ["Manage payment method with declined 3DSv2 card"](#manage-payment-method-with-declined-3dsv2-card) experience
+* Test the ["$1M cart limit"](#1m-cart-limit) experience with shortcode checkout
+* Test the ["$1M cart limit"](#1m-cart-limit) experience with blocks checkout
 
 ### Merchant
 * [Open admin area as non-admin](#open-admin-area-as-non-admin)
@@ -396,6 +398,15 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 * Navigate to _Payments > Transactions_, you should see your payment and payment refund listed for the order. Verify both have the Afterpay logo.
 * Navigate to _Payments > Settings_, then click the trash can icon to delete Afterpay. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
 * Verify Afterpay is no longer in the list of Payment methods at checkout.
+
+### $1M cart limit
+* As a customer, add sufficient products to the cart to go beyond the $1,000,000.00 USD (or 1.000.000,00 EUR) cart amount
+* Go to the checkout page
+* An error message should appear below the selected WooPayments payment method that tells the customer to lower the cart amount
+
+<img width="536" alt="328609199-45b0287c-1ce2-4eba-9958-7f4942d482b4" src="https://github.com/Automattic/woocommerce-payments/assets/273592/3d04ba2f-86b0-409e-8c0a-3d74ac49c8b5">
+<img width="1327" alt="328608871-0177f9d7-8bdd-4514-a281-a2c8ff28e217" src="https://github.com/Automattic/woocommerce-payments/assets/273592/b091dece-ec7d-4e6f-9aba-f4f5d636da70">
+
 
 ### WooPay checkout
 #### Requirements
