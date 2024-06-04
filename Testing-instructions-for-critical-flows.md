@@ -624,7 +624,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 1. Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on **Business Details** step.
 2. On the Home screen select **Setup payments** task and install WooCommerce Payments from listed payment methods card. After plugin installation KYC flow should start automatically.
-3. After KYC flow completion you should be redirected back to the setup payment methods task screen.
+3. After KYC flow completion you should be redirected to the **Payments > Overview** page.
 4. Go to **Payments > Settings** page to confirm the account is created and its status displayed.
 
 ## Onboard via Payments Connect
