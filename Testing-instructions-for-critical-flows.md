@@ -404,9 +404,8 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 * Go to the checkout page
 * An error message should appear below the selected WooPayments payment method that tells the customer to lower the cart amount
 
-<img width="536" alt="328609199-45b0287c-1ce2-4eba-9958-7f4942d482b4" src="https://github.com/Automattic/woocommerce-payments/assets/273592/3d04ba2f-86b0-409e-8c0a-3d74ac49c8b5">
-<img width="1327" alt="328608871-0177f9d7-8bdd-4514-a281-a2c8ff28e217" src="https://github.com/Automattic/woocommerce-payments/assets/273592/b091dece-ec7d-4e6f-9aba-f4f5d636da70">
-
+<img width="1350" alt="Screenshot 2024-06-25 at 5 56 25 PM" src="https://github.com/Automattic/woocommerce-payments/assets/273592/9f8a367f-36f6-4bb1-9123-8019e8793968">
+<img width="523" alt="Screenshot 2024-06-25 at 5 57 09 PM" src="https://github.com/Automattic/woocommerce-payments/assets/273592/9a47e6b2-c033-4090-a9a6-9c1890d5a882">
 
 ### WooPay checkout
 #### Requirements
