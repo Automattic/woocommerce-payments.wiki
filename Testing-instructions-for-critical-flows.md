@@ -15,7 +15,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["WooPay checkout"](#woopay-checkout) experience with shortcode checkout
 * Test the ["WooPay checkout"](#woopay-checkout) experience with blocks checkout
 * Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
-* Test the ["Giropay checkout"](#giropay-checkout) experience with shortcode checkout
 * Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
 * Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
 * Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
@@ -209,7 +208,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Check that the payment method has been saved, for example from _My Account > Payment Methods_.
 * Set the order again to "Pending Payment" and test with a card that requires confirmation (`4000002500003155`).
 * Test without saving the payment method.
-* Repeat steps 1-6 but this time, pay with any non-card payment method (e.g. giropay, P24, EPS)
+* Repeat steps 1-6 but this time, pay with any non-card payment method (e.g.P24, EPS)
 
 ### Toggle terms when saving payment methods
 * As a customer, add a subscription product to the cart and proceed the checkout page.
@@ -220,19 +219,6 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Confirm that this mandate disappears if the checkbox is unchecked.
 
 <img width="827" alt="Screen Shot 2021-11-11 at 4 08 55 PM" src="https://user-images.githubusercontent.com/6216000/141284690-8b9494a2-5d39-41c4-9c62-4240410c7cb3.png">
-
-### Subscription checkout & renewal
-* Install and enable the Subscriptions plugin.
-* Create a subscription product.
-* Change store currency to Euros
-* Add Giropay payment method from _WooCommerce > Settings > Payments > Payment Methods_
-* Add the subscription product to the cart and continue with checkout.
-* Change the currency to "EUR"
-* Ensure that only "Credit card / debit card" payment method is displayed at checkout
-* Checkout and confirm the subscription was successfully processed in the admin area.
-* Confirm that the subscription was processed successfully from the customer's _My Account > Subscriptions_ area.
-* Check ability to renew now on subscription.
-* Change renewal date to be sooner if desired (min of 1 hour ahead, see instructions [here](https://woocommerce.com/document/subscriptions/add-or-modify-a-subscription/#section-3)) and confirm subscription automatically renews.
 
 ### Subscription checkout with Link & payment method change
 * Install and enable the Subscriptions plugin.
@@ -247,18 +233,6 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Confirm that on the details page, in the _Payment_ row, you see the details of the card you just added
 * Check ability to renew now on subscription.
 * Change renewal date to be sooner if desired (min of 1 hour ahead) and confirm subscription automatically renews.
-
-### Giropay Checkout
-* Change store currency to Euros
-* Change store billing country to Germany
-* Add Giropay payment method from WooCommerce > Settings > Payments > Payment Methods
-* Add a regular product to cart
-* Go to checkout, confirm UPE fields are displayed with option to select Giropay.
-* Select Giropay and checkout
-* Approve the transaction from the Stripe test page
-* Confirm order complete page is shown.
-* As a merchant, under WooCommerce > Orders, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
 
 
 ### Bancontact checkout
