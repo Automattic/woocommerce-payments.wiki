@@ -26,8 +26,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Afterpay checkout"](#afterpay-checkout) experience with blocks checkout
 * Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
 * Test the ["Toggle terms when saving payment methods"](#toggle-terms-when-saving-payment-methods) experience with shortcode checkout
-* Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with shortcode checkout
-* Test the ["Subscription checkout & renewal"](#subscription-checkout--renewal) experience with blocks checkout
 * Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with shortcode checkout
 * Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with blocks checkout
 * Test the ["Manage payment method with regular card"](#manage-payment-method-with-regular-card) experience
