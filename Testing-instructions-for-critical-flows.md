@@ -589,14 +589,27 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ![](![ZtRkIpO95d.png](https://user-images.githubusercontent.com/1527164/188526581-a2dd96c5-8498-41fe-826a-efe4603418f4.png))
 
-## Onboard via WooCommerce Task List
+## Onboard via WooCommerce Home Task List
 
 _Note: this flow downloads and installs the latest plugin version from WordPress.org._
 
-1. Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on **Business Details** step.
-2. On the Home screen select **Setup payments** task and install WooCommerce Payments from listed payment methods card. After plugin installation KYC flow should start automatically.
-3. After KYC flow completion you should be redirected to the **Payments > Overview** page.
-4. Go to **Payments > Settings** page to confirm the account is created and its status displayed.
+1. Create a new site and click on "Skip guided setup" when redirected to the WooCommerce setup wizard:
+![K4vYGL.png](https://github.com/user-attachments/assets/7037634a-b290-4065-9f94-51fbc2f6e8ca)
+2. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
+![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
+3. If there is a "Payments" main menu item (with a red circle notice), click on it and dismiss the WooPayments incentive by clicking on "No thanks" and then on "Just dismiss WooPayments" in the popup:
+![sfR6LZ.png](https://github.com/user-attachments/assets/8546193f-d347-4f13-a497-737b90e1be7a)
+4. Go to the WooCommerce > Home page, click on the **Get paid** task, and click on the "Get started" button:
+![clRK67.png](https://github.com/user-attachments/assets/f9e0913e-a409-43bc-aa37-9f67f42621f6)
+5. After WooPayments is installed, click on the "Connect" button and connect your site to your WordPress.com account:
+![IBysqW.png](https://github.com/user-attachments/assets/9a13c814-3b53-4207-9c6f-aae016a0bdb5)
+![qEOpdG.png](https://github.com/user-attachments/assets/838f65ec-9b1e-4c8f-8065-653062ab7b63)
+6. Once you approved your site WPCOM connection, you will be redirected to the WooPayments setup wizard:
+![1wTptN.png](https://github.com/user-attachments/assets/bb8d852b-0a05-4ece-930f-5430cf959711)
+7. Complete the WooPayments wizard, and you will be redirected to the Stripe KYC wizard/flow.
+8. After the Stripe KYC flow completion, you should be redirected back to your site's **Payments > Overview** page.
+9. Confirm the account is created and its status displayed:
+![HyITq6.png](https://github.com/user-attachments/assets/a062106c-cd91-43a5-80ae-e5767dd908ae)
 
 ## Onboard via Payments Connect
 
@@ -1128,4 +1141,3 @@ Users will have a configurable currency switcher on their widget areas, which th
 1. Go to the shop page. Prices should be displayed in your selected currency.
 1. Add some items to the cart and go to the cart page, click `Proceed to checkout`, then click `Place order` on the checkout page. Use a Stripe test card: 4242 4242 4242 4242, any cardholder name, valid expiration date and CVV will work.
 1. Order should be completed correctly.
-
