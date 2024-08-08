@@ -12,6 +12,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant  | Admin              | [Open admin area as non-admin](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#open-admin-area-as-non-admin)               | :white_check_mark:   |
 | Merchant  | Onboarding         | Onboard via WooCommerce setup wizard       | :white_check_mark:   |
 | Merchant  | Onboarding         | Onboard via WooCommerce tasks list         | :white_check_mark:   |
+| Merchant  | Onboarding         | Onboard via WooCommerce Settings Payments  | --  |
 | Merchant  | Onboarding         | Manual plugin installation and setup       | :white_check_mark:   |
 | Merchant  | Onboarding         | [Multi site] Manual plugin installation and setup       | :white_check_mark:   |
 | Merchant  | Onboarding         | Plugin update (via plugins page)         | :white_check_mark:   |
