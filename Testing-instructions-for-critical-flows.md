@@ -38,7 +38,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 ### Merchant
 * [Open admin area as non-admin](#open-admin-area-as-non-admin)
 * [Onboard via WooCommerce setup wizard](#onboard-via-woocommerce-setup-wizard)
-* [Onboard via WooCommerce Task List](#onboard-via-woocommerce-task-list)
+* [Onboard via WooCommerce Home Task List](#onboard-via-woocommerce-home-task-list)
 * [Manual plugin installation and setup](#manual-plugin-installation)
 * [Plugin update (via plugins page)](#plugin-update-via-plugins-page)
 * [Onboard via Payments Connect](#onboard-via-payments-connect)
