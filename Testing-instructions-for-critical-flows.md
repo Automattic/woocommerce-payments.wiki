@@ -676,30 +676,25 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ## Onboard via Payments Connect as a builder
 
-1. Create a new site and click on "Skip guided setup" when redirected to the WooCommerce setup wizard:
+1. Create a new site with WooCommerce installed and activated. Click on "Skip guided setup" when redirected to the WooCommerce setup wizard:
 ![K4vYGL.png](https://github.com/user-attachments/assets/7037634a-b290-4065-9f94-51fbc2f6e8ca)
 2. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
 3. Go to **Plugins > Add New** on your WordPress site. Click on **Upload plugin** and upload the current WooPayments testing plugin .zip file. Activate the installed WooPayments plugin.
 4. Click on the **Payments** menu item to go to the **Payments Connect** page. Make sure you **do not** see a notice that "Sandbox mode is enabled, only test accounts will be created."
 5. Click on the **I'm setting up a store for someone else** block and click **Enable sandbox mode** button.
-
 ![image](https://github.com/Automattic/woocommerce-payments/assets/79862886/4f63689a-755e-49e5-99ea-64b8988f51f0)
-
 6. You should be redirected to the Stripe KYC.
 7. Leave the KYC process immediately by clicking Return to WooPayments.
-8. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** and **Deposits** are **disabled**.
-9. Click "Finish setup" button on the top of the Overview page, and you'll be redirected to the Stripe KYC again.
-10. Fill in all the data in the Stripe KYC and click on **Agree and submit** button.
-11. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** are **enabled**. It may take a few mins for webhook to arrive, so you may need to refresh the page in a few mins. Right after the redirect status is Pending Verification.
-12. Check that the account has test mode enabled (notice on top of the overview page).
-13. Click "Set up payments" in the notice, it will open a popup, click Continue
-
-![Onboarding as builder - go live](https://github.com/Automattic/woocommerce-payments/assets/79862886/1b3f110f-e216-471e-bd0d-b7a1a40850b9)
-
-14. Verify you are redirected to the onboarding wizard.
-
-![Onboarding as builder - select merchant path](https://github.com/Automattic/woocommerce-payments/assets/79862886/4bb6bcc1-71cc-47bb-9c57-c2154a058c54)
+8. You will be redirected to the **Payments Connect** page with a notice about needing to "complete your WooPayments setup". Click on "Finish business details verifications" and you will be redirected to the Stripe KYC again:
+![AUr82k.png](https://github.com/user-attachments/assets/5faa7285-7b62-47e9-b079-f48108a62761)
+9. Fill in all the data in the Stripe KYC and click on the **Agree and submit** button at the final step.
+10. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** are **enabled**. It may take a few minutes for the webhooks to arrive, so you may need to refresh the page in a few minutes. Right after the redirect, the account status is "Pending Verification".
+11. There should be a notice at the top of the page about the account being in sandbox mode. Click the "set up a live WooPayments account" link in the notice. It will open a popup; click the "Continue setup" button:
+![MlVQKn.png](https://github.com/user-attachments/assets/90124a27-8972-456b-9f5b-e840f1e6b769)
+![Vn1agM.png](https://github.com/user-attachments/assets/aa10785d-c584-456e-8021-3d5b2bf5c0dd)
+12. Verify you are redirected to the onboarding wizard.
+![u2CzQJ.png](https://github.com/user-attachments/assets/af3b0487-20fb-4bcb-9e36-ca75aa2a61b9)
 
 ## Manual plugin installation and setup
 
