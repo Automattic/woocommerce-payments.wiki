@@ -97,7 +97,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 #### Set up multisite and install plugins
 1. Add a new site to your multisite network following this guide: PbPjnJ-1x-p2.
     1. Please request a multi site to be created for you if you don't have access to `specialops` on JN.
-2. Install the required plugins like WooCommerce and WooCommerce Payments at a network level.
+2. Install the required plugins like WooCommerce and WooPayments at a network level.
     1. Go to the network dashboard by selecting `My Sites` -> `Network Admin` -> `Dashboard`.
        ![Markup 2022-01-31 at 15 00 50](https://user-images.githubusercontent.com/68396823/151774051-90450f6d-c82f-4b12-b41d-f0d22c58849c.png)
     2. From here, select the `Plugins` sub menu and upload the plugin zip to install a plugin at a network level.
@@ -109,13 +109,13 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 - Follow the [manual plugin installation steps](#manual-plugin-installation-and-setup) listed for the single site flow.
 
 #### Plugin update (via plugins page)
-- Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on Business Details step (You can also use an existing site if available).
-- Install the latest stable version of WooCommerce Payments via WP-ADMIN -> Plugins page.
-- Complete WooCommerce Payments KYC flow.
+- Create a new site and finish setup wizard using United States address as a store address _without_ checking WooPayments on Business Details step (You can also use an existing site if available).
+- Install the latest stable version of WooPayments via WP-ADMIN -> Plugins page.
+- Complete the WooPayments onboarding and KYC flow.
 - Go to WP-ADMIN -> Plugins & click on **Upload Plugin** to upload the testing package.
 - Click on **Replace current with uploaded** to update the installed version with the new one ([screenshot](https://github.com/Automattic/woocommerce-payments/assets/1161872/22dbc7ad-2151-4476-8540-0a10229cbd1f)).
 - Confirm that the the plugin update is successful without any errors.
-- Go to WooCommerce Payments pages and confirm that they are loading as expected.
+- Go to WooPayments pages and confirm that they are loading as expected.
 
 #### Checkout with a normal credit card
 - Follow the ["Regular checkout"](#regular-checkout) listed for the single site flow.
@@ -251,7 +251,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Once order is received, navigate to WooCommerce > Orders in the admin.
 * Find your order and select it.
 * Click _Refund_, and then increase a line item in your order to 1.
-* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Click _Refund via WooPayments_, verify your refund completed.
 * Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the Bancontact logo.
 * Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
 * Do the same for the Payment refund.
@@ -276,7 +276,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Once order is received, navigate to WooCommerce > Orders in the admin.
 * Find your order and select it.
 * Click _Refund_, and then increase a line item in your order to 1.
-* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Click _Refund via WooPayments_, verify your refund completed.
 * Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the P24 logo.
 * Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
 * Do the same for the Payment refund.
@@ -300,7 +300,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Once order is received, navigate to _WooCommerce > Orders_ in the admin.
 * Find your order and select it.
 * Click _Refund_, and then increase a line item in your order to 1.
-* Click _Refund via WooCommerce Payments_, verify your refund completed.
+* Click _Refund via WooPayments_, verify your refund completed.
 * Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the iDEAL logo.
 * Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
 * Do the same for the Payment refund.
@@ -672,34 +672,40 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 
 ## Onboard via Payments Connect as a builder
 
-1. Create a new site and finish setup wizard using United States address as a store address _without_ selecting WooCommerce Payments on **Business Details** step.
-2. Go to **Plugins > Add New** on your WordPress site. Click on **Upload plugin** and upload the current WooPayments testing plugin .zip file. Activate the installed WooPayments plugin.
-3. Click on the **Payments** menu item to go to the **Payments Connect** page. Make sure you **do not** see a notice that "Sandbox mode is enabled, only test accounts will be created."
-4. Click on the **I'm setting up a store for someone else** block and click **Enable sandbox mode** button.
+1. Create a new site and click on "Skip guided setup" when redirected to the WooCommerce setup wizard:
+![K4vYGL.png](https://github.com/user-attachments/assets/7037634a-b290-4065-9f94-51fbc2f6e8ca)
+2. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
+![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
+3. Go to **Plugins > Add New** on your WordPress site. Click on **Upload plugin** and upload the current WooPayments testing plugin .zip file. Activate the installed WooPayments plugin.
+4. Click on the **Payments** menu item to go to the **Payments Connect** page. Make sure you **do not** see a notice that "Sandbox mode is enabled, only test accounts will be created."
+5. Click on the **I'm setting up a store for someone else** block and click **Enable sandbox mode** button.
 
 ![image](https://github.com/Automattic/woocommerce-payments/assets/79862886/4f63689a-755e-49e5-99ea-64b8988f51f0)
 
-5. You should be redirected to the Stripe KYC.
-6. Leave the KYC process immediately by clicking Return to WooPayments.
-7. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** and **Deposits** are **disabled**.
-8. Click "Finish setup" button on the top of the Overview page, and you'll be redirected to the Stripe KYC again.
-9. Fill in all the data in the Stripe KYC and click on **Agree and submit** button.
-10. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** are **enabled**. It may take a few mins for webhook to arrive, so you may need to refresh the page in a few mins. Right after the redirect status is Pending Verification.
-11. Check that the account has test mode enabled (notice on top of the overview page).
-12. Click "Set up payments" in the notice, it will open a popup, click Continue
+6. You should be redirected to the Stripe KYC.
+7. Leave the KYC process immediately by clicking Return to WooPayments.
+8. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** and **Deposits** are **disabled**.
+9. Click "Finish setup" button on the top of the Overview page, and you'll be redirected to the Stripe KYC again.
+10. Fill in all the data in the Stripe KYC and click on **Agree and submit** button.
+11. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** are **enabled**. It may take a few mins for webhook to arrive, so you may need to refresh the page in a few mins. Right after the redirect status is Pending Verification.
+12. Check that the account has test mode enabled (notice on top of the overview page).
+13. Click "Set up payments" in the notice, it will open a popup, click Continue
 
 ![Onboarding as builder - go live](https://github.com/Automattic/woocommerce-payments/assets/79862886/1b3f110f-e216-471e-bd0d-b7a1a40850b9)
 
-13. Verify you are redirected to the onboarding wizard.
+14. Verify you are redirected to the onboarding wizard.
 
 ![Onboarding as builder - select merchant path](https://github.com/Automattic/woocommerce-payments/assets/79862886/4bb6bcc1-71cc-47bb-9c57-c2154a058c54)
 
 ## Manual plugin installation and setup
 
-1. Create a new site and finish setup wizard using United States address as a store address without selecting WooCommerce Payments on **Business Details** step.
-2. Follow instructions in the docs (https://docs.woocommerce.com/document/payments/#section-2) to manually install and set up WooCommerce Payments.
-3. After completing KYC flow you should be redirected to Account Overview Page (with the menu 'Payments' active).
-4. Make sure there is success note.
+1. Create a new site and click on "Skip guided setup" when redirected to the WooCommerce setup wizard:
+![K4vYGL.png](https://github.com/user-attachments/assets/7037634a-b290-4065-9f94-51fbc2f6e8ca)
+2. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
+![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
+3. Follow instructions in the docs (https://docs.woocommerce.com/document/payments/#section-2) to manually install and set up WooPayments.
+4. After completing the onboarding wizard and KYC flow you should be redirected to Payments > Overview Page (with the menu 'Payments' active).
+5. Make sure there is success note.
 
 ## Manual capture
 
@@ -717,7 +723,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#regular-checkout).
 2. Click `Refund` button to activate refund UI.
 3. Update `Qty` and `Refund amount` fields to make sure all products and fees are refunded.
-4. Click `Refund via WooCommerce Payments` button to issue refund.
+4. Click `Refund via WooPayments` button to issue refund.
 5. After page reload check order status (`Refunded`) and notes in the right sidebar. Successful refund notes should be added.
 6. Go to transaction details page by clicking the link at one of the order notes (`pi_abcd...`).
 7. Check transaction summary and timeline details. It should reflect status `Refunded` and refunded amounts.
@@ -727,7 +733,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#regular-checkout).
 2. Click `Refund` button to activate refund UI.
 3. Update `Qty` and `Refund amount` fields to make sure only part (not all) products and fees are refunded.
-4. Click `Refund via WooCommerce Payments` button to issue refund.
+4. Click `Refund via WooPayments` button to issue refund.
 5. After page reload check order status (`Processing`) and notes in the right sidebar. Successful refund notes should be added.
 6. Go to transaction details page by clicking the link at one of the order notes (`pi_abcd...`).
 7. Check transaction summary and timeline details. It should reflect status `Partial refund` and refunded amounts.
@@ -739,7 +745,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 2. As a Merchant go to the order page for the created order.
 3. Click `Refund` button to activate refund UI.
 4. Update `Qty` and `Refund amount` fields to make sure all or part of the products and fees are refunded.
-5. Click `Refund via WooCommerce Payments` button to issue refund.
+5. Click `Refund via WooPayments` button to issue refund.
 6. After page reload check order status (`Refunded`) and notes in the right sidebar. **Successful refund notes should be added**.
 7. Reload the order page, check that refund failure notes added to the order.
 8. Go to **Payments > Transactions** page.
