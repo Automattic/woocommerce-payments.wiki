@@ -13,7 +13,7 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant  | Onboarding         | [Onboard via Payments Connect](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-payments-connect)   | :white_check_mark:   |
 | Merchant  | Onboarding         | Onboard via WooCommerce setup wizard       | :white_check_mark:   |
 | Merchant  | Onboarding         | Onboard via WooCommerce tasks list         | :white_check_mark:   |
-| Merchant  | Onboarding         | Onboard via WooCommerce Settings Payments  | --  |
+| Merchant  | Onboarding         | Onboard via WooCommerce Payments Settings  | :white_check_mark:  |
 | Merchant  | Onboarding         | Manual plugin installation and setup       | :white_check_mark:   |
 | Merchant  | Onboarding         | [Multi site] Manual plugin installation and setup       | :white_check_mark:   |
 | Merchant  | Onboarding         | Plugin update (via plugins page)         | :white_check_mark:   |
