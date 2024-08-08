@@ -576,18 +576,25 @@ Perform all the steps as for the classic checkout described above (except the no
 
 _Note: this flow downloads and installs the latest plugin version from WordPress.org._
 
-1. Create a new site, complete setup wizard using United States address as a store address and selecting WC Payments on Business Details step.
-
-![](![5k5-qpHWVQ.png](https://user-images.githubusercontent.com/1527164/188526583-3bed076f-ff03-490c-ab10-981915bd8104.png))
-
-2. On the Home screen select Setup WooCommerce Payments task to trigger KYC flow.
-3. After KYC flow completion you should be redirected to the setup payment methods task screen.
-
-![](![CQMqPFtxmZ.png](https://user-images.githubusercontent.com/1527164/188526584-3136b137-70dc-4570-a9dd-26d39e0aec28.png))
-
-4. Go to Payments > Settings page to confirm the account is created and its status displayed.
-
-![](![ZtRkIpO95d.png](https://user-images.githubusercontent.com/1527164/188526581-a2dd96c5-8498-41fe-826a-efe4603418f4.png))
+1. Create a new site with WooCommerce and click on the WooCommerce main menu item in the WordPress dashboard. You will be redirected to the WooCommerce setup wizard:
+![Okzz1K.png](https://github.com/user-attachments/assets/271a1a2c-5783-4df8-8cc2-b44a7ae87cc9)
+2. Click on "Set up my store", then click on "Continue" to the next step.
+3. On the "Tell us a bit about your store", make sure you select "United States" for the "WHERE IS YOUR STORE LOCATED?" field:
+![fZ13LH.png](https://github.com/user-attachments/assets/e52d3a9c-e799-4408-bd5c-3a402f7e5897)
+4. On the "Get a boost with our free features" step, make sure WooPayments is checked in the list (it should be checked by default):
+![OJshyC.png](https://github.com/user-attachments/assets/590c1882-4783-4828-99e4-1fc40a5d9dd7)
+5. Click on "Continue" to install all the recommended extensions, including WooPayments.
+6. When presented with/redirected to the screen to connect your store to your WordPress.com account, approve the connection (you may need to login and/or create a WordPress.com account):
+![YoT2pz.png](https://github.com/user-attachments/assets/a0260a9f-4c6c-49b0-9178-bef09d318dea)
+7. You should be redirected back to your store's WooCommerce > Home page. Click on the "Get paid with WooPayments" task:
+![ncV205.png](https://github.com/user-attachments/assets/d9acb25d-46cf-4d92-8947-c8d947945244)
+8. You should be redirected to the Payments Connect page. Click on "Verify business details" to start the WooPayments onboarding wizard:
+![aoMaqp.png](https://github.com/user-attachments/assets/77a32cb1-f67a-4192-9bf9-e2ddc4f25e22)
+![4bejsW.png](https://github.com/user-attachments/assets/e99e8b71-3dd6-4acc-afe6-ede1652d0552)
+7. Complete the WooPayments wizard, and you will be redirected to the Stripe KYC wizard/flow.
+8. After the Stripe KYC flow completion, you should be redirected back to your site's **Payments > Overview** page.
+9. Confirm the account is created and its status displayed:
+![HyITq6.png](https://github.com/user-attachments/assets/a062106c-cd91-43a5-80ae-e5767dd908ae)
 
 ## Onboard via WooCommerce Home Task List
 
