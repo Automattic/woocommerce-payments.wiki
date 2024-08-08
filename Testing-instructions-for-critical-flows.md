@@ -41,6 +41,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Onboard via Payments Connect as a builder](#onboard-via-payments-connect-as-a-builder)
 * [Onboard via WooCommerce setup wizard](#onboard-via-woocommerce-setup-wizard)
 * [Onboard via WooCommerce Home Task List](#onboard-via-woocommerce-home-task-list)
+* [Onboard via WooCommerce Payments Settings](#onboard-via-woocommerce-payments-settings)
 * [Manual plugin installation and setup](#manual-plugin-installation)
 * [Plugin update (via plugins page)](#plugin-update-via-plugins-page)
 * [Manual capture](#manual-capture)
@@ -616,6 +617,25 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 7. Complete the WooPayments wizard, and you will be redirected to the Stripe KYC wizard/flow.
 8. After the Stripe KYC flow completion, you should be redirected back to your site's **Payments > Overview** page.
 9. Confirm the account is created and its status displayed:
+![HyITq6.png](https://github.com/user-attachments/assets/a062106c-cd91-43a5-80ae-e5767dd908ae)
+
+## Onboard via WooCommerce Payments Settings
+
+_Note: this flow downloads and installs the latest plugin version from WordPress.org._
+
+1. Create a new site and click on "Skip guided setup" when redirected to the WooCommerce setup wizard:
+![K4vYGL.png](https://github.com/user-attachments/assets/7037634a-b290-4065-9f94-51fbc2f6e8ca)
+2. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
+![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
+3. Go to the WooCommerce > Settings, click on the "Payments" tab, and you should see a WooPayments line at the top of the payment methods list. Click on "Install":
+![NjVN8F.png](https://github.com/user-attachments/assets/59de0a2f-bacf-4abc-9dbe-4509c0e5adc9)
+4. After WooPayments is installed, you will be redirected to the Payments Connect page. Click on the **Connect your store** button and you should be asked to connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
+![qEOpdG.png](https://github.com/user-attachments/assets/838f65ec-9b1e-4c8f-8065-653062ab7b63)
+5. Once you approved your site WPCOM connection, you will be redirected to the WooPayments setup wizard:
+![1wTptN.png](https://github.com/user-attachments/assets/bb8d852b-0a05-4ece-930f-5430cf959711)
+6. Complete the WooPayments wizard, and you will be redirected to the Stripe KYC wizard/flow.
+7. After the Stripe KYC flow completion, you should be redirected back to your site's **Payments > Overview** page.
+8. Confirm the account is created and its status displayed:
 ![HyITq6.png](https://github.com/user-attachments/assets/a062106c-cd91-43a5-80ae-e5767dd908ae)
 
 ## Onboard via Payments Connect
