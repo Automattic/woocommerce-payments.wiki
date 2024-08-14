@@ -183,6 +183,11 @@ Follow the steps for checkout with a normal card but using the following test ca
 | 4000000000000119 | Error: An error occurred while processing your card. Try again in a little bit. |
 | 4242424242424241 | Your card number is invalid.                                                    |
 
+All the cards from the previous table except the last one (4242424242424241) should generate a failed order when checkout is submitted. To validate it:
+
+* As a merchant, under _WooCommerce > Orders_, confirm that the latest order was created successfully, but has a `Failed` status.
+* Open the order, confirm that in the _Order Notes_ there is a message that indicates that the payment failed and the reason for the failure (which should be the same that was displayed to the shopper during checkout).
+
 ### Checkout & save payment method
 * As a merchant, go to the _Payments > Settings_ page, and make sure the "Enable payments via saved cards" setting is enabled.
 * Add regular product to cart and go to checkout as a logged in user.
