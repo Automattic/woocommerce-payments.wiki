@@ -48,6 +48,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Full refund](#full-refund)
 * [Partial refund](#partial-refund)
 * [Refund failure](#refund-failure)
+* [View account balances](#view-account-balances)
 * [View transactions](#view-transactions)
 * [Filter transactions](#filter-transactions)
 * [Search transactions](#search-transactions)
@@ -754,6 +755,15 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 7. Reload the order page, check that refund failure notes added to the order.
 8. Go to **Payments > Transactions** page.
 9. Check transaction with `Refund failure` status is listed.
+
+## View account balances
+
+1. As a Merchant, navigate to 'Payments -> Overview'.
+2. Ensure you can see a currency-formatted `Total balance` value. It can be a negative, positive or zero value.
+2. Ensure you can see a currency-formatted `Available funds` value. It can be a negative, positive or zero value.
+
+<img width="704" alt="payments-overview-account-balances" src="https://github.com/user-attachments/assets/fdbc5aba-322e-432a-a1e3-395d7b71065f">
+
 
 ## View transactions
 
