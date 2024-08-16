@@ -315,7 +315,7 @@ Repeat the instructions, but use a 3DS test card instead (please ensure to use t
 * Verify iDEAL is no longer in the list of _Payment methods_.
 
 ### Klarna checkout
-As a merchant, ensure "Klarna" is enabled in the WooPayments settings, at _Payments > Settings_ in the "Payment methods" section.
+As a merchant, ensure "Klarna" is enabled in the WooPayments settings, at _Payments > Settings_ in the "Buy now, pay later" section.
 If you onboarded on Stripe with a US-based account, you can follow the instructions below. If the account you onboarded with is not US-based, you'll need to change billing country/currency accordingly.
 * On the frontend, add an item to your cart, and go to checkout.
   * Ensure that the presentment currency is "USD" via the currency widget (in case of multi-currency sites) or via _WooCommerce > Settings > General_, "Currency" section (in case of single currency site)
@@ -337,7 +337,7 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 * Verify Klarna is no longer in the list of Payment methods at checkout.
 
 ### Affirm checkout
-As a merchant, ensure "Affirm" is enabled in the WooPayments settings, at _Payments > Settings_ in the "Payment methods" section.
+As a merchant, ensure "Affirm" is enabled in the WooPayments settings, at _Payments > Settings_ in the "Buy now, pay later" section.
 If you onboarded on Stripe with a US-based account, you can follow the instructions below. If the account you onboarded with is not US-based, you'll need to change billing country/currency accordingly.
 * On the frontend, add at least $50 worth of items to your cart, and go to checkout.
     * Ensure that the presentment currency is "USD" via the currency widget (in case of multi-currency sites) or via _WooCommerce > Settings > General_, "Currency" section (in case of single currency site)
@@ -358,7 +358,7 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 * Verify Affirm is no longer in the list of Payment methods at checkout.
 
 ### Afterpay checkout
-As a merchant, ensure "Afterpay" is enabled in the WooPayments settings, at _Payments > Settings_ in the "Payment methods" section.
+As a merchant, ensure "Afterpay" is enabled in the WooPayments settings, at _Payments > Settings_ in the "Buy now, pay later" section.
 If you onboarded on Stripe with a US-based account, you can follow the instructions below. If the account you onboarded with is not US-based, you'll need to change billing country/currency accordingly.
 * On the frontend, add an item to your cart, and go to checkout.
     * Ensure that the presentment currency is "USD" via the currency widget (in case of multi-currency sites) or via _WooCommerce > Settings > General_, "Currency" section (in case of single currency site)
