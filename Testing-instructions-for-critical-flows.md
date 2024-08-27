@@ -600,7 +600,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 ![4bejsW.png](https://github.com/user-attachments/assets/e99e8b71-3dd6-4acc-afe6-ede1652d0552)
 7. Complete the WooPayments wizard, and you will be redirected to the Stripe KYC wizard/flow.
 8. After the Stripe KYC flow completion, you should be redirected back to your site's **Payments > Overview** page.
-9. Confirm the account is created and its status displayed:
+9. Confirm the account is created and its status displayed: (payments and deposits may show as enabled instead of pending verification - see p1724749570101749/1723560302.786919-slack-C011ENB20Q1)
 ![HyITq6.png](https://github.com/user-attachments/assets/a062106c-cd91-43a5-80ae-e5767dd908ae)
 
 ## Onboard via WooCommerce Home Task List
