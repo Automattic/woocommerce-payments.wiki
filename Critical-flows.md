@@ -1,6 +1,6 @@
-## WC Payments critical flows
+## WooPayments critical flows
 
-We have identified what we consider to be our most critical user flows within WooCommerce Payments. These flows will help us focus and prioritize our testing efforts.
+We have identified what we consider to be our most critical user flows within WooPayments. These flows will help us focus and prioritize our testing efforts.
 
 These flows will continually evolve as the plugin evolves with flows updated, added or re-prioritized.
 
