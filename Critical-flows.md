@@ -11,12 +11,12 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 |-----------|--------------------|-----------------------------------------|----------------------|
 | Merchant  | Admin              | [Open admin area as non-admin](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#open-admin-area-as-non-admin)               | :white_check_mark:   |
 | Merchant  | Onboarding         | [Onboard via Payments Connect](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-payments-connect)   | :white_check_mark:   |
-| Merchant  | Onboarding         | Onboard via WooCommerce setup wizard       | :white_check_mark:   |
-| Merchant  | Onboarding         | Onboard via WooCommerce tasks list         | :white_check_mark:   |
-| Merchant  | Onboarding         | Onboard via WooCommerce Payments Settings  | :white_check_mark:  |
-| Merchant  | Onboarding         | Manual plugin installation and setup       | :white_check_mark:   |
-| Merchant  | Onboarding         | [Multi site] Manual plugin installation and setup       | :white_check_mark:   |
-| Merchant  | Onboarding         | Plugin update (via plugins page)         | :white_check_mark:   |
+| Merchant  | Onboarding         | [Onboard via WooCommerce setup wizard](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-setup-wizard)       | :white_check_mark:   |
+| Merchant  | Onboarding         | [Onboard via WooCommerce tasks list](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-home-task-list)         | :white_check_mark:   |
+| Merchant  | Onboarding         | [Onboard via WooCommerce Payments Settings](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-payments-settings)  | :white_check_mark:  |
+| Merchant  | Onboarding         | [Manual plugin installation and setup](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation)       | :white_check_mark:   |
+| Merchant  | Onboarding         | [Multi site] [Manual plugin installation and setup](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#set-up-multisite-and-install-plugins)       | :white_check_mark:   |
+| Merchant  | Onboarding         | [Plugin update (via plugins page)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#plugin-update-via-plugins-page)         | :white_check_mark:   |
 | Merchant  | Onboarding         | ~Switch from dev to live account~          | --                   |
 | Shopper   | Checkout           | [Multi site] Checkout with normal credit card           | :white_check_mark:   |
 | Shopper   | Payment methods    | Add new payment method                     | :white_check_mark:   |
