@@ -705,16 +705,16 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 ![K4vYGL.png](https://github.com/user-attachments/assets/7037634a-b290-4065-9f94-51fbc2f6e8ca)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
-1. If there is a "Payments" main menu item (with a red circle notice), click on it and dismiss the WooPayments incentive by clicking on "No thanks" and then on "Just dismiss WooPayments" in the popup:
-![sfR6LZ.png](https://github.com/user-attachments/assets/8546193f-d347-4f13-a497-737b90e1be7a)
-1. Go to the WooCommerce > Home page, click on the **Get paid** task, and click on the "Get started" button:
+1. Go to the WooCommerce > Home page, click on the **Get paid with WooPayments** task:
 ![clRK67.png](https://github.com/user-attachments/assets/f9e0913e-a409-43bc-aa37-9f67f42621f6)
-1. After WooPayments is installed, click on the "Connect" button and connect your site to your WordPress.com account:
+1. After a couple of seconds WooPayments is installed and activated, and you are redirected to the WPCOM connection setup screens. Click on the "Connect" button and connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
 ![IBysqW.png](https://github.com/user-attachments/assets/9a13c814-3b53-4207-9c6f-aae016a0bdb5)
 ![qEOpdG.png](https://github.com/user-attachments/assets/838f65ec-9b1e-4c8f-8065-653062ab7b63)
 1. Once you approved your site WPCOM connection, you will be redirected to the WooPayments setup wizard:
 ![1wTptN.png](https://github.com/user-attachments/assets/bb8d852b-0a05-4ece-930f-5430cf959711)
 1. Complete the WooPayments wizard, and you will be redirected to the Stripe KYC wizard/flow.
+1. You should see a "Test mode" badge. Use test data helpers (where available) and complete the Stripe KYC.
+![Screenshot 2024-09-09 at 16 49 06](https://github.com/user-attachments/assets/5daf9087-d6ff-4ddc-a8b8-b6cac76be8af)
 1. After the Stripe KYC flow completion, you should be redirected back to your site's **Payments > Overview** page.
 1. Confirm the account is created and its status displayed:
 ![HyITq6.png](https://github.com/user-attachments/assets/a062106c-cd91-43a5-80ae-e5767dd908ae)
