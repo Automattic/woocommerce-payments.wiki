@@ -705,8 +705,8 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 ![K4vYGL.png](https://github.com/user-attachments/assets/7037634a-b290-4065-9f94-51fbc2f6e8ca)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
-1. Go to the WooCommerce > Home page, click on the **Get paid with WooPayments** task:
-![clRK67.png](https://github.com/user-attachments/assets/f9e0913e-a409-43bc-aa37-9f67f42621f6)
+1. Go to the WooCommerce > Home page, and click on the **Get paid with WooPayments** task (it may have a discount badge associated with it):
+![Screenshot 2024-09-09 at 18 30 54](https://github.com/user-attachments/assets/02401951-a119-469d-9464-94c4bf61d4f3)
 1. After a couple of seconds WooPayments is installed and activated, and you are redirected to the WPCOM connection setup screens. Click on the "Connect" button and connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
 ![IBysqW.png](https://github.com/user-attachments/assets/9a13c814-3b53-4207-9c6f-aae016a0bdb5)
 ![qEOpdG.png](https://github.com/user-attachments/assets/838f65ec-9b1e-4c8f-8065-653062ab7b63)
