@@ -17,7 +17,6 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant  | Onboarding         | [Manual plugin installation and setup](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation)       | :white_check_mark:   |
 | Merchant  | Onboarding         | [Multi site] [Manual plugin installation and setup](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#set-up-multisite-and-install-plugins)       | :white_check_mark:   |
 | Merchant  | Onboarding         | [Plugin update (via plugins page)](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#plugin-update-via-plugins-page)         | :white_check_mark:   |
-| Merchant  | Onboarding         | ~Switch from dev to live account~          | --                   |
 | Shopper   | Checkout           | [Multi site] Checkout with normal credit card           | :white_check_mark:   |
 | Shopper   | Payment methods    | Add new payment method                     | :white_check_mark:   |
 | Shopper   | Payment methods    | Delete payment method                      | :white_check_mark:   |
