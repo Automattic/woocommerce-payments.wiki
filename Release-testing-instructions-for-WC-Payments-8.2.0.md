@@ -21,7 +21,7 @@
 1. You should now see the final step of the wizard asking for an estimated annual Ecommerce revenue and timeline for taking your store live. Choose the **Less than 250k** option for the select field labeled with **What is your estimated annual Ecommerce revenue (USD)?**, and **Within 1 month** for the select field labeled with **What is the estimated timeline for taking your store live?**. Click on **Continue**.
 ![Onboarding Wizard - final step](https://github.com/Automattic/woocommerce-payments/assets/11770181/48680dc9-e035-42c1-b341-2080c37feb97)
 1. You should see a loading step and then the following screen:
-![kyc - 1](https://github.com/user-attachments/assets/9b46db99-5dfe-4004-bcd3-7533d52b438b)
+![kyc - 1](https://github.com/user-attachments/assets/df4c6b76-219f-4b92-a12c-7f8dd35125f9)
 1. Click `Add Information`. A pop-up should appear. Enter the test phone number, an email address, and then use the test 2FA code. After clicking continue, the pop-up will close and you should see a screen similar to the following as part of the WooPayments onboarding:
 ![kyc - 2](https://github.com/user-attachments/assets/cbf3944d-1661-4473-827e-9041b4de359c)
 1. Click the `X` in the top right corner to exit the onboarding early.
