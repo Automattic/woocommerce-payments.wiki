@@ -30,7 +30,7 @@
 ![kyc - 2](https://github.com/user-attachments/assets/cbf3944d-1661-4473-827e-9041b4de359c)
 1. Complete the onboarding by entering the details (legal name, email, and date of birth).
 1. Click on **Continue**, and you will be taken _directly_ to the last step of the Stripe KYC with an **Agree and submit** button. You _should not be required_ to provide bank account details or other documents, even if on "Payout details" it might say "Information required" for the bank account.
-1. Click on the **Agree and submit** button, and you will be redirected to the **Payments > Overview** page (with the menu 'Payments' active).
+1. Click on the **Agree and submit** button, and you will see "Thanks for adding information to set up your account..." notice and then in a few seconds get redirected to the **Payments > Overview** page (with the menu 'Payments' active).
 1. You will see a popup window asking you if you want to setup payments and deposits or just enable payments. Click on "Start selling" and the popup window will close:
 ![pwtS5K.png](https://github.com/user-attachments/assets/da010adb-53e1-4a85-930e-1d571093b21d)
 1. Go to the **Account details** page section and make sure that **Payments** are **enabled**.
