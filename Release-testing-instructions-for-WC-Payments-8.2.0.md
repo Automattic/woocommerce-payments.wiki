@@ -25,7 +25,8 @@
 1. Click `Add Information`. A pop-up should appear. Enter the test phone number, an email address, and then use the test 2FA code. After clicking continue, the pop-up will close and you should see a screen similar to the following as part of the WooPayments onboarding:
 ![kyc - 2](https://github.com/user-attachments/assets/cbf3944d-1661-4473-827e-9041b4de359c)
 1. Click the `X` in the top right corner to exit the onboarding early.
-1. You will be redirected to the **Payments Connect** page. Click on "Verify business details" and you will be redirected to the onboarding page again:
+1. You will be redirected to the **Payments Connect** page. Click on "Finish business details verifications" and you will be redirected to the onboarding page again:
+![connect page - finish verifications](https://github.com/user-attachments/assets/0365cf26-f8cd-4294-bad9-595f16e58971)
 ![kyc - 2](https://github.com/user-attachments/assets/cbf3944d-1661-4473-827e-9041b4de359c)
 1. Complete the onboarding by entering the details (legal name, email, and date of birth).
 1. Click on **Continue**, and you will be taken _directly_ to the last step of the Stripe KYC with an **Agree and submit** button. You _should not be required_ to provide bank account details or other documents, even if on "Payout details" it might say "Information required" for the bank account.
