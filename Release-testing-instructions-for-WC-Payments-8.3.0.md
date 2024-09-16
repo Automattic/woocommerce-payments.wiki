@@ -6,7 +6,7 @@
 * Make sure you have a few currencies added, at least one zero decimal currency like JPY or CLP and the multi-currency switcher is enabled under **WooCommerce > Settings > Multi-currency**.
 * Create a simple subscription product with a signup fee.
 * Create a variable subscription product with a signup fee, make sure that it has at least 2 variations with different prices, such as 10/month and 20/month.
-* Create a _Recurring Product Discount coupon_ that is less than the amount of the products you're going to use for testing.
+* Under **Marketing > Coupons**, create a _Recurring Product Discount coupon_ that is less than the amount of the products you're going to use for testing.
 * Create a _Recurring Product % Discount_ coupon.
 * Add the _Flat Rate_ shipping method to the shipping zone you plan to use for testing. Note that if you do not specify a region for a shipping zone, it applies to everywhere :)
 * Make sure you have _Early Renewals_ enabled under **WooCommerce > Settings > Subscriptions**.
