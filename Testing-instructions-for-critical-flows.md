@@ -415,6 +415,25 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 - Click "Place order"
 - You should be redirected to the "Order success" page on the merchant's site
 
+### Create WooPay account via the `Save my info` opt-in
+- As a shopper go to the merchant site
+- Add any product to your cart
+- Go to the blocks checkout page
+- Use an email that is not associated with a WooPay account (this can be done by adding +<date and time> before @ e.g. emails sent to both john@example.com and john+25oct2022@example.com will be delivered to the same inbox)
+- Use a US address
+- Use a real phone to receive the OTP via sms or a site that allows you to receive sms via a phone number
+- Check the `Save my information for a faster and secure checkout` option
+![image](https://github.com/user-attachments/assets/db61b3b2-f048-40a3-a6ec-d92ce4f80c77)
+- Complete the merchant's site checkout by clicking the "Place Order" button.
+- Go to https://pay.woo.com/account
+- Fill the email address with the email you used to create the account
+- Click continue
+- Make sure you can see the OTP field
+
+![image](https://github.com/user-attachments/assets/bbe8cefa-bba3-4baa-8e2d-4d7a79803b44)
+- Repeat the test from the beginning but this time use to the shortcode/classic checkout page instead
+
+
 ### Manage payment method with regular card
 * As a Shopper navigate to _My account -> Payment methods_ and click _Add payment method_ button.
 * Fill the form in with card number `4242424242424242`, future expiration date, and any CVC code.
