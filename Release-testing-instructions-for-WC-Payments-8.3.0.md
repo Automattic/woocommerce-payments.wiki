@@ -104,7 +104,6 @@
 1. Create _a fresh site_ with WooCommerce and the WCPay Dev Tools plugin ([link to latest zip](https://github.com/Automattic/woocommerce-payments-dev-tools-ci/releases/latest/download/woocommerce-payments-dev-tools-trunk.zip)) - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?jetpack-beta&shortlived&nojetpack&woocommerce&woocommerce-payments-dev-tools)). Go to the site's WordPress admin dashboard.
 1. Make sure the WCPay Dev Tools plugin is activated and that `dev mode` is enabled when clicking on the WCPay Dev main menu item:
 ![LZZ9k7.png](https://github.com/user-attachments/assets/6a0094ca-72ba-4cb1-9a71-a96433d55d43)
-1. On the same page, make sure the `Enable Embedded KYC` flag is enabled, and click `Save Changes`: ![EnableKYC.png](https://github.com/user-attachments/assets/35516bdc-9861-4d5f-bc83-da0888da59cc)
 1. Click on the "WooCommerce" main menu item and you will be redirected to the WooCommerce setup wizard. Click on the "Skip guided setup" link:
 ![K4vYGL.png](https://github.com/user-attachments/assets/7037634a-b290-4065-9f94-51fbc2f6e8ca)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
