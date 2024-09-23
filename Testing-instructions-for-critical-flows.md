@@ -612,27 +612,29 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Go to **Plugins > Add New** on your WordPress site. Click on **Upload plugin** and upload the current WooPayments testing plugin .zip file. Activate the installed WooPayments plugin.
 1. Click on the **Payments** menu item to go to the **Payments Connect** page. Make sure you see a notice that "Sandbox mode is enabled, only test accounts will be created."
 1. Click on the **Connect your store** button, and you should be asked to connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
-![qEOpdG.png](https://github.com/user-attachments/assets/838f65ec-9b1e-4c8f-8065-653062ab7b63)
+![Jetpack popup](https://github.com/user-attachments/assets/6f7ee825-000a-4ab5-96c8-aa126c652b23)
 1. Once you approved your site WPCOM connection, you will be redirected to the WooPayments setup wizard:
-![1wTptN.png](https://github.com/user-attachments/assets/bb8d852b-0a05-4ece-930f-5430cf959711)
+![1wTptN.png](https://github.com/user-attachments/assets/2c2caf89-7a2b-4127-8158-c1cf13eb7be8)
 1. You should now see the step asking for business details, such as country, business type and business industry. Some fields might be prefilled. Fill in all the fields and make sure that for the business legal structure field (labeled **What type of legal entity is your business?**) you choose the **Individual** select option. Click on **Continue**.
-![Onboarding Wizard - business details](https://github.com/Automattic/woocommerce-payments/assets/11770181/9a339dec-6fa9-4b5e-8ecf-ac27b6132afd)
+![Onboarding Wizard - business details](https://github.com/user-attachments/assets/3226ee08-4d7c-4370-8200-bd6617be3bef)
 1. You should now see the final step of the wizard asking for an estimated annual Ecommerce revenue and timeline for taking your store live. Choose the **Less than 250k** option for the select field labeled with **What is your estimated annual Ecommerce revenue (USD)?**, and **Within 1 month** for the select field labeled with **What is the estimated timeline for taking your store live?**. Click on **Continue**.
-![Onboarding Wizard - final step](https://github.com/Automattic/woocommerce-payments/assets/11770181/48680dc9-e035-42c1-b341-2080c37feb97)
-1. You should see a loading step and then be redirected to the Stripe KYC.
-1. Don't finish the Stripe KYC process, but exit it early by clicking "Return to WooPayments":
-![2Jss6o.png](https://github.com/user-attachments/assets/b87a0360-4f0c-45b6-a1f1-ec88c8928692)
-1. You will be redirected to the **Payments Connect** page with a notice about needing to "Complete your WooPayments setup". Click on "Finish business details verifications" and you will be redirected to the Stripe KYC again:
-![AUr82k.png](https://github.com/user-attachments/assets/5faa7285-7b62-47e9-b079-f48108a62761)
-1. In the Stripe KYC, you should only be asked about a few personal details (legal name, email, and date of birth). Provide these details.
-1. Click on **Continue**, and you will be taken _directly_ to the last step of the Stripe KYC with an **Agree and submit** button. You _should not be required_ to provide bank account details or other documents, even if on "Payout details" it might say "Information required" for the bank account:
-![YTpNa6.png](https://github.com/user-attachments/assets/f0000deb-5df5-4942-9e22-76d13a671054)
-1. Click on the **Agree and submit** button, and you will be redirected to the **Payments > Overview** page (with the menu 'Payments' active).
+![Onboarding Wizard - final step](https://github.com/user-attachments/assets/ca99f94d-2be8-45c8-b950-b44aee3f8a90)
+1. You should see a loading and then the following screen:
+![kyc - 1](https://github.com/user-attachments/assets/4d597dd8-bde1-4407-9c32-ee3aabf561a2)
+1. Click `Add Information`. A pop-up should appear. Enter the test phone number, an email address, and then use the test 2FA code. After clicking continue, the pop-up will close and you should see a screen similar to the following as part of the WooPayments onboarding:
+![kyc - 2](https://github.com/user-attachments/assets/96f4e5fa-de87-435d-b555-31539713a83a)
+1. Click `Cancel` in the top right corner to exit the onboarding early.
+1. You will be redirected to the **Payments Connect** page. Click on "Finish business details verifications" and you will be redirected to the onboarding page again:
+![connect page - finish verifications](https://github.com/user-attachments/assets/0365cf26-f8cd-4294-bad9-595f16e58971)
+![kyc - 2](https://github.com/user-attachments/assets/cbf3944d-1661-4473-827e-9041b4de359c)
+1. Complete the onboarding by entering the details (legal name, email, and date of birth).
+1. Click on **Continue**, and you will be taken _directly_ to the last step of the Stripe KYC with an **Agree and submit** button. You _should not be required_ to provide bank account details or other documents, even if on "Payout details" it might say "Information required" for the bank account.
+1. Click on the **Agree and submit** button, and you will see "Thanks for adding information to set up your account..." notice and then in a few seconds get redirected to the **Payments > Overview** page (with the menu 'Payments' active).
 1. You will see a popup window asking you if you want to setup payments and deposits or just enable payments. Click on "Start selling" and the popup window will close:
 ![pwtS5K.png](https://github.com/user-attachments/assets/da010adb-53e1-4a85-930e-1d571093b21d)
 1. Go to the **Account details** page section and make sure that **Payments** are **enabled**.
 ![JFGmnJ.png](https://github.com/user-attachments/assets/f9be76bd-e9fa-42a1-85fc-5fab6a334a7d)
-1. Click on the "Start receiving deposits" button from the "Verify your bank account to start receiving deposits" task, and you should be redirected to the Stripe KYC again:
+1. Click on the "Start receiving deposits" button from the "Verify your bank account to start receiving deposits" task, and you should be redirected to the Stripe KYC again (also embedded):
 ![6Y51Qf.png](https://github.com/user-attachments/assets/3bf3c53a-4838-4e91-8a09-c48740b61ee2)
 1. Provide all the details asked during the Stripe KYC, such as full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Confirm" button.
 1. You should be redirected to the Payments > Overview page. Check that both Payments and Deposits are enabled. Please note that it may take around 30 seconds to a minute for platform webhooks to arrive at your test store; in that case, you need to wait and refresh the page.
@@ -657,15 +659,17 @@ Perform all the steps as for the classic checkout described above (except the no
 ![MlVQKn.png](https://github.com/user-attachments/assets/90124a27-8972-456b-9f5b-e840f1e6b769)
 ![Vn1agM.png](https://github.com/user-attachments/assets/aa10785d-c584-456e-8021-3d5b2bf5c0dd)
 1. You should be redirected to the WooPayments onboarding wizard.
-![u2CzQJ.png](https://github.com/user-attachments/assets/af3b0487-20fb-4bcb-9e36-ca75aa2a61b9)
+![u2CzQJ.png](https://github.com/user-attachments/assets/2c2caf89-7a2b-4127-8158-c1cf13eb7be8)
 1. Select "Company" for the "What type of legal entity is your business?" field and "Sole proprietorship" for the "What category of legal entity identify your business?" field. Finish the wizard and choose any value for the rest of the fields.
-![Screenshot 2024-09-09 at 17 34 39](https://github.com/user-attachments/assets/e9bba737-7be0-4fc8-8064-563dc9b1b0a8)
-1. You should be redirected to the Stripe KYC without any "Test mode" badges present:
-![Screenshot 2024-09-09 at 17 33 05](https://github.com/user-attachments/assets/bb2d60ec-f06c-4fd9-a53e-6ccf10bee816)
-1. Click on the "Return to WooPayments" link, and you should be taken back to your site's Payments Connect page with a notice saying "Please complete your WooPayments setup to process payments."
+![image](https://github.com/user-attachments/assets/e6d9319b-0cef-4cc6-b1ef-f9810257c946)
+1. You should see a loading and then the following screen:
+![kyc - 1](https://github.com/user-attachments/assets/4d597dd8-bde1-4407-9c32-ee3aabf561a2)
+1. Click "Add information". The pop-up that appeared should not contain test mode indicator. Close popup and click "Cancel":
+![image](https://github.com/user-attachments/assets/26319d3e-a47d-46dc-a352-bdb66a781abf).
+1. You should be taken back to your site's Payments Connect page with a notice saying "Please complete your WooPayments setup to process payments."
 ![Screenshot 2024-09-09 at 17 39 37](https://github.com/user-attachments/assets/40a67a5b-b74a-4829-b954-af4d45360b70)
-1. Click on the "Finish business details verifications" button, and you should be taken to the Stripe KYC again, with no "Test mode" badge.
-1. Click on the "Return to WooPayments" link, and you should be again taken back to your site's Payments Connect page with a notice saying "Please complete your WooPayments setup to process payments."
+1. Click on the "Finish business details verifications" button, and you should be taken to the embedded KYC again, with no "Test mode" badge in the popup.
+1. Close the popup and click "Cancel" again, and you should be again taken back to your site's Payments Connect page with a notice saying "Please complete your WooPayments setup to process payments."
 1. Click on the "Reset account link" and you will be presented with a modal titled "Reset account". Click on the "Yes, reset account" button.
 ![Screenshot 2024-09-09 at 17 43 55](https://github.com/user-attachments/assets/6e086371-588c-4f67-985a-bfa92e569b85)
 ![Screenshot 2024-09-09 at 17 42 50](https://github.com/user-attachments/assets/b665fd2d-b715-4337-a88e-0a708bb4a6ea)
