@@ -113,16 +113,16 @@
 1. Click on the **Connect your store** button, and you should be asked to connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
 ![Jetpack popup](https://github.com/user-attachments/assets/6f7ee825-000a-4ab5-96c8-aa126c652b23)
 1. Once you approved your site WPCOM connection, you will be redirected to the WooPayments setup wizard:
-![1wTptN.png](https://github.com/user-attachments/assets/bb8d852b-0a05-4ece-930f-5430cf959711)
+![1wTptN.png](https://github.com/user-attachments/assets/2c2caf89-7a2b-4127-8158-c1cf13eb7be8)
 1. You should now see the step asking for business details, such as country, business type and business industry. Some fields might be prefilled. Fill in all the fields and make sure that for the business legal structure field (labeled **What type of legal entity is your business?**) you choose the **Individual** select option. Click on **Continue**.
-![Onboarding Wizard - business details](https://github.com/user-attachments/assets/2c2caf89-7a2b-4127-8158-c1cf13eb7be8)
+![Onboarding Wizard - business details](https://github.com/user-attachments/assets/3226ee08-4d7c-4370-8200-bd6617be3bef)
 1. You should now see the final step of the wizard asking for an estimated annual Ecommerce revenue and timeline for taking your store live. Choose the **Less than 250k** option for the select field labeled with **What is your estimated annual Ecommerce revenue (USD)?**, and **Within 1 month** for the select field labeled with **What is the estimated timeline for taking your store live?**. Click on **Continue**.
-![Onboarding Wizard - final step](https://github.com/Automattic/woocommerce-payments/assets/11770181/48680dc9-e035-42c1-b341-2080c37feb97)
-1. You should see a loading step and then the following screen:
-![kyc - 1](https://github.com/user-attachments/assets/df4c6b76-219f-4b92-a12c-7f8dd35125f9)
+![Onboarding Wizard - final step](https://github.com/user-attachments/assets/ca99f94d-2be8-45c8-b950-b44aee3f8a90)
+1. You should see a loading and then the following screen:
+![kyc - 1](https://github.com/user-attachments/assets/4d597dd8-bde1-4407-9c32-ee3aabf561a2)
 1. Click `Add Information`. A pop-up should appear. Enter the test phone number, an email address, and then use the test 2FA code. After clicking continue, the pop-up will close and you should see a screen similar to the following as part of the WooPayments onboarding:
-![kyc - 2](https://github.com/user-attachments/assets/cbf3944d-1661-4473-827e-9041b4de359c)
-1. Click the `X` in the top right corner to exit the onboarding early.
+![kyc - 2](https://github.com/user-attachments/assets/96f4e5fa-de87-435d-b555-31539713a83a)
+1. Click `Cancel` in the top right corner to exit the onboarding early.
 1. You will be redirected to the **Payments Connect** page. Click on "Finish business details verifications" and you will be redirected to the onboarding page again:
 ![connect page - finish verifications](https://github.com/user-attachments/assets/0365cf26-f8cd-4294-bad9-595f16e58971)
 ![kyc - 2](https://github.com/user-attachments/assets/cbf3944d-1661-4473-827e-9041b4de359c)
@@ -133,7 +133,7 @@
 ![pwtS5K.png](https://github.com/user-attachments/assets/da010adb-53e1-4a85-930e-1d571093b21d)
 1. Go to the **Account details** page section and make sure that **Payments** are **enabled**.
 ![JFGmnJ.png](https://github.com/user-attachments/assets/f9be76bd-e9fa-42a1-85fc-5fab6a334a7d)
-1. Click on the "Start receiving deposits" button from the "Verify your bank account to start receiving deposits" task, and you should be redirected to the Stripe KYC again (this time not embedded, but redirect to connect.stripe.com - it's expected):
+1. Click on the "Start receiving deposits" button from the "Verify your bank account to start receiving deposits" task, and you should be redirected to the Stripe KYC again (also embedded):
 ![6Y51Qf.png](https://github.com/user-attachments/assets/3bf3c53a-4838-4e91-8a09-c48740b61ee2)
 1. Provide all the details asked during the Stripe KYC, such as full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Confirm" button.
 1. You should be redirected to the Payments > Overview page. Check that both Payments and Deposits are enabled. Please note that it may take around 30 seconds to a minute for platform webhooks to arrive at your test store; in that case, you need to wait and refresh the page.
