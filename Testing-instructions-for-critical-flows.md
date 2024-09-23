@@ -394,7 +394,7 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 - WooPay must be enabled on the product page (Via _WooCommerce > WooPayments Settings > Express checkouts > WooPay > "Customize"_)
   ![Screenshot 2023-08-18 at 2 13 48 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/3e33f25f-dfcc-472a-8127-925b0842691a)
 
-#### WooPay testing instructions
+#### Create an account via WooPay login form
 - As a customer, navigate to a product page for a product (any kind of product should work: simple, variable, virtual, subscription)
 - Click "Buy with WooPay" next to the "Add to cart" CTA
 - Customer should be redirected to the WooPay checkout page and presented with a login form. Note: If you click the button very quickly after page load you will get the OTP modal to complete the email and OTP steps and then get redirected.
@@ -415,9 +415,9 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 - Click "Place order"
 - You should be redirected to the "Order success" page on the merchant's site
 
-### Create WooPay account via the `Save my info` opt-in
+#### Create WooPay account via the `Save my info` opt-in
 - As a shopper go to the merchant site
-- Add any product to your cart
+- Add a non-subscription product to your cart
 - Go to the blocks checkout page
 - Use an email that is not associated with a WooPay account (this can be done by adding +<date and time> before @ e.g. emails sent to both john@example.com and john+25oct2022@example.com will be delivered to the same inbox)
 - Use a US address
@@ -432,6 +432,7 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 
 ![image](https://github.com/user-attachments/assets/bbe8cefa-bba3-4baa-8e2d-4d7a79803b44)
 - Repeat the test from the beginning but this time use to the shortcode/classic checkout page instead
+- Repeat the test with a subscription product
 
 
 ### Manage payment method with regular card
