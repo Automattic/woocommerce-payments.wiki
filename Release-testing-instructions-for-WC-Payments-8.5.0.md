@@ -82,6 +82,7 @@
 ## Setup
 
 * Enable Klarna, Affirm and/or Afterpay (some may or not be available depending on the country if the WooPayments account, US is preferred).
+  * For more details about these payment methods and their requirements, you can refer to the critical flows documentation for each one of them: [Klarna](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#klarna-checkout), [Afterpay](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#afterpay-checkout), [Affirm](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#affirm-checkout).
 
 ## Instructions
 
