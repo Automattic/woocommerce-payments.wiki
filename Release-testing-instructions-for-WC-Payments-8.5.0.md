@@ -75,3 +75,33 @@
 * A new order will be created, and a link to it will be in the _Subscription notes_, click the link to go to that order.
 * There will be a _Customer payment page_ link above the _Status_ select box, click that.
 * Verify that the coupon amount has not been converted a second time.
+
+***
+# Pay For Order with BNPL payment methods
+
+## Setup
+
+* Enable Klarna, Affirm and/or Afterpay (some may or not be available depending on the country if the WooPayments account, US is preferred).
+
+## Instructions
+
+* Add a product and go to the checkout page
+* Pay with a declined card 4000000000000002 - the error should occur which is expected
+* Navigate to My account -> Orders and click Pay button in Actions column for the latest order
+* Verify that the BNPL (Klarna, Affirm, Afterpay/Clearpay) payment methods that were enabled are visible on the page.
+  * Note: All of these payment methods have transaction limits that will automatically toggle their visibility. For example, for US Accounts using USD, Affirm will only be visible in Orders over USD$50.00
+* Click on each one of them. Verify that the contents are properly rendered, and that the order information is prefilled when applicable.
+
+| Klarna | Afterpay | Affirm |
+| ------------- | ------------- | ------------- |
+| ![image](https://github.com/user-attachments/assets/cdfad0bf-6bf7-42b6-9338-1677a8a59979) | ![image](https://github.com/user-attachments/assets/28e181dc-5446-4b82-91ae-b4680de76f66) | ![image](https://github.com/user-attachments/assets/e3a34d9b-2e46-4efc-a21e-a906f65ff7e5) |
+
+* Use each one of these payment methods to place the order, validate that the order is successfully paid.
+  * You'll need to repeat the first 3 steps to generate more orders to pay.
+
+
+
+
+
+
+
