@@ -50,7 +50,7 @@
 * Confirm that the checkout page has the correct costs listed.
 * Shipping costs and taxes should still convert correctly.
 * All other products in the shop should still convert correctly.
-* You should be able to add a simple product to the cart with the proper conversion.
+* You should not be able to add a simple product to the cart.
 
 ## Resubscribing testing
 
