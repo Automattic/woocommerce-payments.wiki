@@ -1,5 +1,8 @@
 See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wiki/Critical-flows).
 
+> [!important]
+> We have renamed "deposit" to "payout" yet the screen captures below may show "payout" or "deposit" interchangeably.
+
 ## Reference
 
 ### Shopper
@@ -54,13 +57,13 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Search transactions](#search-transactions)
 * [Download transactions as CSV file](#download-transactions-as-csv-file)
 * [View transaction details](#view-transaction-details)
-* [View deposits](#view-deposits)
+* [View payouts](#view-payouts)
 * [Dispute created notifications](#dispute-created-notifications)
 * [Add order notes and update order status when disputes are created or closed](#add-order-notes-and-update-order-status-when-disputes-are-created-or-closed)
 * [Save evidence](#save-evidence)
 * [Winning dispute](#winning-dispute)
 * [Losing dispute](#losing-dispute)
-* [Transaction / Dispute / Deposit details for large dataset](#transaction--dispute--deposit-details-for-large-dataset)
+* [Transaction / Dispute / Payout details for large dataset](#transaction--dispute--payout-details-for-large-dataset)
 * [Manual capture from Uncaptured tab in Transactions page](#manual-capture-from-uncaptured-tab-in-transactions-page)
 * [Manual capture from payment details page](#manual-capture-from-payment-details-page)
 * [View Uncaptured transactions in Transactions page](#view-uncaptured-transactions-in-transactions-page)
@@ -419,7 +422,7 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 - As a shopper go to the merchant site
 - Add a non-subscription product to your cart
 - Go to the blocks checkout page
-- Use an email that is not associated with a WooPay account (this can be done by adding +<date and time> before @ e.g. emails sent to both john@example.com and john+25oct2022@example.com will be delivered to the same inbox)
+- Use an email that is not associated with a WooPay account (this can be done by adding +<date and time> before @ e.g. emails sent to both john@example.com and john+25oct2022@example.com will be delivered to the same inbox)
 - Use a US address
 - Use a real phone to receive the OTP via sms or a site that allows you to receive sms via a phone number
 - Check the `Save my information for a faster and secure checkout` option
@@ -630,14 +633,14 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Complete the onboarding by entering the details (legal name, email, and date of birth).
 1. Click on **Continue**, and you will be taken _directly_ to the last step of the Stripe KYC with an **Agree and submit** button. You _should not be required_ to provide bank account details or other documents, even if on "Payout details" it might say "Information required" for the bank account.
 1. Click on the **Agree and submit** button, and you will see "Thanks for adding information to set up your account..." notice and then in a few seconds get redirected to the **Payments > Overview** page (with the menu 'Payments' active).
-1. You will see a popup window asking you if you want to setup payments and deposits or just enable payments. Click on "Start selling" and the popup window will close:
+1. You will see a popup window asking you if you want to setup payments and payouts or just enable payments. Click on "Start selling" and the popup window will close:
 ![pwtS5K.png](https://github.com/user-attachments/assets/da010adb-53e1-4a85-930e-1d571093b21d)
 1. Go to the **Account details** page section and make sure that **Payments** are **enabled**.
 ![JFGmnJ.png](https://github.com/user-attachments/assets/f9be76bd-e9fa-42a1-85fc-5fab6a334a7d)
-1. Click on the "Start receiving deposits" button from the "Verify your bank account to start receiving deposits" task, and you should be redirected to the Stripe KYC again (also embedded):
+1. Click on the "Start receiving payouts" button from the "Verify your bank account to start receiving payouts" task, and you should be redirected to the Stripe KYC again (also embedded):
 ![6Y51Qf.png](https://github.com/user-attachments/assets/3bf3c53a-4838-4e91-8a09-c48740b61ee2)
 1. Provide all the details asked during the Stripe KYC, such as full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Confirm" button.
-1. You should be redirected to the Payments > Overview page. Check that both Payments and Deposits are enabled. Please note that it may take around 30 seconds to a minute for platform webhooks to arrive at your test store; in that case, you need to wait and refresh the page.
+1. You should be redirected to the Payments > Overview page. Check that both Payments and Payouts are enabled. Please note that it may take around 30 seconds to a minute for platform webhooks to arrive at your test store; in that case, you need to wait and refresh the page.
 ![CZ2nuE.png](https://github.com/user-attachments/assets/98018ede-64af-4828-a6d1-07a95db0418a)
 
 ## Onboard via Payments Connect as a builder
@@ -705,7 +708,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 ![Screenshot 2024-09-09 at 16 49 06](https://github.com/user-attachments/assets/5daf9087-d6ff-4ddc-a8b8-b6cac76be8af)
 1. After the Stripe KYC flow completion, you should be redirected back to your site's **Payments > Overview** page. Depending on the information you've provided, you may see a modal titled "You're ready to sell" - click on "Start selling":
 ![Screenshot 2024-09-09 at 16 52 38](https://github.com/user-attachments/assets/c79044b1-c392-4ba6-a99d-d8a2440cc278)
-1. Confirm the account is created and its status displayed: (payments and deposits may show as enabled instead of pending verification - see p1724749570101749/1723560302.786919-slack-C011ENB20Q1)
+1. Confirm the account is created and its status displayed: (payments and payouts may show as enabled instead of pending verification - see p1724749570101749/1723560302.786919-slack-C011ENB20Q1)
 ![HyITq6.png](https://github.com/user-attachments/assets/a062106c-cd91-43a5-80ae-e5767dd908ae)
 1. Go to Payments > Settings and confirm that:
   - the "Enable WooPayments" checkbox is checked;
@@ -830,7 +833,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 ## View transactions
 
 1. As a Merchant, navigate to 'Payments -> Transactions'.
-2. For a random transaction, ensure the presented links from columns 'Order', 'Subscription', 'Customer' and'Deposit' are opening.
+2. For a random transaction, ensure the presented links from columns 'Order', 'Subscription', 'Customer' and 'Payout' are opening.
 3. Ensure the totals rendered at the transactions list bottom reflecting the correct amount of transactions.
 4. Ensure that sorting the list by 'Date/Time', 'Amount', 'Fees', 'Net' is not changing the totals and sorts list entries as expected.
 
@@ -868,12 +871,12 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 4. Ensure the timeline contains similar entries.
 5. Ensure the data (order total, fees, dates, and card number) are matching between all 3 blocks.
 
-## View deposits
+## View payouts
 
-This should be tested on a long-lived site to ensure there is an existing history of deposits.
+This should be tested on a long-lived site to ensure there is an existing history of payouts.
 
-1. As a Merchant, navigate to 'Payments -> Deposits'.
-2. Ensure the totals rendered at the deposits list bottom reflecting the correct amount of deposits.
+1. As a Merchant, navigate to 'Payments -> Payouts'.
+2. Ensure the totals rendered at the payouts list bottom reflecting the correct amount of payouts.
 3. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
 
 ## Dispute created notifications
@@ -946,7 +949,7 @@ Testing Instructions
 7. Ensure merchant receives an email with the title  'You lost a dispute for ... (ch_...)'.
 8. Ensure the email properly states the order total in 'The disputed charge is for ... USD. This amount, plus a $15.00 USD ...'.
 
-## Transaction / Dispute / Deposit details for large dataset
+## Transaction / Dispute / Payout details for large dataset
 
 Please refer to the "Call for testing" post for the test site and its credentials, or ask the release lead if it's missing.
 
@@ -954,16 +957,16 @@ Please refer to the "Call for testing" post for the test site and its credential
 2. Purchase a product using a test card for disputes (https://stripe.com/docs/testing#disputes)
 3. Visit Payments > Transactions and make sure that everything displayed looks correct
     - Each column shows the expected value (amount, number, name, ...)
-    - `Order #`, `Customer`, and `Deposit date` columns have links to another place (like the Order details screen for the Order # column)
+    - `Order #`, `Customer`, and `Payout date` columns have links to another place (like the Order details screen for the Order # column)
     - None of the columns are blank or wrongly formatted (like N/A for the Order # column)
 4. Visit Payments > Disputes and make sure that everything displayed looks correct
     - Each column shows the expected value (reason, status, dates, ...)
     - `Order #` and `Customer` columns have links to another place (like the Order details screen for the Order # column)
     - Each row has a link to the related transaction details page that will display dispute details
     - None of the columns are blank or wrongly formatted
-5. Visit Payments > Deposits and make sure that everything displayed looks correct
+5. Visit Payments > Payouts and make sure that everything displayed looks correct
     - Each column shows the expected value (amount, status, date, ...)
-    - Each row has a link to the transactions included in that particular deposit
+    - Each row has a link to the transactions included in that particular payout
     - None of the columns are blank or wrongly formatted
 
 ## Manual capture from Uncaptured tab in Transactions page
@@ -1004,7 +1007,7 @@ Please refer to the "Call for testing" post for the test site and its credential
 
 <img width="363" alt="Screenshot 2022-11-23 at 13 55 58" src="https://user-images.githubusercontent.com/1553182/203593934-055d5614-e7c2-4da3-9ad9-94be44f0917f.png">
 
-8. Check that the **Timeline** section is updated: payment successfully charged, amount added to next deposit and payment status changed to Paid
+8. Check that the **Timeline** section is updated: payment successfully charged, amount added to next payout and payment status changed to Paid
 
 <img width="1054" alt="Screenshot 2022-11-23 at 15 53 07" src="https://user-images.githubusercontent.com/1553182/203594388-f87242af-f40d-427c-99e4-301ba47a367e.png">
 
