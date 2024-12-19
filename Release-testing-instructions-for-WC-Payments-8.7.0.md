@@ -9,7 +9,7 @@
 
 # Transaction Fee shows when payment is authorized but not captured
 
-[PR #9997] (https://github.com/Automattic/woocommerce-payments/pull/9997)
+[PR #9997](https://github.com/Automattic/woocommerce-payments/pull/9997)
 1. Set WooPayments to "Issue an authorization on checkout, and capture later."
 2. Switch to the `develop` branch or use the plugin version without this change.
 3. Add an item to the cart and process the payment on the checkout page.
