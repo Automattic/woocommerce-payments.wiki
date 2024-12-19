@@ -56,3 +56,19 @@
 5. **Switch to this branch and repeat the test:**  
    - Perform the same steps as above.  
    - Confirm that this time the payment fields or credit card fields are correctly rendered for the supported shipping methods.  
+
+# Fix issue where order status and data are not updated when an order is in the processing state and being captured.
+
+[PR #9922](https://github.com/Automattic/woocommerce-payments/pull/9922)
+
+1. Enable manual capture.  
+2. Switch to the `develop` branch or any branch without the code from this PR.  
+3. Place an order and complete the payment.  
+4. In the admin panel, locate the order and confirm it is in the "On-hold" state.  
+5. Change the order status to "Processing."  
+6. Navigate to **Payments -> Transactions**, then open the "Uncaptured Transactions" tab.  
+7. Find the newly created order and click the **Capture** button.  
+   - Observe that the capture note is missing on the order screen.  
+   - Check Stripe and verify the transaction is captured.  
+8. Attempt to refund the order:  
+   - Notice that you cannot refund because the order remains in the "requires capture" state, and an error message appears.  
