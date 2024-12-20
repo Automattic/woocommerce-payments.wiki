@@ -72,3 +72,17 @@
    - Check Stripe and verify the transaction is captured.  
 8. Attempt to refund the order:  
    - Notice that you cannot refund because the order remains in the "requires capture" state, and an error message appears.  
+
+# Invalidate transactions store when transaction is captured
+
+[PR #10015](https://github.com/Automattic/woocommerce-payments/pull/10015)
+
+1. Enable auth + capture.
+2. Purchase a product.
+3. Navigate to **Payments > Transactions**.
+4. Select the **Uncaptured** tab.
+5. Capture the transaction purchased in step 2.
+6. Select the **Transactions** tab.
+7. Note that the transaction captured in step 5 is present.
+
+
