@@ -85,4 +85,30 @@
 6. Select the **Transactions** tab.
 7. Note that the transaction captured in step 5 is present.
 
+# Bug fix - User set Date and Time formatting aren't respected in react components.
+
+[PR #9635](https://github.com/Automattic/woocommerce-payments/pull/9635)
+
+We are going to test that date and times format follow the user preferences.
+
+1. As a merchant, navigate to WP Admin > Settings > General.
+2. Select the following date, time and timezone settings. Don't forget to save your changes:
+ * Timezone: UTC
+ * Date Format: `F j, Y` i.e. December 20, 2024
+ * Time Format: `g:i a` i.e. 11:20 pm
+3. As a shopper, purchase an order. Note the transaction date and time and convert it to UTC if needed. We'll need it later.
+4. As a merchant, navigate to WP Admin > Payments > Transactions
+5. We need to check two things:
+  * A notice appears at the top of the page, informing the merchant about the change of date and time formats.
+  * The date column in the transactions list displays the date and time in the expected `F j, Y / g:i` format and the UTC timezone i.e. December 20, 2024 / 11:20 pm
+  * You can use the screenshot below for reference
+<img width="1747" alt="Screenshot 2024-12-20 at 12 06 26" src="https://github.com/user-attachments/assets/97c8b025-91d5-456e-9c58-b50bbecafa50" />
+6. In the notice you can find a link to the settings page, click it.
+7. Select different date, time and timezone settings than before. Don't forget to save your changes:
+ * Timezone: Madrid (or you can set a different timezone for your convenience)
+ * Date Format: `d/m/Y` i.e. 20/12/2024
+ * Time Format: `H:i` i.e. 12:20
+8. Navigate again to WP Admin > Payments > Transactions
+9. Check that the notice for merchants no longer appear and the `Date` column in the transactions list displays the date and time in the expected `d/m/Y / H:i` format and the UTC timezone i.e. 20/12/2024 / 12:20 pm. Please make sure to check the date displayed time is in the correct timezone.
+
 
