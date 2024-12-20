@@ -103,6 +103,7 @@ We are going to test that date and times format follow the user preferences.
   * The date column in the transactions list displays the date and time in the expected `F j, Y / g:i` format and the UTC timezone i.e. December 20, 2024 / 11:20 pm
   * You can use the screenshot below for reference
 <img width="1747" alt="Screenshot 2024-12-20 at 12 06 26" src="https://github.com/user-attachments/assets/97c8b025-91d5-456e-9c58-b50bbecafa50" />
+
 6. In the notice you can find a link to the settings page, click it.
 7. Select different date, time and timezone settings than before. Don't forget to save your changes:
  * Timezone: Madrid (or you can set a different timezone for your convenience)
