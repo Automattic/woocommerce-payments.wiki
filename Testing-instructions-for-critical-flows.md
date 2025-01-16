@@ -657,10 +657,10 @@ Perform all the steps as for the classic checkout described above (except the no
 1. A full-screen loading screen will open, and you will need to wait a couple of seconds (30 seconds max):
 ![Screenshot 2024-09-09 at 17 27 10](https://github.com/user-attachments/assets/a3ee049c-2eeb-4a89-99d6-9b1751995e7e)
 1. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** are **enabled**
-![Screenshot 2024-09-09 at 17 29 54](https://github.com/user-attachments/assets/edd2ee4a-ec35-4211-bfa9-158769eeb615)
-1. There should be a notice at the top of the page about the account being in sandbox mode. Click the "set up a live WooPayments account" link in the notice. It will open a popup titled "Set up live payments on your store"; click the "Continue setup" button:
-![MlVQKn.png](https://github.com/user-attachments/assets/90124a27-8972-456b-9f5b-e840f1e6b769)
-![Vn1agM.png](https://github.com/user-attachments/assets/aa10785d-c584-456e-8021-3d5b2bf5c0dd)
+![Screenshot 2024-09-09 at 17 29 54](https://github.com/user-attachments/assets/c0f506a0-fe2a-4233-9425-76bb022b79e5)
+1. There should be a notice at the top of the page about the account being in sandbox mode. Click the "activate your WooPayments account" link in the notice. It will open a popup titled "Activate payments on your store"; click the "Activate payments" button:
+![MlVQKn.png](https://github.com/user-attachments/assets/fb381944-0577-40df-a560-1d8aad5574cc)
+![Vn1agM.png](https://github.com/user-attachments/assets/8bddec3d-b66f-4944-9464-f7a51580dead)
 1. You should be redirected to the WooPayments onboarding wizard.
 ![u2CzQJ.png](https://github.com/user-attachments/assets/2c2caf89-7a2b-4127-8158-c1cf13eb7be8)
 1. Select "Company" for the "What type of legal entity is your business?" field and "Sole proprietorship" for the "What category of legal entity identify your business?" field. Finish the wizard and choose any value for the rest of the fields.
@@ -715,8 +715,8 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
   - there is no "Enable test mode" checkbox, but you see a notice with "WooPayments is in sandbox mode" and a "Set up payments" button;
   - "Credit/Debit Card" is checked/enabled in the "Payments accepted on checkout" section, under Payments methods.
 ![Screenshot 2024-09-09 at 16 56 09](https://github.com/user-attachments/assets/ec071ce4-bc39-4fb5-ad9f-08a318cc4062)
-1. Click on the "Set up payments" button in the "WooPayments is in sandbox mode" notice, and you should be presented with a modal titled "Set up live payments on your store". Click the "Continue setup" button.
-![Screenshot 2024-09-09 at 17 01 17](https://github.com/user-attachments/assets/b1c09cb1-2c81-4a62-899d-39d9978f5774)
+1. Click on the "Set up payments" button in the "WooPayments is in sandbox mode" notice, and you should be presented with a modal titled "Activate payments on your store". Click the "Activate payments" button.
+![Screenshot 2024-09-09 at 17 01 17](https://github.com/user-attachments/assets/e39f50d4-dba5-4459-aec0-79e6abdc30d0)
 1. After a couple of seconds, you should be redirected to the WooPayments onboarding wizard to start a new onboarding process:
 ![Screenshot 2024-09-09 at 17 05 02](https://github.com/user-attachments/assets/cc3ca30e-19a7-4834-8614-a8287730fa7c)
 
