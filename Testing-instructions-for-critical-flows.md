@@ -697,7 +697,7 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 1. You should be redirected to the onboarding wizard. Click on the "Verify business details" button to open the WooPayments onboarding wizard. The "Business location" should be "United States".
 ![onboarding wizard - business location.png](https://github.com/user-attachments/assets/8b99b853-a2e9-4a7a-a619-39589c5b7688)
 1. Complete the WooPayments onboarding wizard by selecting any option you want for the requested fields, and you will be redirected to the Stripe embedded KYC flow.
-![stripe embedded kyc - initial.png](https://github.com/user-attachments/assets/893c48c0-1ee0-4045-9625-0e055751f455)
+![stripe embedded kyc - initial.png](https://github.com/user-attachments/assets/91669bb2-901c-4609-9c04-00c791c617b2)
 1. You should see a "Test mode" badge. Use test data helpers (where available) and complete the Stripe KYC.
 ![stripe embedded kyc - otp popup test.png](https://github.com/user-attachments/assets/1d7a78ef-8a91-41db-a9bb-ce2b1401b0c0)
 1. After the Stripe KYC flow completion, you should be redirected back to your site's **Payments > Overview** page. Depending on the information you've provided, you may see a modal titled "You're ready to sell" - click on "Start selling":
@@ -722,21 +722,24 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 1. Make sure the WCPay Dev Tools plugin is activated and that `dev mode` is enabled when clicking on the WCPay Dev main menu item:
 ![LZZ9k7.png](https://github.com/user-attachments/assets/6a0094ca-72ba-4cb1-9a71-a96433d55d43)
 1. Click on the "WooCommerce" main menu item and you will be redirected to the WooCommerce setup wizard. Click on the "Skip guided setup" link:
-![K4vYGL.png](https://github.com/user-attachments/assets/7037634a-b290-4065-9f94-51fbc2f6e8ca)
+![K4vYGL.png](https://github.com/user-attachments/assets/4eef5566-ca3b-4213-825b-470a52528811)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
 1. Go to the WooCommerce > Home page, and click on the **Get paid with WooPayments** task (it may have a discount badge associated with it):
 ![Screenshot 2024-09-09 at 18 30 54](https://github.com/user-attachments/assets/02401951-a119-469d-9464-94c4bf61d4f3)
-1. After a couple of seconds WooPayments is installed and activated, and you are redirected to the WPCOM connection setup screens. Click on the "Connect" button and connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
-![qEOpdG.png](https://github.com/user-attachments/assets/838f65ec-9b1e-4c8f-8065-653062ab7b63)
+1. You should be navigated to the WooPayments welcome page. Click Install WooPayments for free:
+![wcpay-welcome-page.png](https://github.com/user-attachments/assets/bdad1ac9-ed2e-4dc2-a7b3-8b1259cd88ac)
+1. After a couple of seconds WooPayments is installed and activated, and you are redirected to the WPCOM connection setup screens. Click on the "Connect to WordPress.com" button and connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
+![qEOpdG.png](https://github.com/user-attachments/assets/e3b7d912-e286-4479-9818-3c82309281fd)
 1. Once you approved your site WPCOM connection, you will be redirected to the WooPayments setup wizard:
-![1wTptN.png](https://github.com/user-attachments/assets/bb8d852b-0a05-4ece-930f-5430cf959711)
-1. Complete the WooPayments wizard, and you will be redirected to the Stripe KYC wizard/flow.
+![1wTptN.png](https://github.com/user-attachments/assets/b3582136-c107-48e8-af16-7331b4ec8add)
+1. Complete the WooPayments wizard, and you will be redirected to the Stripe KYC embedded flow.
+![stripe embedded kyc - initial.png](https://github.com/user-attachments/assets/91669bb2-901c-4609-9c04-00c791c617b2)
 1. You should see a "Test mode" badge. Use test data helpers (where available) and complete the Stripe KYC.
-![Screenshot 2024-09-09 at 16 49 06](https://github.com/user-attachments/assets/5daf9087-d6ff-4ddc-a8b8-b6cac76be8af)
+![stripe embedded kyc - otp popup test.png](https://github.com/user-attachments/assets/bfe088b3-2d71-4342-b0fe-0bb69d7e1388)
 1. After the Stripe KYC flow completion, you should be redirected back to your site's **Payments > Overview** page.
 1. Confirm the account is created and its status displayed:
-![HyITq6.png](https://github.com/user-attachments/assets/a062106c-cd91-43a5-80ae-e5767dd908ae)
+<img width="1728" alt="Screen Shot 2025-01-17 at 14 24 57" src="https://github.com/user-attachments/assets/0d4879b6-e625-4319-a6e0-5fb6eee1e6be" />
 
 ## Onboard via WooCommerce Payments Settings
 
