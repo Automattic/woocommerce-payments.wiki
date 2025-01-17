@@ -37,3 +37,19 @@ https://github.com/Automattic/woocommerce-payments/pull/10136
 <img width="1696" alt="image" src="https://github.com/user-attachments/assets/9589e66b-9e37-4438-9603-8fbc921817e3" />
 
 * You should get redirected to the overview page
+
+# Added currency code to fee breakdown when currency symbol is same
+
+https://github.com/Automattic/woocommerce-payments/pull/10138
+
+1. Set your store's default currency to **USD**.
+2. Enable multi-currency and add **EUR** and **CAD** to your store.
+3. Place an order in **USD** and check the order notes:
+   - The fee breakdown should display the currency symbol without the currency code.
+   - Verify the same in the transaction details page by clicking the intent ID in the order note.
+4. Place an order in **EUR** and check the order notes:
+   - The fee breakdown should display the currency symbol without the currency code.
+   - Verify the same in the transaction details page by clicking the intent ID in the order note.
+5. Place an order in **CAD** and check the order notes:
+   - The fee breakdown should show both the **CAD** and **USD** currency codes alongside their respective symbols in the relevant sections.
+   - Verify the same in the transaction details page by clicking the intent ID in the order note.
