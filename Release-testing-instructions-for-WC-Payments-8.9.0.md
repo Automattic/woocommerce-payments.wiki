@@ -53,3 +53,30 @@ https://github.com/Automattic/woocommerce-payments/pull/10138
 5. Place an order in **CAD** and check the order notes:
    - The fee breakdown should show both the **CAD** and **USD** currency codes alongside their respective symbols in the relevant sections.
    - Verify the same in the transaction details page by clicking the intent ID in the order note.
+
+# Branding updates in WooPayments
+
+https://github.com/Automattic/woocommerce-payments/pull/10165
+
+* Reset the WooPayments account if you have one using overview page
+* Navigate to Payments Connect page `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fconnect`. Take a look at the logo, it should match the Figma design 
+
+<img width="1477" alt="image" src="https://github.com/user-attachments/assets/275111c4-fd4a-438b-bdfd-10e970f54d25" />
+
+* Click Verify business details, you should get redirected to MOX. Check that Woo logo is updated.
+
+<img width="1728" alt="image" src="https://github.com/user-attachments/assets/c5a4a389-217c-4b0d-a524-28fb7e0a66eb" />
+
+* Put the next params: Individual, Software, More than 100M and more than 6 months (to get non-progressive account).
+* Proceed with Stripe embedded KYC and get redirected to the overview page
+* Navigate to the WooPayments settings. Check that there is no WooPayments banner
+
+<img width="1477" alt="image" src="https://github.com/user-attachments/assets/36d5ac3b-1550-4cc5-9b9a-2cae88b5e7ca" />
+
+* Scroll down to Express Checkouts. Check WooPay icon
+
+<img width="1160" alt="image" src="https://github.com/user-attachments/assets/d3289790-0c97-4ece-b6f9-949d71306b52" />
+
+* Click Customize on WooPay. Check that no banner exists there too and WooPay icon is updated
+
+<img width="1475" alt="image" src="https://github.com/user-attachments/assets/6fdbfed0-cbe7-4a49-b1eb-8f7ea3fd9fcb" />
