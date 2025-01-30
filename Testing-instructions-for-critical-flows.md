@@ -152,9 +152,13 @@ Testing Instructions
 
 - Have WooPayments installed and configured
 - Have some other Credit Card Payment method installed and configured (e.g.: WC Stripe)
+- Enable additional payment method in the WooPayments settings (e.g.: Klarna, or Afterpay, or Affirm, or P24, or any of the above)
 - Log in as a customer
 - Go to My account > Payment Methods
 - Click on Add Payment Method
+- Observe that "Credit card / debit card" should be the only WooPayments payment method displayed
+  - Payment methods from other plugins (e.g.: WC Stripe) should still be available
+  - Klarna, or Afterpay, or Affirm, or P24, or any of the WooPayments payment methods should not be displayed 
 - Fill the other gateway Credit Card details
 - Try to submit
 - The error "Your card number is incomplete" should not show up
