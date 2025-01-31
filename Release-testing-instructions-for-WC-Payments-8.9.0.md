@@ -61,7 +61,8 @@ https://github.com/Automattic/woocommerce-payments/pull/10165
 * Reset the WooPayments account if you have one using overview page
 * Navigate to Payments Connect page `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fconnect`. Take a look at the logo, it should match the Figma design 
 
-<img width="1477" alt="image" src="https://github.com/user-attachments/assets/275111c4-fd4a-438b-bdfd-10e970f54d25" />
+<img width="853" alt="Screenshot 2025-01-31 at 16 16 56" src="https://github.com/user-attachments/assets/5c465459-6ccd-4092-9969-a06c37e9f781" />
+
 
 * Click Verify business details, you should get redirected to MOX. Check that Woo logo is updated.
 
@@ -75,8 +76,7 @@ https://github.com/Automattic/woocommerce-payments/pull/10165
 
 * Scroll down to Express Checkouts. Check WooPay icon
 
-<img width="1160" alt="image" src="https://github.com/user-attachments/assets/d3289790-0c97-4ece-b6f9-949d71306b52" />
+<img width="1106" alt="Screenshot 2025-01-31 at 16 22 09" src="https://github.com/user-attachments/assets/3c36273d-7f3d-4079-af6e-1f8371a1096d" />
 
 * Click Customize on WooPay. Check that no banner exists there too and WooPay icon is updated
-
-<img width="1475" alt="image" src="https://github.com/user-attachments/assets/6fdbfed0-cbe7-4a49-b1eb-8f7ea3fd9fcb" />
+<img width="1758" alt="Screenshot 2025-01-31 at 16 22 30" src="https://github.com/user-attachments/assets/f432db65-b78a-437e-9798-6ec81f4538ec" />
