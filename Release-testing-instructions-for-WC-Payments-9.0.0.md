@@ -2,7 +2,7 @@
 
 https://github.com/Automattic/woocommerce-payments/pull/10211
 
-* Open Payments → Transactions list view and click on the Download button
+* Open Payments → Transactions list view and click on the Export button
 * A notice as below is displayed
 <img width="582" alt="image" src="https://github.com/user-attachments/assets/e887fc08-8b7d-40a8-8699-8418defa4ee2" />
 
