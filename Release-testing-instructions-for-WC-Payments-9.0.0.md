@@ -35,7 +35,7 @@ https://github.com/Automattic/woocommerce-payments/pull/10314
 
 ![image](https://github.com/user-attachments/assets/ba919daa-34c7-419e-a273-0ea5a0876dae)
 
-* You'll get redirected to the overview page. You will see the embedded notifications component which may look different within few minutes but eventually it'll look like this. The component loading takes few seconds, but that's how it works on https://furever.dev. Theoretically we could use some loader, but I guess it's OK like this.
+* You'll get redirected to the overview page. You will see the embedded notifications component which may look different within few minutes but eventually it'll look like this. The Stripe spinner should be present while the component is loading.
 
 ![image](https://github.com/user-attachments/assets/e4d760fc-bec3-4df4-ab9c-79cc42ac81ba)
 
@@ -60,7 +60,7 @@ https://github.com/Automattic/woocommerce-payments/pull/10314
 
 ![image](https://github.com/user-attachments/assets/e6039afd-6317-4f8f-b5a0-40a7252a44f4)
 
-* Reload it manually. All should be green now.
+* Reload it manually. All should be green now. The loader shouldn't be shown.
 
 ![image](https://github.com/user-attachments/assets/13d1298d-f3c9-4127-afa0-0c20e19aff11)
 
