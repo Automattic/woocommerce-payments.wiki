@@ -636,7 +636,7 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Click on the **Agree and submit** button, and you will see "Thanks for adding information to set up your account..." notice and then in a few seconds get redirected to the **Payments > Overview** page (with the menu 'Payments' active).
 1. You will see a popup window asking you if you want to setup payments and payouts or just enable payments. Click on "Start selling" and the popup window will close:
 ![overview - ready to sell modal.png](https://github.com/user-attachments/assets/9994694f-3b72-4e46-b706-b21c9d89461d)
-1. Go to the **Account details** page section and make sure that **Payments** are **enabled**. Click on the "Start receiving payouts" button from the "Verify your bank account to start receiving payouts" task, and you should be redirected to the Stripe KYC again (also embedded):
+1. Go to the **Account details** page section and make sure that **Payments** are **enabled**. Click on the "Update" button from the Stripe notification banner embedded component:
 ![overview - setup deposits.png](https://github.com/user-attachments/assets/4432c263-0b5c-4a17-9ed1-7bd5312adf33)
 1. Provide all the details asked during the Stripe KYC, such as full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Confirm" button.
 1. Refresh the Payments > Overview page. Check that both Payments and Payouts are enabled. Please note that it may take around 30 seconds to a minute for platform webhooks to arrive at your test store; in that case, you need to wait and refresh the page.
