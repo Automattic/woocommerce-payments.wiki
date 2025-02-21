@@ -639,7 +639,9 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Go to the **Account details** page section and make sure that **Payments** are **enabled**. Click on the "Update" button from the Stripe notification banner embedded component:
 ![overview - setup deposits.png](https://github.com/user-attachments/assets/4432c263-0b5c-4a17-9ed1-7bd5312adf33)
 1. Provide all the details asked during the Stripe KYC, such as full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Confirm" button.
-1. Refresh the Payments > Overview page. Check that both Payments and Payouts are enabled. Please note that it may take around 30 seconds to a minute for platform webhooks to arrive at your test store; in that case, you need to wait and refresh the page.
+1. Refresh the Payments > Overview page using the notice below:
+![image](https://github.com/user-attachments/assets/3f107fc5-28ad-4eed-97aa-29967520e953)
+1. Check that both Payments and Payouts are enabled. Please note that it may take around 30 seconds to a minute for platform webhooks to arrive at your test store; in that case, you need to wait and refresh the page.
 ![overview - complete.png](https://github.com/user-attachments/assets/776b055d-619b-4319-bcda-3cc3459695e7)
 
 ## Onboard via Payments Connect as a builder
