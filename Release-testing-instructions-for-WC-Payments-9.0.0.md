@@ -56,11 +56,11 @@ https://github.com/Automattic/woocommerce-payments/pull/10314
 
 ![image](https://github.com/user-attachments/assets/ac2a7ce3-a788-4b26-a93a-9bad5e590017)
 
-* The component will disappear, but unfortunately it does not reload the page. 
+* The component will disappear, and the notice indicating that the page needs to be refreshed will appear. 
 
 ![image](https://github.com/user-attachments/assets/e6039afd-6317-4f8f-b5a0-40a7252a44f4)
 
-* Reload it manually. All should be green now. The loader shouldn't be shown.
+* Click Refresh or reload it manually. All should be green now. The loader shouldn't be shown.
 
 ![image](https://github.com/user-attachments/assets/13d1298d-f3c9-4127-afa0-0c20e19aff11)
 
@@ -87,6 +87,7 @@ https://github.com/Automattic/woocommerce-payments/pull/10314
 
 ![image](https://github.com/user-attachments/assets/86e658b2-bbc6-4cb9-91ec-13aaa055a0dc)
 
-* The notice shouldn't be there anymore. Reload the page. Should be all green now.
+* The component shouldn't be there anymore. Reload the page or click refresh. Should be all green now.
 
-<img width="783" alt="image" src="https://github.com/user-attachments/assets/ecc61f92-eef8-4080-b334-fe8c50c00f1d" />
+![image](https://github.com/user-attachments/assets/20791734-dbdd-44ac-bc45-6b23247f7149)
+![image](https://github.com/user-attachments/assets/ecc61f92-eef8-4080-b334-fe8c50c00f1d)
