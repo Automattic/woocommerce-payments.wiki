@@ -3,6 +3,9 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 > [!important]
 > We have renamed "deposit" to "payout" yet the screen captures below may show "payout" or "deposit" interchangeably.
 
+> [!important]
+> We are currently rolling out a new Payment Settings experience, which will be fully released in Woo 9.9. In the meantime, please follow [this guide](https://github.com/Automattic/woocommerce-payments/wiki/How-to-toggle-experimental-features-in-WooCommerce) to disable the `reactify-classic-payments-settings` flag BEFORE testing the critical flows.
+
 ## Reference
 
 ### Shopper
