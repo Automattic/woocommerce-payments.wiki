@@ -12,7 +12,7 @@
 | Shopper   | Checkout           | [Payment request button checkout](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#checkout-with-payment-request).                                                 |:white_check_mark:    |
 | Shopper   | Account            | [Add a new payment method to an existing subscription](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#test-add-a-new-payment-method-to-an-existing-subscription)                             | :white_check_mark:   |
 | Shopper   | Checkout           | [Add credit card using other payment methods](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#add-credit-card-using-other-payment-gateways)                                      | :white_check_mark:   |
-| Other     | Other              | Other tests you may find necessary for this release                              |    |
+| Other     | Other              | Other tests you may find necessary for this release                              |  :white_check_mark:  |
 
 
 
