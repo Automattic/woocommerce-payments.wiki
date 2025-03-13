@@ -878,7 +878,6 @@ _Note: this flow downloads and installs the latest plugin version from WordPress
 3. Observe the page content, it should be similar to this screenshot: ![](![aNudUhozdn.png](https://user-images.githubusercontent.com/1527164/188526576-402bb7b3-1636-4eb8-8336-75a4dbf4ef21.png))
 4. Ensure the timeline contains similar entries.
 5. Ensure the data (order total, fees, dates, and card number) are matching between all 4 blocks.
-6. Ensure that the "Transaction breakdown" block displays the correct fee, and, in the case of shoppers' currency being different from the store currency, a correct conversion rate.
 
 ## View payouts
 
