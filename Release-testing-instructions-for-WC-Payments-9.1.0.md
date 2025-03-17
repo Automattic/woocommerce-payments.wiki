@@ -43,3 +43,24 @@ PR: https://github.com/Automattic/woocommerce-payments/pull/10453 (feel free to 
     * Upon renewal processing attempt, the order should be expectedly put `On hold` and once you navigate to the link in the renewal order email sent to the shopper, you should be able to successfully renew order with a 3DS card
     * Perform the same test, but change to a non-3DS card during renewal order
 
+
+### Fix: WooPayments gateways are always ordered as a group on the checkout page
+PR: https://github.com/Automattic/woocommerce-payments/pull/10485 (feel free to ping @timur on Slack if any questions)
+
+* WooPayments at the beginning
+    * Set WooPayments as the first payment method under WooCommerce Core > Settings > Payments
+    * Enable other payment gateways such as Cash on delivery etc.
+* Refresh the settings page:
+    * Reload the WooCommerce payments settings page.
+    * Verify that WooPayments is positioned as the first gateway in the list.
+* Go to the checkout page (via shortcode or blocks) and confirm that WooPayments is displayed as the first payment option.
+* Activate LPMs and/or APMs within WooPayments.
+* Ensure that the LPMs/APMs appear immediately after the main card gateway and before any other gateways.
+
+#### WooPayments is in the middle
+* Set WooPayments in between other gateways in WooCommerce Core payments settings
+* Navigate to the shortcode/blocks checkout and confirm WooPayments gateways are placed between other plugins 
+
+#### WooPayments at the end
+* Set WooPayments at the end of order in WooCommerce Core payments settings
+* Navigate to the shortcode/blocks checkout and confirm WooPayments gateways are placed after other plugins
