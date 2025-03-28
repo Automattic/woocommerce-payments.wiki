@@ -36,4 +36,12 @@ Testing instructions (taken from the pull request):
 >[!NOTE]
 > When Shopper tries to renew a subscription themselves it appears to go into the different flow and creates a new order in the correct WooPayments mode and is unaffected by this change.
 
+### Add pending refund notes 
 
+PR https://github.com/Automattic/woocommerce-payments/pull/10600
+
+* Use cards here to pay for a few orders https://docs.stripe.com/testing?testing-method=card-numbers#refunds 
+* Go to the WP Admin order page, try to do refund for an order. 
+* Similarly, go to the recent transactions with the mentioned cards under Payments > Transaction, and try to do refund: 
+![Markup on 2025-03-28 at 11:14:05](https://github.com/user-attachments/assets/4948b2c0-6e62-4c12-9dc8-c4aace0852dd)
+* Expect: all respective pending, succeeded, failed notes are added into the order. After a pending note, there may be a wait from a few to 10 minutes so that either succeeded or failed notes are added. 
