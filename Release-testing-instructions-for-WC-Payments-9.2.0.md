@@ -45,3 +45,12 @@ PR https://github.com/Automattic/woocommerce-payments/pull/10600
 * Similarly, go to the recent transactions with the mentioned cards under Payments > Transaction, and try to do refund: 
 ![Markup on 2025-03-28 at 11:14:05](https://github.com/user-attachments/assets/4948b2c0-6e62-4c12-9dc8-c4aace0852dd)
 * Expect: all respective pending, succeeded, failed notes are added into the order. After a pending note, there may be a wait from a few to 10 minutes so that either succeeded or failed notes are added. 
+
+### Remove fraud protection discoverability and update tour
+
+PRs https://github.com/Automattic/woocommerce-payments/pull/10558 and https://github.com/Automattic/woocommerce-payments/pull/10636
+
+- Go to **Payments → Settings** and scroll down until you see the fraud settings
+- The tour should be displayed
+- Expect for PR 10558: Confirm that all the steps point to their appropriate reference in desktop and mobile modes.
+- Expect for PR 10636: after finishing the tour, refresh the page and revisit this section again, the tour does not display. 
