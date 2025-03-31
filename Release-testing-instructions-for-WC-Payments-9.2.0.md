@@ -54,3 +54,23 @@ PRs https://github.com/Automattic/woocommerce-payments/pull/10558 and https://gi
 - The tour should be displayed
 - Expect for PR 10558: Confirm that all the steps point to their appropriate reference in desktop and mobile modes.
 - Expect for PR 10636: after finishing the tour, refresh the page and revisit this section again, the tour does not display. 
+
+### Notices about Stripe Billing and Manual capture incompatibilites
+
+ - Pull request: https://github.com/Automattic/woocommerce-payments/pull/10655
+
+* Ensure that WooPayments and WooCommerce Subscriptions are installed and active, and shop country is US.
+* "Enable Stripe Billing for future subscriptions should be visible in the WooPayments settings. Scroll down to the "Advanced settings" block.
+* Verify that "Enable manual capture" setting can be enabled and disabled when the Stripe Billing option is not active.
+* Verify that "Enable Stripe Billing for future subscriptions" can be enabled and disabled when "Enable manual capture" setting is not active.
+* Activate "Enable manual capture" setting.
+* Try to activate "Enable Stripe Billing for future subscriptions". The modal should appear, and the setting won't be activated.
+
+<img width="613" alt="image" src="https://github.com/user-attachments/assets/20862693-0507-4a81-afde-a058823e51f4" />
+
+* Deactivate "Enable manual capture" setting.
+* Activate "Enable Stripe Billing for future subscriptions".
+* Try to activate "Enable manual capture" setting. It should be disabled and the warning notice saying "Manual capture is not available when Stripe Billing is active." should appear under it.
+
+<img width="667" alt="image" src="https://github.com/user-attachments/assets/b5e02584-850c-495f-baa3-254a93e7db14" />
+
