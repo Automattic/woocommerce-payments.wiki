@@ -80,3 +80,12 @@ PRs https://github.com/Automattic/woocommerce-payments/pull/10558 and https://gi
 
 <img width="667" alt="image" src="https://github.com/user-attachments/assets/b5e02584-850c-495f-baa3-254a93e7db14" />
 
+### Add back link for tertiary+ level pages in WooPayments settings
+
+* Navigate to WooPayments settings.
+* Navigate to WooPay settings. Click back button and check that you have been navigated to the WooPayments settings.
+![image](https://github.com/user-attachments/assets/989422e5-7fdc-4c0e-81d6-fa8dc3448ada)
+* Navigate to ApplePay / GooglePay settings. Click back button and check that you have been navigated to the WooPayments settings.
+![image](https://github.com/user-attachments/assets/8edcb6cf-194e-4d1c-9052-fe8c56f8c1c8)
+* Click back button and check that you have been navigated to the Settings -> Payments.
+![image](https://github.com/user-attachments/assets/a67c21ba-4c82-4a77-8f8b-cfcc85b0f980)
