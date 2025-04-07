@@ -649,8 +649,7 @@ Perform all the steps as for the classic checkout described above (except the no
 
 ## Onboard via Payments Connect as a builder
 
-1. Create _a fresh site_ with just WooCommerce, **NOT also the WCPay Dev Tools plugin** - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?shortlived&nojetpack&woocommerce)). Go to the site's WordPress admin dashboard.
-1. Click on the "WooCommerce" main menu item, and you will be redirected to the WooCommerce setup wizard. Click on the "Skip guided setup" link:
+1. Create _a fresh site_ with WooCommerce and the WCPay Dev Tools plugin ([link to latest zip](https://github.com/Automattic/woocommerce-payments-dev-tools-ci/releases/latest/download/woocommerce-payments-dev-tools-trunk.zip)) - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?shortlived&nojetpack&woocommerce&woocommerce-payments-dev-tools)). Go to the site's WordPress admin dashboard.
 ![skip-guided-setup.png](https://github.com/user-attachments/assets/e73b12fd-165d-4dd4-b5a3-8c8d69711f3c)
 1. Choose "United States" as your business location (the US state doesn't matter) and click on "Go to my store":
 ![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
