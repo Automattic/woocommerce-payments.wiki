@@ -43,7 +43,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### Merchant
 * [Open admin area as non-admin](#open-admin-area-as-non-admin)
-* [Onboard via WooCommerce Payments Settings](#onboard-via-woocommerce-payments-settings)
+* [Onboard via WooCommerce Settings](#onboard-via-woocommerce-payments-settings)
 * [Onboard via Payments Connect](#onboard-via-payments-connect)
 * [Onboard via Payments Connect as a builder](#onboard-via-payments-connect-as-a-builder)
 * [Manual plugin installation and setup](#manual-plugin-installation)
@@ -608,7 +608,7 @@ Perform all the steps as for the classic checkout described above (except the no
 5. Make sure no error shows up
 6. Keep this tab open and execute again steps 3 and 4 while doing the [onboarding](#onboard-via-woocommerce-setup-wizard) as an admin on another tab/browser repeat again after onboarding
 
-## Onboard via WooCommerce Payments Settings
+## Onboard via WooCommerce Settings
 
 1. Create _a fresh site_ with WooCommerce and the WCPay Dev Tools plugin ([link to latest zip](https://github.com/Automattic/woocommerce-payments-dev-tools-ci/releases/latest/download/woocommerce-payments-dev-tools-trunk.zip)) - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?shortlived&nojetpack&woocommerce&woocommerce-payments-dev-tools)). Go to the site's WordPress admin dashboard.
 1. Install the WooPayments plugin using the latest zip using the Plugins menu item. Don't activate it yet.
