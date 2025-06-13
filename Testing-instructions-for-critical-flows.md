@@ -664,9 +664,9 @@ Perform all the steps as for the classic checkout described above (except the no
 ![mox-stripe-init](https://github.com/user-attachments/assets/7e6be218-2989-4bf9-ab21-cd6cdc9a2d5c)
 1. Click Use test phone number and Use test code in the OTP modal:
 ![mox-stripe-init-popup](https://github.com/user-attachments/assets/909d34bf-4010-4266-afd2-f33b93065b3f)
-1. You will land on the Stripe KYC first step. Use test data helpers (where available) and complete the Stripe KYC.
+1. Complete the Stripe KYC by providing all the details asked in multiple steps, such as full name, email, date of birth, full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Agree and submit" button.
 ![stripe-kyc](https://github.com/user-attachments/assets/c046d947-80e2-4578-b20c-d391e06e5a9b)
-1. After the Stripe KYC flow completion, you should be redirected back to your site's **Payments > Overview** page. Confirm the account is created and its status displayed:
+1. In a few seconds you will get redirected to the **Payments > Overview** page. Confirm the account is created and its status displayed:
 ![overview-page](https://github.com/user-attachments/assets/0fc80881-59da-40f6-87e5-578a5007b371)
 1. Navigate to WooPayments settings. Check that selected payment methods were transferred to live account:
 ![pms-transferred-to-live-account](https://github.com/user-attachments/assets/826f9d1b-afdc-47bc-b990-aebaad13bd26)
@@ -674,75 +674,50 @@ Perform all the steps as for the classic checkout described above (except the no
 ## Onboard via Payments Connect
 
 1. Create _a fresh site_ with WooCommerce and the WCPay Dev Tools plugin ([link to latest zip](https://github.com/Automattic/woocommerce-payments-dev-tools-ci/releases/latest/download/woocommerce-payments-dev-tools-trunk.zip)) - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?shortlived&nojetpack&woocommerce&woocommerce-payments-dev-tools)). Go to the site's WordPress admin dashboard.
+1. Install and activate the WooPayments plugin using the latest zip using the Plugins menu item.
 1. Make sure the WCPay Dev Tools plugin is activated and that `dev mode` is enabled when clicking on the WCPay Dev main menu item:
 ![LZZ9k7.png](https://github.com/user-attachments/assets/6a0094ca-72ba-4cb1-9a71-a96433d55d43)
 1. Click on the "WooCommerce" main menu item and you will be redirected to the WooCommerce setup wizard. Click on the "Skip guided setup" link:
-![skip-guided-setup.png](https://github.com/user-attachments/assets/b45a47dd-aa43-4e7b-b241-644194f8d6dc)
+![onboarding-wizard](https://github.com/user-attachments/assets/18d7cdba-4d8c-4b74-b649-cb20b22cb89e)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
-![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
-1. Go to **Plugins > Add New** on your WordPress site. Click on **Upload plugin** and upload the current WooPayments testing plugin .zip file. Activate the installed WooPayments plugin.
-1. Click on the **Payments** menu item to go to the **Payments Connect** page. Make sure you see a notice that "Sandbox mode is enabled, only test accounts will be created."
+![onboarding-wizard-2](https://github.com/user-attachments/assets/1f07418d-6cec-4950-a57d-975b0643f88b)
+1. Type `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fconnect` to see the **Payments Connect** page. Make sure you see a notice that "Sandbox mode is enabled, only test accounts will be created."
+![connect page](https://github.com/user-attachments/assets/5b6072f8-d543-4ec1-94a0-18864af59351)
 1. Click on the **Connect your store** button, and you should be asked to connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
 ![Jetpack popup](https://github.com/user-attachments/assets/d118e29d-98de-4032-9cd2-66f83d751a22)
 1. Once you approved your site WPCOM connection, you will be redirected to the WooPayments setup wizard:
-![Onboarding Wizard.png](https://github.com/user-attachments/assets/f6c216fb-3224-4c14-abce-3db6772eac5b)
-1. You should now see the step asking for business details, such as country, business type and business industry. Some fields might be prefilled. Fill in all the fields and make sure that for the business legal structure field (labeled **What type of legal entity is your business?**) you choose the **Individual** select option. You should also see the wizard asking for an estimated annual ecommerce revenue and timeline for taking your store live. Choose the **Less than 250k** option for the select field labeled with **What is your estimated annual ecommerce revenue (USD)?**, and **Within 1 month** for the select field labeled with **What is the estimated timeline for taking your store live?**. Click on **Continue**.
-![Onboarding Wizard - final step](https://github.com/user-attachments/assets/d1292ceb-252a-4ff0-8639-5496eb31b055)
-1. You should see a loading and then the following screen:
-![stripe kyc - initial](https://github.com/user-attachments/assets/7ec9a675-71cd-424a-b29f-1e4e67b15a69)
-1. Click `Add Information`. A pop-up should appear. Enter the test phone number, an email address, and then use the test 2FA code. After clicking continue, the pop-up will close and you should see a screen similar to the following as part of the WooPayments onboarding:
-![stripe kyc - personal step](https://github.com/user-attachments/assets/7144ec90-8131-4c93-bddd-a08e7cfd0334)
-1. Click `X` in the top right corner to exit the onboarding early.
+![mox](https://github.com/user-attachments/assets/b5bd9999-187f-476b-8a57-0af0c75d08e9)
+1. You should now see the step asking for business details, such as country, business type and business industry. Some fields might be prefilled. Fill in all the fields and make sure that for the business legal structure field (labeled **What type of legal entity is your business?**) you choose the **Individual** select option. Click on **Continue**.
+![mox-filled](https://github.com/user-attachments/assets/ae262f55-7667-4931-934b-1e3d942fd8be)
+1. You will be redirected to the Stripe KYC embedded flow. Click the CTA button:
+![mox-stripe-init](https://github.com/user-attachments/assets/7e6be218-2989-4bf9-ab21-cd6cdc9a2d5c)
+1. Click Use test phone number and Use test code in the OTP modal:
+![mox-stripe-init-popup](https://github.com/user-attachments/assets/909d34bf-4010-4266-afd2-f33b93065b3f)
+1. You will land on the Stripe KYC first step. Click `X` in the top right corner to exit the onboarding early.
+![stripe-kyc](https://github.com/user-attachments/assets/c046d947-80e2-4578-b20c-d391e06e5a9b)
 1. You will be redirected to the **Payments Connect** page. Click on "Finish business details verifications" and you will be redirected to the onboarding page again:
 ![connect page - finish verifications](https://github.com/user-attachments/assets/dcce9892-af16-464b-b032-bce8070653b7)
-1. Complete the onboarding by entering the details (legal name, email, and date of birth).
-1. Click on **Continue**, and you will be taken _directly_ to the last step of the Stripe KYC with an **Agree and submit** button. You _should not be required_ to provide bank account details or other documents, even if on "Payout details" it might say "Information required" for the bank account.
-1. Click on the **Agree and submit** button, and you will see "Thanks for adding information to set up your account..." notice and then in a few seconds get redirected to the **Payments > Overview** page (with the menu 'Payments' active).
-1. You will see a popup window asking you if you want to setup payments and payouts or just enable payments. Click on "Start selling" and the popup window will close:
-![overview - ready to sell modal.png](https://github.com/user-attachments/assets/9994694f-3b72-4e46-b706-b21c9d89461d)
-1. Go to the **Account details** page section and make sure that **Payments** are **enabled**. Click on the "Update" button from the Stripe notification banner embedded component:
-![overview - setup deposits.png](https://github.com/user-attachments/assets/4432c263-0b5c-4a17-9ed1-7bd5312adf33)
-1. Provide all the details asked during the Stripe KYC, such as full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Confirm" button.
-1. Refresh the Payments > Overview page using the notice below:
-![image](https://github.com/user-attachments/assets/3f107fc5-28ad-4eed-97aa-29967520e953)
+1. Complete the Stripe KYC by providing all the details asked in multiple steps, such as full name, email, date of birth, full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Agree and submit" button. In a few seconds you will get redirected to the **Payments > Overview** page.
 1. Check that both Payments and Payouts are enabled. Please note that it may take around 30 seconds to a minute for platform webhooks to arrive at your test store; in that case, you need to wait and refresh the page.
-![overview - complete.png](https://github.com/user-attachments/assets/776b055d-619b-4319-bcda-3cc3459695e7)
+![overview-page](https://github.com/user-attachments/assets/0fc80881-59da-40f6-87e5-578a5007b371)
 
 ## Onboard via Payments Connect as a builder
 
-1. Create _a fresh site_ with WooCommerce and the WCPay Dev Tools plugin ([link to latest zip](https://github.com/Automattic/woocommerce-payments-dev-tools-ci/releases/latest/download/woocommerce-payments-dev-tools-trunk.zip)) - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?shortlived&nojetpack&woocommerce&woocommerce-payments-dev-tools)). Go to the site's WordPress admin dashboard.
-![skip-guided-setup.png](https://github.com/user-attachments/assets/e73b12fd-165d-4dd4-b5a3-8c8d69711f3c)
-1. Choose "United States" as your business location (the US state doesn't matter) and click on "Go to my store":
-![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
-1. Go to **Plugins > Add New** on your WordPress site. Click on **Upload plugin** and upload the current WooPayments testing plugin .zip file. Activate the installed WooPayments plugin.
-1. Click on the **Payments** menu item to go to the **Payments Connect** page. Make sure you **do not** see a notice that "Sandbox mode is enabled, only test accounts will be created."
+1. Create _a fresh site_ with WooCommerce - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?shortlived&nojetpack&woocommerce)). Go to the site's WordPress admin dashboard.
+1. Install and activate the WooPayments plugin using the latest zip using the Plugins menu item.
+1. Click on the "WooCommerce" main menu item and you will be redirected to the WooCommerce setup wizard. Click on the "Skip guided setup" link:
+![onboarding-wizard](https://github.com/user-attachments/assets/18d7cdba-4d8c-4b74-b649-cb20b22cb89e)
+1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
+![onboarding-wizard-2](https://github.com/user-attachments/assets/1f07418d-6cec-4950-a57d-975b0643f88b)
+1. Type `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fconnect` to see the **Payments Connect** page. Make sure you *do not* see a notice that "Sandbox mode is enabled, only test accounts will be created."
 1. Click on the **I'm setting up a store for someone else** section and then click the **Enable sandbox mode** button.
-![connect page - enable sandbox mode.png](https://github.com/user-attachments/assets/5ffdea3d-3494-4305-95b8-5057888a8a43)
-1. A full-screen loading screen will open, and you will need to wait a couple of seconds (30 seconds max):
-![connect page - sandbox mode in progress.png](https://github.com/user-attachments/assets/816c19c3-f981-4c03-9ac2-5213cc483e55)
-1. You will be redirected to the **Payments > Overview** page. Go to the **Account details** page section and make sure that **Payments** and **Payouts** are **enabled**
-![overview page - payments enabled](https://github.com/user-attachments/assets/2382188b-c775-4f42-a80a-e8d8ae3926a2)
-1. There should be a notice at the top of the page about the account being in sandbox mode. Click the "activate your WooPayments account" link in the notice. It will open a popup titled "Activate payments on your store"; click the "Activate payments" button:
-![overview page - sandbox mode notice.png](https://github.com/user-attachments/assets/41e919ed-3143-4dc9-b98e-05e9ed2cba60)
-![overview page - activate payments modal.png](https://github.com/user-attachments/assets/3cedc8f1-17d4-4b36-8d54-7d8ec4facdee)
-1. You should be redirected to the WooPayments onboarding wizard.
-![onboarding wizard - initial.png](https://github.com/user-attachments/assets/cc292193-b762-402f-b900-eb13dd577a5c)
-1. Select "Company" for the "What type of legal entity is your business?" field and "Sole proprietorship" for the "What category of legal entity identify your business?" field. Finish the wizard and choose any value for the rest of the fields.
-![onboarding wizard - company.png](https://github.com/user-attachments/assets/ba30f937-215a-4f02-a23f-3f0b358b6433)
-1. You should see a loading and then the following screen:
-![stripe kyc - initial](https://github.com/user-attachments/assets/e4b52aa8-bc97-498d-96e0-eeeb3b2aab30)
-1. Click "Add information". The pop-up that appeared should not contain test mode indicator. Close popup and click "X":
-![stripe kyc - otp popup](https://github.com/user-attachments/assets/0e6e28f3-6aac-4bfe-b103-9919d18eb6ac).
-1. You should be taken back to your site's Payments Connect page with a notice saying "Please complete your WooPayments setup to process payments."
-![connect page - finish verifications](https://github.com/user-attachments/assets/9457a186-53aa-46b9-85d3-dfdf6047211b)
-1. Click on the "Finish business details verifications" button, and you should be taken to the embedded KYC again, with no "Test mode" badge in the popup.
-1. Close the popup and click "X" again, and you should be again taken back to your site's Payments Connect page with a notice saying "Please complete your WooPayments setup to process payments."
-1. Click on the "Reset account link" and you will be presented with a modal titled "Reset account". Click on the "Yes, reset account" button.
-![connect page - reset account.png](https://github.com/user-attachments/assets/1003cc3a-f6d4-4231-8705-9ee48b7809fd)
-![connect page - reset account modal.png](https://github.com/user-attachments/assets/a16f2c6c-efa3-494f-99c5-eb344d8d0a58)
-1. You should be taken to the Payments Connect page with no notices and with both sections present: the main one with the "Verify business details" button and the "I'm setting up a store for someone else" collapsed section. There may be a promo section between the two.
-![connect page](https://github.com/user-attachments/assets/c7462e1c-d980-4035-bcaf-e6c929a71d7f)
-1. Click on the "Verify business details" button, and you will be directed to the WooPayments onboarding wizard.
+![connect page - sandbox mode](https://github.com/user-attachments/assets/4c4dea5a-caff-465d-a022-985bd8ecf1eb)
+1. Click on the **Connect your store** button, and you should be asked to connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
+![Jetpack popup](https://github.com/user-attachments/assets/d118e29d-98de-4032-9cd2-66f83d751a22)
+1. Once you approved your site WPCOM connection, a full-screen loading screen will open, and you will need to wait a couple of seconds (30 seconds max):
+![image](https://github.com/user-attachments/assets/2bbe267b-23d6-4580-8355-8a3d42bbf072)
+1. Check that both Payments and Payouts are enabled. Please note that it may take around 30 seconds to a minute for platform webhooks to arrive at your test store; in that case, you need to wait and refresh the page. There should be a notice at the top of the page about the account being in sandbox mode.
+![overview-page](https://github.com/user-attachments/assets/0fc80881-59da-40f6-87e5-578a5007b371)
 
 ## Manual plugin installation and setup
 
