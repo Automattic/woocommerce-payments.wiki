@@ -46,6 +46,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Onboard via WooCommerce Settings](#onboard-via-woocommerce-settings)
 * [Onboard via Payments Connect](#onboard-via-payments-connect)
 * [Onboard via Payments Connect as a builder](#onboard-via-payments-connect-as-a-builder)
+* [Onboard via Launch Your Store (LYS)](#onboard-via-launch-your-store-lys)
 * [Manual plugin installation and setup](#manual-plugin-installation)
 * [Plugin update (via plugins page)](#plugin-update-via-plugins-page)
 * [Manual capture](#manual-capture)
