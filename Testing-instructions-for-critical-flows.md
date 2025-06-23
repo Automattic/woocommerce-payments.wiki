@@ -674,7 +674,7 @@ Perform all the steps as for the classic checkout described above (except the no
 
 ## Onboard via Launch Your Store (LYS)
 
-1. Create _a fresh site_ with WooCommerce at least 10.0 RC and the WCPay Dev Tools plugin ([link to latest zip](https://github.com/Automattic/woocommerce-payments-dev-tools-ci/releases/latest/download/woocommerce-payments-dev-tools-trunk.zip)) - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?jetpack-beta&shortlived&nojetpack&woocommerce&woocommerce-payments-dev-tools&branches.woocommerce=release/10.0)). Go to the site's WordPress admin dashboard.
+1. Create _a fresh site_ with WooCommerce at least 10.0 RC and the WCPay Dev Tools plugin ([link to latest zip](https://github.com/Automattic/woocommerce-payments-dev-tools-ci/releases/latest/download/woocommerce-payments-dev-tools-trunk.zip)) - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?jetpack-beta&shortlived&nojetpack&woocommerce&woocommerce-payments-dev-tools&branches.woocommerce=update/cfe-10-nox-lys)). Go to the site's WordPress admin dashboard.
 1. Install the WooPayments plugin using the latest zip using the Plugins menu item. Don't activate it yet.
 1. Make sure the WCPay Dev Tools plugin is activated and that `dev mode` is enabled when clicking on the WCPay Dev main menu item:
 ![LZZ9k7.png](https://github.com/user-attachments/assets/6a0094ca-72ba-4cb1-9a71-a96433d55d43)
