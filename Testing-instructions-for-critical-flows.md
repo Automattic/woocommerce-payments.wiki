@@ -671,6 +671,42 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Navigate to WooPayments settings. Check that selected payment methods were transferred to live account:
 ![pms-transferred-to-live-account](https://github.com/user-attachments/assets/826f9d1b-afdc-47bc-b990-aebaad13bd26)
 
+## Onboard via Launch Your Store (LYS)
+
+1. Create _a fresh site_ with WooCommerce at least 10.0 RC and the WCPay Dev Tools plugin ([link to latest zip](https://github.com/Automattic/woocommerce-payments-dev-tools-ci/releases/latest/download/woocommerce-payments-dev-tools-trunk.zip)) - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?jetpack-beta&shortlived&nojetpack&woocommerce&woocommerce-payments-dev-tools&branches.woocommerce=release/10.0)). Go to the site's WordPress admin dashboard.
+1. Install the WooPayments plugin using the latest zip using the Plugins menu item. Don't activate it yet.
+1. Make sure the WCPay Dev Tools plugin is activated and that `dev mode` is enabled when clicking on the WCPay Dev main menu item:
+![LZZ9k7.png](https://github.com/user-attachments/assets/6a0094ca-72ba-4cb1-9a71-a96433d55d43)
+1. Click on the "WooCommerce" main menu item and you will be redirected to the WooCommerce setup wizard. Click on the "Skip guided setup" link:
+![onboarding-wizard](https://github.com/user-attachments/assets/18d7cdba-4d8c-4b74-b649-cb20b22cb89e)
+1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
+![onboarding-wizard-2](https://github.com/user-attachments/assets/1f07418d-6cec-4950-a57d-975b0643f88b)
+1. You will get redirected to "WooCommerce > Home". Click on Launch your store task.
+![home-lys](https://github.com/user-attachments/assets/59cccb73-5805-4456-a501-7f7dd9ea06af)
+1. Click on the "Set up payments".
+![lys-setup-payments](https://github.com/user-attachments/assets/d1ddbfc2-4d16-4e14-82f6-b1a1e8f0b85d)
+1. Enable WooPayments.
+![lys-woopayments-enable](https://github.com/user-attachments/assets/675b8d2f-1c03-4881-bb0e-82608e37840c)
+1. On the "Payment Methods selection" screen. Click "Continue".
+![lys-payments-method-selection](https://github.com/user-attachments/assets/0c17e0d6-3fff-421f-a81f-91d90a522b19)
+1. Continue with the "Jetpack connection". Connect to WP.com.
+![lys-connect-to-wpcom-1](https://github.com/user-attachments/assets/920d28ae-3883-4c8e-86ad-4f9580a5e8d6)
+![lys-connect-to-wpcom-2](https://github.com/user-attachments/assets/9ff8ea33-82e9-4bd8-8413-7c700bccb028)
+1. On the Activate payments step, pick the Individual business type and Clothing MCC. Click Continue.
+![lys-activate-payments](https://github.com/user-attachments/assets/27f426e9-aceb-4553-9149-1214ce601ca5)
+1. Click the CTA on Stripe embedded KYC. Use test phone number and test code to pass 2FA step.
+![lys-stripe-embedded-kyc-1](https://github.com/user-attachments/assets/5431b42b-4fc1-48ae-b660-fec47666cee3)
+![lys-stripe-embedded-kyc-2](https://github.com/user-attachments/assets/0f6eece5-22e6-4d14-bcf5-aea6c9edbc82)
+1. Complete the Stripe KYC by providing all the details asked in multiple steps, such as full name, email, date of birth, full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Agree and submit" button.
+![lys-stripe-embedded-kyc-3](https://github.com/user-attachments/assets/608d4a15-22d4-48ce-bedc-f5444c80bea3)
+1. Check that Set up payments step is completed and exit the LYS using back button:
+![lys-set-up-payments-complete](https://github.com/user-attachments/assets/860d0dde-8f3d-4bc3-a39a-0f92620f49e2)
+1. Check that Get paid task is completed. Navigate to Payments menu item.
+![home-get-paid-completed](https://github.com/user-attachments/assets/e90a32cd-4695-462f-9583-fe04f59d2bc7)
+1. You should be redirected to the Payments Overview page. Check that account is complete. Navigate to WooPayments settings. Check that all payment methods were enabled.
+![account-overview-complete](https://github.com/user-attachments/assets/0ac97d1c-f6aa-486a-8eaf-faa85949bd77)
+![image](https://github.com/user-attachments/assets/be37a9c6-2e0c-4217-a545-d782c53c1d3d)
+
 ## Onboard via Payments Connect
 
 1. Create _a fresh site_ with WooCommerce and the WCPay Dev Tools plugin ([link to latest zip](https://github.com/Automattic/woocommerce-payments-dev-tools-ci/releases/latest/download/woocommerce-payments-dev-tools-trunk.zip)) - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?shortlived&nojetpack&woocommerce&woocommerce-payments-dev-tools)). Go to the site's WordPress admin dashboard.
