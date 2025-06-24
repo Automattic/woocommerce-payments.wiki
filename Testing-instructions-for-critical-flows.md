@@ -607,7 +607,7 @@ Perform all the steps as for the classic checkout described above (except the no
 3. Create a new user with the editor role
 4. Log to wp-admin using the newly created user credentials
 5. Make sure no error shows up
-6. Keep this tab open and execute again steps 3 and 4 while doing the [onboarding](#onboard-via-woocommerce-setup-wizard) as an admin on another tab/browser repeat again after onboarding
+6. Keep this tab open and execute again steps 3 and 4 while doing the [onboarding](#onboard-via-woocommerce-settings) as an admin on another tab/browser repeat again after onboarding
 
 ## Onboard via WooCommerce Settings
 
