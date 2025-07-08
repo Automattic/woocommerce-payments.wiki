@@ -633,8 +633,8 @@ Perform all the steps as for the classic checkout described above (except the no
 ![nox-in-context-test-drive-creation](https://github.com/user-attachments/assets/be746dbc-9d15-4cbc-8e1e-18dc8b79084a)
 1. After the test account is created, continue the store setup:
 ![nox-in-context-ready-to-test-payments](https://github.com/user-attachments/assets/32addd39-dd0d-4d3c-a246-263db484824d)
-1. Check that Get paid task is completed and click Payments menu item:
-![get-paid-completed](https://github.com/user-attachments/assets/1c4a0d58-6103-42f1-b8b4-ba08c44fa114)
+1. Check that "Set up payments" task is **not completed** and click the Payments menu item:
+![get-paid-completed](https://github.com/user-attachments/assets/63f22837-3195-4cdd-914e-490fb29d67ef)
 1. You should be redirected to the Payments Overview page. Check that account is complete:
 ![account-complete](https://github.com/user-attachments/assets/173dda79-be94-4915-acb2-f12a14ba65c1)
 1. Navigate to WooPayments settings. Check that no payment methods were enabled.
