@@ -891,7 +891,7 @@ This should be tested on a long-lived site to ensure there is an existing histor
 - The order refund button should change to:
     - `disabled` when a dispute is created
     - `enabled` when a dispute is closed and the dispute is not a loss
-    - Not visible when a dispute is is closed and the dispute is a loss
+    - Not visible when a dispute is closed and the dispute is a loss
 - With WooCommerce 7.9+, expect a notice under order details that looks like this:
   <img width="963" alt="image" src="https://github.com/Automattic/woocommerce-payments/assets/3147296/ecd51feb-d085-4aa1-bb55-179673ec8141">
 
@@ -905,26 +905,38 @@ Testing Instructions
 * Navigate back to the order page as admin
 * Ensure there is a new order note indicating the dispute was closed and the order has an appropriate status
 * Repeat steps 1-4 above
-* This time Challenge the dispute, being sure to include the string winning_evidence in the Additional Information field
+* This time challenge the dispute, being sure to replace the content of the Cover Letter field with the string `winning_evidence`. You can find this field in the Review step of the Challenge Dispute wizard.
+<img width="588" height="437" alt="Screenshot 2025-07-01 at 12 12 11" src="https://github.com/user-attachments/assets/6d11aaf8-f385-4b73-8964-b578eaad85cb" />
+
 * Again, navigate to the order page and confirm the order status (`completed`) and note
 * Repeat steps 1-4 once more
-* Again, Challenge the dispute, being sure to include the string losing_evidence in the Additional Information field
-* Again, navigate to the order page and confirm the order status (`refunded`) and note
+* Challenge the dispute, ensuring that the content of the Cover Letter field is replaced with the string `losing_evidence`.
+<img width="679" height="427" alt="Screenshot 2025-06-30 at 19 12 31" src="https://github.com/user-attachments/assets/79b94eff-e63a-4ab1-b369-6e3c25855025" />
+
+* Navigate to the order page and confirm the order status (`refunded`) and note
 
 ## Save evidence
 
 1. Open the link from the email you received in 'Dispute created notifications' testing instructions.
 2. Click 'Challenge dispute' button.
 3. Pick a product type, e.g. 'Physical product'
-4. Fill in some test data (with at least one small file attached) and click 'Save evidence' button at the very bottom of the form.
-5. After submission, a list of disputes expected to appear.
-6. Ensure the list contains the evidence and it is in 'Under review' status.
+4. Fill in some test data (with at least one small file attached in the Recommended documents section) and click `Save for Later` button at the very bottom of the form.
+<img width="609" height="714" alt="Screenshot 2025-06-30 at 19 21 51" src="https://github.com/user-attachments/assets/e3e84148-ecdf-4cc3-87eb-66846752154d" />
+
+5. Click `Cancel` and then confirm to go back to the payment details page.
+6. Click on the `Continue with challenge` button.
+<img width="1085" height="578" alt="Screenshot 2025-06-30 at 19 24 46" src="https://github.com/user-attachments/assets/b33746cf-427a-4468-86fa-977dc4281d91" />
+
+7. Ensure the test data you filled in the previous step is available, including the file(s) you uploaded.
+
 
 ## Winning dispute
 
 1. Follow instructions from 'Dispute created notifications'.
-2. Follow instructions from 'Save evidence', but provide 'winning_evidence' as value for the 'Additional details' text area.
-5. After submission, a list of disputes expected to appear.
+2. Follow instructions from 'Save evidence', but provide `winning_evidence` as value for the `Cover Letter` text area and click `Submit`
+5. After submission, go to Payments > Disputes and select the ‘All Disputes’ filter.
+<img width="1815" height="245" alt="Screenshot 2025-06-30 at 19 38 33" src="https://github.com/user-attachments/assets/b18b94b8-afea-4b56-928f-c6551c2ccf26" />
+
 6. Ensure the list contains the evidence and it is in 'Won' status.
 7. Ensure merchant receives an email with the title  'You won a dispute for ... (ch_...)'.
 8. Ensure the email properly states the order total in 'The disputed charge was for ... USD. This amount, plus a $15.00 USD ...'.
@@ -932,8 +944,8 @@ Testing Instructions
 ## Losing dispute
 
 1. Follow instructions from 'Dispute created notifications'.
-2. Follow instructions from 'Save evidence', but provide 'losing_evidence' as value for the 'Additional details' text area.
-5. After submission, a list of disputes expected to appear.
+2. Follow instructions from 'Save evidence', but provide `losing_evidence` as value for the `Cover Letter` text area and click Submit.
+5. After submission, go to Payments > Disputes and select the ‘All Disputes’ filter. 
 6. Ensure the list contains the evidence and it is in 'Lost' status.
 7. Ensure merchant receives an email with the title  'You lost a dispute for ... (ch_...)'.
 8. Ensure the email properly states the order total in 'The disputed charge is for ... USD. This amount, plus a $15.00 USD ...'.
