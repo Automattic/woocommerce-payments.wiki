@@ -540,14 +540,14 @@ Ability to save payment information to Stripe Link and use it for the checkout.
 * Before continuing with the next steps, ensure that the email input field on the checkout page is not filled out with the email that exists on the Stripe Link. Refresh the page if any changes were made to accomplish this
 * On the checkout page, confirm that the Stripe Link button is visible in the email input field
 
+<img width="1952" height="448" alt="Screen Shot on 2025-08-30 at 15:13:21" src="https://github.com/user-attachments/assets/6ababb5e-ffb8-4dd8-a82d-aab4e76643b6" />
 
-<img width="355" alt="image" src="https://user-images.githubusercontent.com/22319444/232046031-2500205a-3d6a-4015-a358-3a40fb0f95e8.png">
 
-* In case page loading ended up with the email input field being filled out with an email address, click the Stripe Link button and confirm, that the _Save your information to pay faster with Link_ is shown as part of the Stripe Payment Element.
+* In case page loading ended up with the email input field being filled out with an email address, click the Stripe Link button and confirm, that there is an option to provide email and phone like this: 
 
-<img width="239" alt="image" src="https://user-images.githubusercontent.com/22319444/232049144-1cf8b31f-ea67-478f-abbc-a0ab335713b2.png">
+<img width="2372" height="2240" alt="Screen Shot on 2025-08-29 at 21:01:27" src="https://github.com/user-attachments/assets/3e3f35cc-1633-41f0-ab73-af53a63054e8" />
 
-* In case page loading ended up with the email input field being empty, type any email that doesn't exist in the Stripe Link system and confirm that the checkbox from the screenshot above is successfully displayed as part of the Stripe Payment Element.
+* In case page loading ended up with the email input field being empty, type any email that doesn't exist in the Stripe Link system, also click the Stripe Link button, and confirm that the checkbox from the screenshot above is successfully displayed as part of the Stripe Payment Element.
 * After providing all the informations, click _Place order_ and confirm that the checkout finished successfully.
 
 * Add a new product to the cart and go to the checkout page
