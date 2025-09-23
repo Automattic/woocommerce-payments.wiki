@@ -718,8 +718,8 @@ Perform all the steps as for the classic checkout described above (except the no
 ![onboarding-wizard](https://github.com/user-attachments/assets/18d7cdba-4d8c-4b74-b649-cb20b22cb89e)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![onboarding-wizard-2](https://github.com/user-attachments/assets/1f07418d-6cec-4950-a57d-975b0643f88b)
-1. Type `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fconnect` to see the **Payments Connect** page. Make sure you see a notice that "Sandbox mode is enabled, only test accounts will be created."
-![connect page](https://github.com/user-attachments/assets/5b6072f8-d543-4ec1-94a0-18864af59351)
+1. Type `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fconnect` to see the **Payments Connect** page. Make sure you see a notice that "Test mode is enabled, only test accounts will be created."
+![connect-page](https://github.com/user-attachments/assets/547505de-3a03-44c7-b2f7-6400a39f41f8)
 1. Click on the **Connect your store** button, and you should be asked to connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
 ![Jetpack popup](https://github.com/user-attachments/assets/d118e29d-98de-4032-9cd2-66f83d751a22)
 1. Once you approved your site WPCOM connection, you will be redirected to the WooPayments setup wizard:
@@ -746,10 +746,10 @@ Perform all the steps as for the classic checkout described above (except the no
 ![onboarding-wizard](https://github.com/user-attachments/assets/18d7cdba-4d8c-4b74-b649-cb20b22cb89e)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![onboarding-wizard-2](https://github.com/user-attachments/assets/1f07418d-6cec-4950-a57d-975b0643f88b)
-1. Type `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fconnect` to see the **Payments Connect** page. Make sure you *do not* see a notice that "Sandbox mode is enabled, only test accounts will be created."
-1. Click on the **I'm setting up a store for someone else** section and then click the **Enable sandbox mode** button.
-![connect page - sandbox mode](https://github.com/user-attachments/assets/4c4dea5a-caff-465d-a022-985bd8ecf1eb)
-1. Click on the **Connect your store** button, and you should be asked to connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
+1. Type `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fconnect` to see the **Payments Connect** page. Make sure you *do not* see a notice that "Test mode is enabled, only test accounts will be created."
+1. Click on the **I'm setting up a store for someone else** section and then click the **Create test account** button.
+![connect page - sandbox mode](https://github.com/user-attachments/assets/0dc62f0e-71f1-4d3c-bad5-b68f8f8ca367)
+1. You should be asked to connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
 ![Jetpack popup](https://github.com/user-attachments/assets/d118e29d-98de-4032-9cd2-66f83d751a22)
 1. Once you approved your site WPCOM connection, a full-screen loading screen will open, and you will need to wait a couple of seconds (30 seconds max):
 ![image](https://github.com/user-attachments/assets/2bbe267b-23d6-4580-8355-8a3d42bbf072)
