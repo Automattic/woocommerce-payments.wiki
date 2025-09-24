@@ -616,7 +616,7 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Make sure the WCPay Dev Tools plugin is activated and that `dev mode` is enabled when clicking on the WCPay Dev main menu item:
 ![LZZ9k7.png](https://github.com/user-attachments/assets/6a0094ca-72ba-4cb1-9a71-a96433d55d43)
 1. Click on the "WooCommerce" main menu item and you will be redirected to the WooCommerce setup wizard. Click on the "Skip guided setup" link:
-![onboarding-wizard](https://github.com/user-attachments/assets/18d7cdba-4d8c-4b74-b649-cb20b22cb89e)
+![onboarding-wizard](https://github.com/user-attachments/assets/2bdc367e-68c5-4939-aae8-9adf4f04f729)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![onboarding-wizard-2](https://github.com/user-attachments/assets/1f07418d-6cec-4950-a57d-975b0643f88b)
 1. You will see red dot with `1` near Payments tab. Click it:
@@ -624,15 +624,15 @@ Perform all the steps as for the classic checkout described above (except the no
 1. You should see a WooPayments line at the top of the payment methods list. Click on "Save 10%" in the incentive banner:
 ![incentive-accept](https://github.com/user-attachments/assets/c2f467e3-b3cf-4ee7-a5a3-9227b3ffd037)
 1. After WooPayments is installed, you will be redirected to the NOX In Context modal. Deselect all the payment methods in the list:
-![deselect-payment-methods](https://github.com/user-attachments/assets/ef3af8e5-1cf8-4991-aef1-809c5e904750)
+![deselect-payment-methods](https://github.com/user-attachments/assets/a559464c-a09d-43db-8f68-ce5c3d7e0ec7)
 1. Click on the **Connect** button and you should be asked to connect your site to your WordPress.com account (you may need to login and/or create a WordPress.com account):
-![nox-in-context-wpcom-connection](https://github.com/user-attachments/assets/f9070d77-6ada-4ffa-83c8-b779d4c02935)
+![nox-in-context-wpcom-connection](https://github.com/user-attachments/assets/68dd28d8-2e37-4da9-8c77-45126bb8cf68)
 1. Approve your site WPCOM connection:
 ![nox-in-context-jetpack-confirm](https://github.com/user-attachments/assets/eb8dbb7f-cdc6-41a3-82b1-02de17aa4caa)
 1. The modal will open again, on the test creation step in the NOX In Context modal. Wait until it's finished:
 ![nox-in-context-test-drive-creation](https://github.com/user-attachments/assets/be746dbc-9d15-4cbc-8e1e-18dc8b79084a)
 1. After the test account is created, continue the store setup:
-![nox-in-context-ready-to-test-payments](https://github.com/user-attachments/assets/32addd39-dd0d-4d3c-a246-263db484824d)
+![nox-in-context-ready-to-test-payments](https://github.com/user-attachments/assets/fb28152e-f8c0-4d60-af53-fa20f2114fe8)
 1. Check that "Set up payments" task is **not completed** and click the Payments menu item:
 ![get-paid-completed](https://github.com/user-attachments/assets/63f22837-3195-4cdd-914e-490fb29d67ef)
 1. You should be redirected to the Payments Overview page. Check that account is complete:
@@ -649,14 +649,14 @@ Perform all the steps as for the classic checkout described above (except the no
 ![nox-in-context-pms](https://github.com/user-attachments/assets/59041162-1b44-40ef-a4da-d02f7c548831)
 1. You will see another test drive account creation. Wait until it's done:
 ![another-test-drive-onboarding](https://github.com/user-attachments/assets/57673c8c-5ac4-47f4-b14a-fb52f89590bd)
-1. Close the modal: 
-![close-nox-in-context](https://github.com/user-attachments/assets/c7f8433f-7c12-4d60-b7b0-596fb6ffac17)
+1. Hit test payments: 
+![close-nox-in-context](https://github.com/user-attachments/assets/fb28152e-f8c0-4d60-af53-fa20f2114fe8)
 1. Click Manage near WooPayments gateway on the Settings page:
 ![manage-woopayments-from-nox](https://github.com/user-attachments/assets/5be4f3f2-944f-4fe8-84e9-ae684fe346d7)
 1. Check that selected payment methods are enabled now:
 ![settings-pms-enabled](https://github.com/user-attachments/assets/8a69f77b-c7e3-4b89-b53b-c35ff58b3e4f)
-1. Click Setup up payments button in the WooPayments settings to activate the account:
-![setup-woopayments-live](https://github.com/user-attachments/assets/28af818e-03ed-48e4-a7f0-a1c26aa13686)
+1. Click Setup up payments button (if you have WCPay Dev and `dev mode` is enabled, this button won't show up) in the WooPayments settings to activate the account:
+![setup-woopayments-live](https://github.com/user-attachments/assets/1c08477c-b562-4069-acac-e377366ee5f4)
 1. Confirm it in the modal.
 ![setup-woopayments-live-confirm](https://github.com/user-attachments/assets/1316083e-af52-4bf7-b136-d706e9906bbe)
 1. You will be redirected to the WooPayments onboarding wizard. Pick the Individual business type and Clothing and accessories as type of goods:
@@ -679,7 +679,7 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Make sure the WCPay Dev Tools plugin is activated and that `dev mode` is enabled when clicking on the WCPay Dev main menu item:
 ![LZZ9k7.png](https://github.com/user-attachments/assets/6a0094ca-72ba-4cb1-9a71-a96433d55d43)
 1. Click on the "WooCommerce" main menu item and you will be redirected to the WooCommerce setup wizard. Click on the "Skip guided setup" link:
-![onboarding-wizard](https://github.com/user-attachments/assets/18d7cdba-4d8c-4b74-b649-cb20b22cb89e)
+![onboarding-wizard](https://github.com/user-attachments/assets/2bdc367e-68c5-4939-aae8-9adf4f04f729)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![onboarding-wizard-2](https://github.com/user-attachments/assets/1f07418d-6cec-4950-a57d-975b0643f88b)
 1. You will get redirected to "WooCommerce > Home". Click on Launch your store task.
@@ -715,7 +715,7 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Make sure the WCPay Dev Tools plugin is activated and that `dev mode` is enabled when clicking on the WCPay Dev main menu item:
 ![LZZ9k7.png](https://github.com/user-attachments/assets/6a0094ca-72ba-4cb1-9a71-a96433d55d43)
 1. Click on the "WooCommerce" main menu item and you will be redirected to the WooCommerce setup wizard. Click on the "Skip guided setup" link:
-![onboarding-wizard](https://github.com/user-attachments/assets/18d7cdba-4d8c-4b74-b649-cb20b22cb89e)
+![onboarding-wizard](https://github.com/user-attachments/assets/2bdc367e-68c5-4939-aae8-9adf4f04f729)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![onboarding-wizard-2](https://github.com/user-attachments/assets/1f07418d-6cec-4950-a57d-975b0643f88b)
 1. Type `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fconnect` to see the **Payments Connect** page. Make sure you see a notice that "Test mode is enabled, only test accounts will be created."
@@ -743,7 +743,7 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Create _a fresh site_ with WooCommerce - (here is a [direct Jurassic Ninja create link](https://jurassic.ninja/create/?shortlived&nojetpack&woocommerce)). Go to the site's WordPress admin dashboard.
 1. Install and activate the WooPayments plugin using the latest zip using the Plugins menu item.
 1. Click on the "WooCommerce" main menu item and you will be redirected to the WooCommerce setup wizard. Click on the "Skip guided setup" link:
-![onboarding-wizard](https://github.com/user-attachments/assets/18d7cdba-4d8c-4b74-b649-cb20b22cb89e)
+![onboarding-wizard](https://github.com/user-attachments/assets/2bdc367e-68c5-4939-aae8-9adf4f04f729)
 1. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![onboarding-wizard-2](https://github.com/user-attachments/assets/1f07418d-6cec-4950-a57d-975b0643f88b)
 1. Type `/wp-admin/admin.php?page=wc-admin&path=%2Fpayments%2Fconnect` to see the **Payments Connect** page. Make sure you *do not* see a notice that "Test mode is enabled, only test accounts will be created."
