@@ -43,8 +43,8 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### Merchant
 * [Open admin area as non-admin](#open-admin-area-as-non-admin)
-* [Onboard via WooCommerce Settings - NOX in-context](#onboard-via-woocommerce-settings)
-* [Onboard via Launch Your Store (LYS) - NOX in-context](#onboard-via-launch-your-store-lys)
+* [Onboard via WooCommerce Settings - NOX in-context](#onboard-via-woocommerce-settings---nox-in-context)
+* [Onboard via Launch Your Store (LYS) - NOX in-context](#onboard-via-launch-your-store-lys---nox-in-context)
 * [Onboard via Payments Connect - deprecated](#onboard-via-payments-connect)
 * [Onboard via Payments Connect as a builder - deprecated](#onboard-via-payments-connect-as-a-builder)
 * [Manual plugin installation and setup](#manual-plugin-installation)
