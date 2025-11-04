@@ -629,45 +629,46 @@ Perform all the steps as for the classic checkout described above (except the no
 ![nox-in-context-wpcom-connection](https://github.com/user-attachments/assets/68dd28d8-2e37-4da9-8c77-45126bb8cf68)
 1. Approve your site WPCOM connection:
 ![nox-in-context-jetpack-confirm](https://github.com/user-attachments/assets/eb8dbb7f-cdc6-41a3-82b1-02de17aa4caa)
-1. The modal will open again, on the test creation step in the NOX In Context modal. Wait until it's finished:
-![nox-in-context-test-drive-creation](https://github.com/user-attachments/assets/be746dbc-9d15-4cbc-8e1e-18dc8b79084a)
-1. After the test account is created, continue the store setup:
+1. The modal will open again, on the activate payments step in the NOX In Context modal. Choose "Test payments" and wait until it's finished:
 ![nox-in-context-ready-to-test-payments](https://github.com/user-attachments/assets/fb28152e-f8c0-4d60-af53-fa20f2114fe8)
-1. Check that "Set up payments" task is **not completed** and click the Payments menu item:
-![get-paid-completed](https://github.com/user-attachments/assets/63f22837-3195-4cdd-914e-490fb29d67ef)
-1. You should be redirected to the Payments Overview page. Check that account is complete:
-![account-complete](https://github.com/user-attachments/assets/173dda79-be94-4915-acb2-f12a14ba65c1)
+![nox-in-context-setting-up-test-payments](https://github.com/user-attachments/assets/9e0f6ed3-95c7-42b2-ae73-c4105d0cd3b9)
+1. Check that "Set up payments" task is **only partially completed** with a test account badge:
+![get-paid--partially-completed](https://github.com/user-attachments/assets/6260baa5-bb44-4be4-acec-c4150b5729ca)
+1. Click on the "Payments" main menu, top-level item and you should be redirected to the Payments Overview page. Check that account is complete:
+![account-complete](https://github.com/user-attachments/assets/cea74e3b-59ea-447f-ac1e-8f72dd4ab585)
 1. Navigate to WooPayments settings. Check that no payment methods were enabled.
 ![woopayments-settings-no-pms-emabled](https://github.com/user-attachments/assets/44f72114-a58c-4757-a055-0f177d317a7a)
 1. Navigate to the Payments Overview page. Reset the WooPayments account. Confirm it in the modal.
 ![reset-account](https://github.com/user-attachments/assets/28d005ae-f44f-4da1-bcc7-869604570e8b)
-1. You will be redirected to the connect page after account reset. Click Payments menu item:
-![after-reset-account](https://github.com/user-attachments/assets/b6a71213-1466-49b8-b2ff-bc9339101af7)
-1. Onboard another test drive account using the Complete Setup button:
-![another-account-onboarding](https://github.com/user-attachments/assets/303cd58b-5a19-48d1-aee6-adc445e67072)
+1. After the test account is reset, you will be redirected to the WooCommerce NOX in-context onboarding modal:
+![after-reset-account](https://github.com/user-attachments/assets/9e230927-f387-490b-af23-9d3f37f16f27)
 1. Now, leave the payment methods selected during the payment method selection step:
 ![nox-in-context-pms](https://github.com/user-attachments/assets/59041162-1b44-40ef-a4da-d02f7c548831)
-1. You will see another test drive account creation. Wait until it's done:
-![another-test-drive-onboarding](https://github.com/user-attachments/assets/57673c8c-5ac4-47f4-b14a-fb52f89590bd)
-1. Hit test payments: 
-![close-nox-in-context](https://github.com/user-attachments/assets/fb28152e-f8c0-4d60-af53-fa20f2114fe8)
-1. Click Manage near WooPayments gateway on the Settings page:
+1. Choose "Test payments" and wait until it's finished:
+![nox-in-context-ready-to-test-payments](https://github.com/user-attachments/assets/fb28152e-f8c0-4d60-af53-fa20f2114fe8)
+![nox-in-context-setting-up-test-payments](https://github.com/user-attachments/assets/9e0f6ed3-95c7-42b2-ae73-c4105d0cd3b9)
+1. You will be redirected to the WooCommerce home page. Click the "Set up payments" task:
+![set-up-payments-task](https://github.com/user-attachments/assets/9d13878b-2bb8-4ec7-9305-c7263dac732b)
+1. You will see the WooCommerce Payments Settings page. Click the "Manage" button for the WooPayments payment provider:
 ![manage-woopayments-from-nox](https://github.com/user-attachments/assets/5be4f3f2-944f-4fe8-84e9-ae684fe346d7)
 1. Check that selected payment methods are enabled now:
 ![settings-pms-enabled](https://github.com/user-attachments/assets/8a69f77b-c7e3-4b89-b53b-c35ff58b3e4f)
-1. Click Setup up payments button (if you have WCPay Dev and `dev mode` is enabled, this button won't show up) in the WooPayments settings to activate the account:
-![setup-woopayments-live](https://github.com/user-attachments/assets/1c08477c-b562-4069-acac-e377366ee5f4)
+1. Temporarily disable `dev mode` via the WCPay Dev Tools and click the "Activate payments" button in the WooPayments settings page to switch to a live account:
+![setup-woopayments-live](https://github.com/user-attachments/assets/dcfa7e80-2ca6-4717-8188-ec1961e91574)
 1. Confirm it in the modal.
 ![setup-woopayments-live-confirm](https://github.com/user-attachments/assets/1316083e-af52-4bf7-b136-d706e9906bbe)
-1. You will be redirected to the WooPayments onboarding wizard. Pick the Individual business type and Clothing and accessories as type of goods:
-![mox](https://github.com/user-attachments/assets/f1f16158-9a04-4dda-8a7a-510d34731d77)
-1. You will be redirected to the Stripe KYC embedded flow. Click the CTA button:
-![mox-stripe-init](https://github.com/user-attachments/assets/7e6be218-2989-4bf9-ab21-cd6cdc9a2d5c)
-1. Click Use test phone number and Use test code in the OTP modal:
+1. You will be redirected to the WooPayments NOX in-context onboarding modal, the Activate payments step. Re-enable `dev mode` back and click "Activate payments":
+![nox-in-context-activate-payments](https://github.com/user-attachments/assets/9317772f-b5cd-4aa9-9f9c-3ad70b2229f9)
+1.Pick the "Individual" business type and "Clothing and accessories" as type of goods sold. Click "Continue":
+![nox-in-context-mox](https://github.com/user-attachments/assets/b53cd974-549c-4cff-bd40-b8b91a097a41)
+1. Next you will be presented with the Stripe KYC embedded flow. Click the CTA button:
+![nox-in-context-mox-stripe-init](https://github.com/user-attachments/assets/9a0577df-49f4-4096-a8a3-3750922e19d6)
+1. Click Use test phone number and Use test code in the OTP modal or redirect:
 ![mox-stripe-init-popup](https://github.com/user-attachments/assets/909d34bf-4010-4266-afd2-f33b93065b3f)
 1. Complete the Stripe KYC by providing all the details asked in multiple steps, such as full name, email, date of birth, full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Agree and submit" button.
-![stripe-kyc](https://github.com/user-attachments/assets/c046d947-80e2-4578-b20c-d391e06e5a9b)
-1. In a few seconds you will get redirected to the **Payments > Overview** page. Confirm the account is created and its status displayed:
+![stripe-embedded-kyc](https://github.com/user-attachments/assets/fb603ec2-8092-4fea-a5fc-0d3555d48f31)
+1. In a few seconds you will see the final success step. Click "Go to Payments Overview" and you will be taken to the WooPayments Overview page.
+1. Confirm the account is created and its status displayed:
 ![overview-page](https://github.com/user-attachments/assets/0fc80881-59da-40f6-87e5-578a5007b371)
 1. Navigate to WooPayments settings. Check that selected payment methods were transferred to live account:
 ![pms-transferred-to-live-account](https://github.com/user-attachments/assets/826f9d1b-afdc-47bc-b990-aebaad13bd26)
