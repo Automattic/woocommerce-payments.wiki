@@ -54,7 +54,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [View transactions](#view-transactions)
 * [Filter transactions](#filter-transactions)
 * [Search transactions](#search-transactions)
-* [Download transactions as CSV file](#download-transactions-as-csv-file)
+* [Export transactions as CSV file](#export-transactions-as-csv-file)
 * [View transaction details](#view-transaction-details)
 * [View payouts](#view-payouts)
 * [Dispute created notifications](#dispute-created-notifications)
@@ -798,11 +798,11 @@ Perform all the steps as for the classic checkout described above (except the no
 
 ## Refund failure
 
-1. As a Shopper make a purchase using test card 4000000000005126 and make a note of order number.
+1. As a Shopper make a purchase using this test card `4000000000005126` and make a note of order number.
 2. As a Merchant go to the order page for the created order.
 3. Click `Refund` button to activate refund UI.
 4. Update `Qty` and `Refund amount` fields to make sure all or part of the products and fees are refunded.
-5. Click `Refund (sum) via WooPayments (Card)` button to issue refund.
+5. Click `Refund [sum] via WooPayments (Card)` button to issue refund.
 6. After page reload check order status (`Refunded`) and notes in the right sidebar. **Successful refund notes should be added**.
 7. Reload the order page, check that refund failure notes added to the order.
 8. Go to **Payments > Transactions** page.
@@ -810,7 +810,7 @@ Perform all the steps as for the classic checkout described above (except the no
 
 ## View account balances
 
-1. As a Merchant, navigate to 'Payments -> Overview'.
+1. As a Merchant, navigate to 'Payments > Overview'.
 2. Ensure you can see a currency-formatted `Total balance` value. It can be a negative, positive or zero value.
 2. Ensure you can see a currency-formatted `Available funds` value. It can be a negative, positive or zero value.
 
@@ -819,14 +819,14 @@ Perform all the steps as for the classic checkout described above (except the no
 
 ## View transactions
 
-1. As a Merchant, navigate to 'Payments -> Transactions'.
+1. As a Merchant, navigate to 'Payments > Transactions'.
 2. For a random transaction, ensure the presented links from columns 'Order', 'Subscription', 'Customer' and 'Payout' are opening.
 3. Ensure the totals rendered at the transactions list bottom reflecting the correct amount of transactions.
 4. Ensure that sorting the list by 'Date/Time', 'Amount', 'Fees', 'Net' is not changing the totals and sorts list entries as expected.
 
 ## Filter transactions
 
-1. As a Merchant, navigate to 'Payments -> Transactions'.
+1. As a Merchant, navigate to 'Payments > Transactions'.
 2. Note the select box above the transactions list.
 3. Click it, click 'Advanced filters', 'Add filter', 'Date' appearing sequentially when the previous element being clicked.
 4. The newly appeared element will list a select box with several operators: 'Before', 'After', 'Between'.
@@ -835,26 +835,29 @@ Perform all the steps as for the classic checkout described above (except the no
 
 ## Search transactions
 
-1. As a Merchant, navigate to 'Payments -> Transactions'.
-2. Note the search element in the transaction list: ![](![2B1KDg0fHh.png](https://user-images.githubusercontent.com/1527164/188526573-56c70066-cb25-4537-a3f4-73cfb5a873db.png)).
+1. As a Merchant, navigate to 'Payments > Transactions'.
+2. Note the search element in the transaction list:
+![2B1KDg0fHh.png](https://user-images.githubusercontent.com/1527164/188526573-56c70066-cb25-4537-a3f4-73cfb5a873db.png)
 3. Remove the search element content and type in an order number, wait for autocompletion and click the value it suggests (e.g. 'Order #001').
 4. Ensure the listing updated and contains only entries satisfying the filter and the totals are reflecting the proper amount of transactions.
 5. Remove the search element content and type in a customer name, wait for autocompletion and click the value it suggests (e.g. 'Customer Name (email)').
 6. Ensure the listing updated and contains only entries satisfying the filter and the totals are reflecting the proper amount of transactions.
 
-## Download transactions as CSV file
+## Export transactions as CSV file
 
-1. As a Merchant, navigate to 'Payments -> Transactions'.
+1. As a Merchant, navigate to 'Payments > Transactions'.
 2. Apply a date filter, and date sorting to the transactions list.
-3. Note the 'Download' element in the transaction list: ![](![Lk38d_yfSS.png](https://user-images.githubusercontent.com/1527164/188526571-140970bf-9ea8-40ac-9e00-8eb5d75624b1.png)).
-4. Click it and open the created file.
-5. Ensure the document entries are matching the list contents.
+3. Note the 'Export' element at the top of the transactions list:
+![export-button](https://github.com/user-attachments/assets/829d9eb5-ee7e-4b54-bfd0-99db911e92cc)
+4. Click the "Export" button and a CSV file should be downloaded.
+5. Open the downloaded file and ensure the document entries are matching the list contents.
 
 ## View transaction details
 
-1. As a Merchant, navigate to 'Payments -> Transactions'.
+1. As a Merchant, navigate to 'Payments > Transactions'.
 2. Click on a transaction entry for a card payment.
-3. Observe the page content, it should be similar to this screenshot: ![](![aNudUhozdn.png](https://user-images.githubusercontent.com/1527164/188526576-402bb7b3-1636-4eb8-8336-75a4dbf4ef21.png))
+3. Observe the page content, it should be similar to this screenshot:
+![aNudUhozdn.png](https://user-images.githubusercontent.com/1527164/188526576-402bb7b3-1636-4eb8-8336-75a4dbf4ef21.png)
 4. Ensure the timeline contains similar entries.
 5. Ensure the data (order total, fees, dates, and card number) are matching between all 4 blocks.
 
@@ -862,15 +865,15 @@ Perform all the steps as for the classic checkout described above (except the no
 
 This should be tested on a long-lived site to ensure there is an existing history of payouts.
 
-1. As a Merchant, navigate to 'Payments -> Payouts'.
+1. As a Merchant, navigate to 'Payments > Payouts'.
 2. Ensure the totals rendered at the payouts list bottom reflecting the correct amount of payouts.
 3. Ensure that sorting the list by 'Date', 'Amount' is not changing the totals and sorts list entries as expected.
 
 ## Dispute created notifications
 
-1. As a Shopper make a test purchase using card '4000000000002685'.
-2. After the order is completed, at merchant's email should arrive an email with the title 'You have a disputed payment for ... (ch_...)'.
-3. Ensure the email properly states the order total in 'The disputed charge is for ... USD. This amount, plus a $15.00 USD ...'.
+1. As a Shopper make a test purchase using this card number `4000000000002685`.
+2. After the order is completed, at merchant's email should arrive an email with the title `You have a disputed payment for ... (ch_...)`.
+3. Ensure the email properly states the order total in `The disputed charge is for ... USD. This amount, plus a $15.00 USD ...`.
 4. Ensure the 'View and respond' link from the email is properly opening to the transaction details page showing the dispute details.
 
 ## Add order notes and update order status when disputes are created or closed
