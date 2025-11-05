@@ -895,27 +895,27 @@ This should be tested on a long-lived site to ensure there is an existing histor
     - `enabled` when a dispute is closed and the dispute is not a loss
     - Not visible when a dispute is closed and the dispute is a loss
 - With WooCommerce 7.9+, expect a notice under order details that looks like this:
-  <img width="963" alt="image" src="https://github.com/Automattic/woocommerce-payments/assets/3147296/ecd51feb-d085-4aa1-bb55-179673ec8141">
+![dispute-notice](https://github.com/Automattic/woocommerce-payments/assets/3147296/ecd51feb-d085-4aa1-bb55-179673ec8141)
 
 Testing Instructions
 
 * Purchase a product using a [dispute-specific test card](https://stripe.com/docs/testing#disputes)
-* Navigate to the order page as admin (WooCommerce > Orders)
+* Navigate to the order page as admin (`WooCommerce > Orders`)
 * Ensure the order has been set to `on-hold` and there is an order note indicating a dispute was created and that links to the correct dispute page
 * Using the dispute link in the order note, navigate to the transaction detail page and make sure dispute details are listed
 * Accept the dispute
 * Navigate back to the order page as admin
 * Ensure there is a new order note indicating the dispute was closed and the order has an appropriate status
 * Repeat steps 1-4 above
-* This time challenge the dispute, being sure to replace the content of the Cover Letter field with the string `winning_evidence`. You can find this field in the Review step of the Challenge Dispute wizard.
-<img width="588" height="437" alt="Screenshot 2025-07-01 at 12 12 11" src="https://github.com/user-attachments/assets/6d11aaf8-f385-4b73-8964-b578eaad85cb" />
+* This time challenge the dispute, being sure to replace the content of the 'Cover Letter' field with the string `winning_evidence`. You can find this field in the 'Review' step of the 'Challenge Dispute' wizard.
+![challenge-dispute](https://github.com/user-attachments/assets/6d11aaf8-f385-4b73-8964-b578eaad85cb)
 
 * Again, navigate to the order page and confirm the order status (`completed`) and note
 * Repeat steps 1-4 once more
-* Challenge the dispute, ensuring that the content of the Cover Letter field is replaced with the string `losing_evidence`.
-<img width="679" height="427" alt="Screenshot 2025-06-30 at 19 12 31" src="https://github.com/user-attachments/assets/79b94eff-e63a-4ab1-b369-6e3c25855025" />
+* Challenge the dispute, ensuring that the content of the 'Cover Letter' field is replaced with the string `losing_evidence`.
+![challenge-dispute-2](https://github.com/user-attachments/assets/79b94eff-e63a-4ab1-b369-6e3c25855025)
 
-* Navigate to the order page and confirm the order status (`refunded`) and note
+* Navigate to the order page and confirm the order status (`refunded`) and note added.
 
 ## Save evidence
 
@@ -923,11 +923,11 @@ Testing Instructions
 2. Click 'Challenge dispute' button.
 3. Pick a product type, e.g. 'Physical product'
 4. Fill in some test data (with at least one small file attached in the Recommended documents section) and click `Save for Later` button at the very bottom of the form.
-<img width="609" height="714" alt="Screenshot 2025-06-30 at 19 21 51" src="https://github.com/user-attachments/assets/e3e84148-ecdf-4cc3-87eb-66846752154d" />
+![dispute-documents](https://github.com/user-attachments/assets/e3e84148-ecdf-4cc3-87eb-66846752154d)
 
 5. Click `Cancel` and then confirm to go back to the payment details page.
 6. Click on the `Continue with challenge` button.
-<img width="1085" height="578" alt="Screenshot 2025-06-30 at 19 24 46" src="https://github.com/user-attachments/assets/b33746cf-427a-4468-86fa-977dc4281d91" />
+![dispute-continue-with-challenge](https://github.com/user-attachments/assets/b33746cf-427a-4468-86fa-977dc4281d91)
 
 7. Ensure the test data you filled in the previous step is available, including the file(s) you uploaded.
 
@@ -937,7 +937,7 @@ Testing Instructions
 1. Follow instructions from 'Dispute created notifications'.
 2. Follow instructions from 'Save evidence', but provide `winning_evidence` as value for the `Cover Letter` text area and click `Submit`
 5. After submission, go to Payments > Disputes and select the ‘All Disputes’ filter.
-<img width="1815" height="245" alt="Screenshot 2025-06-30 at 19 38 33" src="https://github.com/user-attachments/assets/b18b94b8-afea-4b56-928f-c6551c2ccf26" />
+![filter-disputes](https://github.com/user-attachments/assets/b18b94b8-afea-4b56-928f-c6551c2ccf26)
 
 6. Ensure the list contains the evidence and it is in 'Won' status.
 7. Ensure merchant receives an email with the title  'You won a dispute for ... (ch_...)'.
@@ -976,19 +976,13 @@ Please refer to the "Call for testing" post for the test site and its credential
 1. Using Merchant account enable **Issue an authorization on checkout, and capture later** on _Transactions_ section of **Payments > Settings** page and save settings.
 2. Follow normal card checkout flow as a Shopper to make a purchase. Take a note of order number created.
 3. Using Merchant account go to **Payments > Transactions**. Check there is an **Uncaptured** tab next to **Transactions** tab.
-
-<img width="431" alt="Screenshot 2022-11-23 at 16 58 10" src="https://user-images.githubusercontent.com/1553182/203592042-5132f89d-9bec-44af-bcc2-bb09db2ce5f6.png">
-
+![transactions-uncaptured-tab](https://user-images.githubusercontent.com/1553182/203592042-5132f89d-9bec-44af-bcc2-bb09db2ce5f6.png)
 4. Click on  **Uncaptured** tab. Check there is a table of **Uncaptured transactions**, similar to this screenshot:
-
-<img width="1289" alt="Screenshot 2022-11-23 at 17 02 34" src="https://user-images.githubusercontent.com/1553182/203592928-b64f9139-c4db-4c0c-9284-c245d44ac1c6.png">
-
+![uncaptured-transactions-list](https://user-images.githubusercontent.com/1553182/203592928-b64f9139-c4db-4c0c-9284-c245d44ac1c6.png)
 5. In the **Uncaptured transactions** table, locate the row with the order you created in previous step. Note it and click on 'Capture' button.
 6. Check that the button shows a loading state.
 7. After a moment, check that a notification appears informing that the order was successfully captured.
-
-<img width="363" alt="Screenshot 2022-11-23 at 13 55 58" src="https://user-images.githubusercontent.com/1553182/203593337-25959c83-d23c-455e-94b0-5717911eaebe.png">
-
+![payment-captured-snackbar-notice](https://user-images.githubusercontent.com/1553182/203593337-25959c83-d23c-455e-94b0-5717911eaebe.png)
 8. Click on **Transactions** tab. Check that a new row of type Charge is added to the table for the order you just captured.
 
 ## Manual capture from payment details page
@@ -996,24 +990,16 @@ Please refer to the "Call for testing" post for the test site and its credential
 2. Follow normal card checkout flow as a Shopper to make a purchase. Take a note of order number created.
 3. Using Merchant account go to **Payments > Transactions**. Check there is an **Uncaptured** tab next to **Transactions** tab.
 4. Click on  **Uncaptured** tab. Check there is a table of **Uncaptured transactions**, similar to this screenshot:
-
-<img width="431" alt="Screenshot 2022-11-23 at 16 58 10" src="https://user-images.githubusercontent.com/1553182/203592042-5132f89d-9bec-44af-bcc2-bb09db2ce5f6.png">
-
+![transactions-uncaptured-tab](https://user-images.githubusercontent.com/1553182/203592042-5132f89d-9bec-44af-bcc2-bb09db2ce5f6.png)
 5. In the **Uncaptured transactions** table, click on the row with the order you created in previous step. It will take you to the payment details page.
 6. In the payment details page, check that there is a section that contains information about the capture deadline and a **Capture** button, like in this screenshot:
-
-<img width="1067" alt="Screenshot 2022-11-23 at 17 06 59" src="https://user-images.githubusercontent.com/1553182/203593840-b3c81574-e759-411d-9ca7-1179decef3cf.png">
-
+![capture-by-deadline-notice](https://user-images.githubusercontent.com/1553182/203593840-b3c81574-e759-411d-9ca7-1179decef3cf.png)
 7. Click on 'Capture' button.
 8. Check that the button shows a loading state.
 7. After a moment, check that a notification appears informing that the order was successfully captured and that the Capture button and deadline disappears.
-
-<img width="363" alt="Screenshot 2022-11-23 at 13 55 58" src="https://user-images.githubusercontent.com/1553182/203593934-055d5614-e7c2-4da3-9ad9-94be44f0917f.png">
-
-8. Check that the **Timeline** section is updated: payment successfully charged, amount added to next payout and payment status changed to Paid
-
-<img width="1054" alt="Screenshot 2022-11-23 at 15 53 07" src="https://user-images.githubusercontent.com/1553182/203594388-f87242af-f40d-427c-99e4-301ba47a367e.png">
-
+![payment-captured-snackbar-notice](https://user-images.githubusercontent.com/1553182/203593934-055d5614-e7c2-4da3-9ad9-94be44f0917f.png)
+8. Check that the **Timeline** section is updated: payment successfully charged, amount added to next payout and payment status changed to `Paid`:
+![transaction-capture-timeline](https://user-images.githubusercontent.com/1553182/203594388-f87242af-f40d-427c-99e4-301ba47a367e.png)
 
 ## View Uncaptured transactions in Transactions page
 1. Using Merchant account enable **Issue an authorization on checkout, and capture later** on _Transactions_ section of **Payments > Settings** page and save settings.
