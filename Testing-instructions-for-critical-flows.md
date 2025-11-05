@@ -780,7 +780,7 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#regular-checkout).
 2. Click `Refund` button to activate refund UI.
 3. Update `Qty` and `Refund amount` fields to make sure all products and fees are refunded.
-4. Click `Refund via WooPayments` button to issue refund.
+4. Click `Refund [sum] via WooPayments (Card)` button to issue refund.
 5. After page reload check order status (`Refunded`) and notes in the right sidebar. Successful refund notes should be added.
 6. Go to transaction details page by clicking the link at one of the order notes (`pi_abcd...`).
 7. Check transaction summary and timeline details. It should reflect status `Refunded` and refunded amounts.
@@ -790,7 +790,7 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#regular-checkout).
 2. Click `Refund` button to activate refund UI.
 3. Update `Qty` and `Refund amount` fields to make sure only part (not all) products and fees are refunded.
-4. Click `Refund via WooPayments` button to issue refund.
+4. Click `Refund [sum] via WooPayments (Card)` button to issue refund.
 5. After page reload check order status (`Processing`) and notes in the right sidebar. Successful refund notes should be added.
 6. Go to transaction details page by clicking the link at one of the order notes (`pi_abcd...`).
 7. Check transaction summary and timeline details. It should reflect status `Partial refund` and refunded amounts.
@@ -802,7 +802,7 @@ Perform all the steps as for the classic checkout described above (except the no
 2. As a Merchant go to the order page for the created order.
 3. Click `Refund` button to activate refund UI.
 4. Update `Qty` and `Refund amount` fields to make sure all or part of the products and fees are refunded.
-5. Click `Refund via WooPayments` button to issue refund.
+5. Click `Refund (sum) via WooPayments (Card)` button to issue refund.
 6. After page reload check order status (`Refunded`) and notes in the right sidebar. **Successful refund notes should be added**.
 7. Reload the order page, check that refund failure notes added to the order.
 8. Go to **Payments > Transactions** page.
