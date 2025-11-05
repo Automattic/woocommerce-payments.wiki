@@ -871,10 +871,11 @@ This should be tested on a long-lived site to ensure there is an existing histor
 
 ## Dispute created notifications
 
+1. Make sure you are using a live, not a test WooPayments account on the store. Test accounts don't receive email notifications from the Transact Platform!
 1. As a Shopper make a test purchase using this card number `4000000000002685`.
-2. After the order is completed, at merchant's email should arrive an email with the title `You have a disputed payment for ... (ch_...)`.
-3. Ensure the email properly states the order total in `The disputed charge is for ... USD. This amount, plus a $15.00 USD ...`.
-4. Ensure the 'View and respond' link from the email is properly opening to the transaction details page showing the dispute details.
+1. After the order is completed, at merchant's email should arrive an email with the title `You have a disputed payment for ... (ch_...)`.
+1. Ensure the email properly states the order total in `The disputed charge is for ... USD. This amount, plus a $15.00 USD ...`.
+1. Ensure the 'View and respond' link from the email is properly opening to the transaction details page showing the dispute details.
 
 ## Add order notes and update order status when disputes are created or closed
 
