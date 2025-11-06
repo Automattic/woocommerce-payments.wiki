@@ -1,6 +1,6 @@
 | User type | Area               | Flow Name                                                                        | Testing instructions |
 |-----------|--------------------|----------------------------------------------------------------------------------|----------------------|
-| Merchant  | Onboarding         | Onboard via WooCommerce setup wizard                                             | :white_check_mark:   |
+| Merchant  | Onboarding         | [Onboard via WooCommerce Settings - NOX in-context](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-settings---nox-in-context)                                           | :white_check_mark:   |
 | Merchant  | Admin              | Check pages: Overview, Payouts, Transactions, Disputes, Settings.               | :white_check_mark:   |
 | Merchant  | Admin              | [Execute manual subscription renewal](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-manually).                                             |  :white_check_mark:  |
 | Shopper   | Checkout           | Checkout with card on classic checkout.                                                    |:white_check_mark:    |
