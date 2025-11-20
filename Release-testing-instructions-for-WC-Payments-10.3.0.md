@@ -14,6 +14,23 @@
 
 https://github.com/user-attachments/assets/cd476af0-67fc-491e-8529-d9e0e8dbd52e
 
+# [Fix WooPay express button text clipping](https://github.com/Automattic/woocommerce-payments/pull/11126#top)
+
+**Prerequisites:**
+  - Enable WooPay, Apple Pay, and Google Pay express checkout buttons
+
+1. Resize browser viewport from wide (1600px+) to narrow (400px)
+2. Verify at all viewport sizes:
+    - WooPay button text is never clipped
+    - Logo remains proportionally sized compared to Apple Pay/Google Pay
+    - Content scales smoothly as viewport changes
+  3. Test on mobile device (or mobile emulation) to verify no clipping when buttons stack vertically
+
+Expected result:
+No text or logo clipping at any viewport size or button configuration.
+
+
+
 
 #### Purchase a subscription with the reusable payment method, i.e. Card
 
