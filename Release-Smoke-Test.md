@@ -2,7 +2,7 @@
 |-----------|--------------------|----------------------------------------------------------------------------------|----------------------|
 | Merchant  | Onboarding         | [Onboard via WooCommerce Settings - NOX in-context](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-settings---nox-in-context)                                           | ✅   |
 | Merchant  | Admin              | Check pages: Overview, Payouts, Transactions, Disputes, Settings.               | ✅   |
-| Merchant  | Admin              | [Execute manual subscription renewal](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-manually).                                             |    |
+| Merchant  | Admin              | [Execute manual subscription renewal](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#renew-subscription-manually).                                             | ✅   |
 | Shopper   | Checkout           | Checkout with card on classic checkout.                                                    | ✅ |
 | Shopper   | Checkout           | Checkout with card block checkout.                                                      | ✅  |
 | Shopper   | Checkout           | Checkout with a UPE payment method on classic checkout.                                           | ✅   |
