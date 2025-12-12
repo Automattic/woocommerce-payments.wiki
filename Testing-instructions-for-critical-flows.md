@@ -199,7 +199,7 @@ All the cards from the previous table except the last one (4242424242424241) sho
 * Open the order, confirm that in the _Order Notes_ there is a message that indicates that the payment failed and the reason for the failure (which should be the same that was displayed to the shopper during checkout).
 
 ### Checkout & save payment method
-* As a merchant, go to the _Payments > Settings_ page, and make sure the "Enable payments via saved cards" setting is enabled.
+* As a merchant, go to the _Payments > Settings_ page, and make sure the "Enable payments via saved cards" setting is enabled. Make sure the WooPay payment method is not enabled for this test.
 * Add regular product to cart and go to checkout as a logged in user.
 * Confirm that card fields are displayed.
 * Fill the form with card number `4242424242424242`, future expiration date, and any CVC code.
