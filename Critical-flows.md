@@ -6,6 +6,8 @@ These flows will continually evolve as the plugin evolves with flows updated, ad
 
 See also [testing instructions for each flow](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows).
 
+**Note:** The WCPay Subscriptions (Stripe Billing) feature is no longer available in WooPayments (see [Woo: Remove Subscriptions Core from WooPayments](https://linear.app/a8c/project/woo-remove-subscriptions-core-from-woopayments-a08ceb9aa706)). 
+Subscriptions-related tests are now part of the WooCommerce Subscriptions integration.
 
 | User type | Area               | Flow Name                               | Testing instructions |
 |-----------|--------------------|-----------------------------------------|----------------------|
@@ -38,14 +40,14 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Merchant  | Admin              | View transaction details                   | :white_check_mark:   |
 | Merchant  | Admin              | View payouts                               | :white_check_mark:   |
 | Merchant  | Admin              | View destinations for payouts with status "Estimated" | :white_check_mark:   |
-| Merchant  | WC Pay Subscriptions | [Create a subscription product](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#create-a-subscription-product) | :white_check_mark:  |
-| Merchant  | WC Pay Subscriptions | [Suspend (pause) and resume a subscription](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#suspend-pause-and-resume-a-subscription) | :white_check_mark:   |
-| Merchant  | WC Pay Subscriptions | [Promote subscriptions with a discount coupon (signup, one-off, or recurring)](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#promote-subscriptions-with-a-discount-coupon-signup-one-off-or-recurring) | :white_check_mark:   |
-| Shopper  | WC Pay Subscriptions | [Purchase a subscription product](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#purchase-a-subscription-product) | :white_check_mark:   |
-| Shopper  | WC Pay Subscriptions | [Cancel an active subscription and re-subscribe](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#cancel-an-active-subscription-and-re-subscribe) | :white_check_mark:   |
-| Shopper  | WC Pay Subscriptions | [Change payment method (card) for an active subscription](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#change-payment-method-card-for-an-active-subscription) | :white_check_mark:   |
-| Shopper  | WC Pay Subscriptions | [Use a coupon when purchasing a subscription product](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions#use-a-coupon-when-purchasing-a-subscription-product) | :white_check_mark:   |
-| Shopper   | WC Subscriptions integration | Purchase subscription product              | :white_check_mark:   |
+| Merchant  | WC Subscriptions integration | Create a subscription product| :white_check_mark:  |
+| Merchant  | WC Subscriptions integration | Purchase a subscription product | :white_check_mark:   |
+| Merchant  | WC Subscriptions integration | Suspend (pause) and resume a subscription| :white_check_mark:   |
+| Merchant  | WC Subscriptions integration | Promote subscriptions with a discount coupon (signup, one-off, or recurring) | :white_check_mark:   |
+| Merchant  | WC Subscriptions integration | Renew subscription manually                | :white_check_mark:   |
+| Merchant  | WC Subscriptions integration | Renew subscription automatically           | :white_check_mark:   |
+| Shopper  | WC Subscriptions integration | Cancel an active subscription and re-subscribe | :white_check_mark:   |
+| Shopper  | WC Subscriptions integration | Use a coupon when purchasing a subscription product | :white_check_mark:   |
 | Shopper   | WC Subscriptions integration | Purchase free trial subscription           | :white_check_mark:   |
 | Shopper   | WC Subscriptions integration | Purchase multiple subscriptions            | :white_check_mark:   |
 | Shopper   | WC Subscriptions integration | Renew subscription                         | :white_check_mark:   |
@@ -53,8 +55,6 @@ See also [testing instructions for each flow](https://github.com/Automattic/wooc
 | Shopper   | WC Subscriptions integration | Change payment method to saved card        | :white_check_mark:   |
 | Shopper   | WC Subscriptions integration | Change default payment method              | :white_check_mark:   |
 | Shopper   | WC Subscriptions integration | Set default payment method                 | :white_check_mark:   |
-| Merchant  | WC Subscriptions integration | Renew subscription manually                | :white_check_mark:   |
-| Merchant  | WC Subscriptions integration | Renew subscription automatically           | :white_check_mark:   |
 | Merchant   | Multi-currency | Set up | :white_check_mark:   |
 | Merchant   | Multi-currency | Edit | :white_check_mark:     |
 | Merchant   | Multi-currency | Add widget | :white_check_mark:   |
