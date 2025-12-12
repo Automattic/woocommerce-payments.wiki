@@ -70,8 +70,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### WC Subscriptions integration: Shopper
 
-* [Purchase subscription product](#purchase-subscription-product)
-* [Purchaser free trial subscription](#purchaser-free-trial-subscription)
+* [Purchase free trial subscription](#purchaser-free-trial-subscription)
 * [Purchase multiple subscriptions](#purchase-multiple-subscriptions)
 * [Renew subscription](#renew-subscription)
 * [Change payment method to new card](#change-subscription-payment-method-to-a-new-card)
@@ -81,6 +80,10 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### WC Subscriptions integration: Merchant
 
+* [Create a subscription product](#create-a-subscription-product)
+* [Purchase subscription product](#purchase-subscription-product)
+* [Suspend (pause) and resume a subscription](#suspend-pause-and-resume-a-subscription)
+* [Promote subscriptions with a discount coupon (signup, one-off, or recurring)](#promote-subscriptions-with-a-discount-coupon-signup-one-off-or-recurring)
 * [Renew subscription automatically](#renew-subscription-automatically)
 * [Renew subscription manually](#renew-subscription-manually)
 
@@ -157,7 +160,7 @@ Testing Instructions
 - Click on Add Payment Method
 - Observe that "Credit card / debit card" should be the only WooPayments payment method displayed
   - Payment methods from other plugins (e.g.: WC Stripe) should still be available
-  - Klarna, or Afterpay, or Affirm, or P24, or any of the WooPayments payment methods should not be displayed 
+  - Klarna, or Afterpay, or Affirm, or P24, or any of the WooPayments payment methods should not be displayed
 - Fill the other gateway Credit Card details
 - Try to submit
 - The error "Your card number is incomplete" should not show up
@@ -540,7 +543,7 @@ Ability to save payment information to Stripe Link and use it for the checkout.
 ![email-field](https://github.com/user-attachments/assets/6ababb5e-ffb8-4dd8-a82d-aab4e76643b6)
 
 
-* In case page loading ended up with the email input field being filled out with an email address, click the Stripe Link button and confirm, that there is an option to provide email and phone like this: 
+* In case page loading ended up with the email input field being filled out with an email address, click the Stripe Link button and confirm, that there is an option to provide email and phone like this:
 
 ![cards](https://github.com/user-attachments/assets/3e3f35cc-1633-41f0-ab73-af53a63054e8)
 
@@ -947,7 +950,7 @@ Testing Instructions
 
 1. Follow instructions from 'Dispute created notifications'.
 2. Follow instructions from 'Save evidence', but provide `losing_evidence` as value for the `Cover Letter` text area and click Submit.
-5. After submission, go to Payments > Disputes and select the ‘All Disputes’ filter. 
+5. After submission, go to Payments > Disputes and select the ‘All Disputes’ filter.
 6. Ensure the list contains the evidence and it is in 'Lost' status.
 7. Ensure merchant receives an email with the title  'You lost a dispute for ... (ch_...)'.
 8. Ensure the email properly states the order total in 'The disputed charge is for ... USD. This amount, plus a $15.00 USD ...'.
@@ -1010,8 +1013,17 @@ Please refer to the "Call for testing" post for the test site and its credential
 ## WooCommerce Subscriptions integration test flows
 All of the flows in this section require [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) installed and active.
 
-[_Note: there are separate flows for integrated WCPay Subscriptions._](https://github.com/Automattic/woocommerce-payments/wiki/WC-Pay-Subscriptions-critical-flows-testing-instructions)
+### Create a subscription product
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
+* Navigate to `Products → Add new`.
+* Change the product type to `Simple subscription`.
+* Add a product name and description.
+* Add a subscription price.
+* Publish the product.
+![](subscriptions-testing-images/image21.png)
+
+✅ Your subscription product should be available to purchase in store (front end).
 
 ### Purchase subscription product
 Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
@@ -1021,6 +1033,40 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 3. Navigate to 'My account -> Subscriptions'.
 4. Ensure the new subscription is listed there: ![](![_iOarYXPcF.png](https://user-images.githubusercontent.com/1527164/188526570-e9399184-01f2-48a4-b254-d4cd5b555841.png)).
 5. Ensure 'Subscription' link and 'View' button are opening.
+
+### Suspend (pause) and resume a subscription
+
+#### Suspend a subscription
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
+
+* Navigate to `WooCommerce → Subscriptions`.
+* Hover an active subscription and click the `Suspend` button.![](subscriptions-testing-images/image47.png)
+
+✅ Ensure the subscription status has transitioned to `On hold`.
+
+#### Resume a paused subscription
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
+
+* Navigate to WooCommerce → Subscriptions.
+* Hover over a suspended subscription and click the `Reactivate` button.
+
+![](subscriptions-testing-images/image73.png)
+
+✅ Ensure the subscription status has transitioned to `Active`.
+
+### Promote subscriptions with a discount coupon (signup, one-off, or recurring)
+Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
+
+* Navigate to **Marketing → Coupons → Add coupon**.
+* Add the coupon code and description.
+* Select the desired discount type:
+  * `Recurring Product [%] Discount` to discount every renewal.
+  * `Sign Up Fee [%] Discount` to discount the sign-up fee only.
+  * `Fixed cart discount` or `Percentage discount` to discount the initial subscription order.
+* Add the coupon amount (or percentage value).
+* Publish the coupon.![](subscriptions-testing-images/image28.png)
+
+✅ As a shopper, confirm the coupon code works and shows the correct discount. (See shopper flow below.)
 
 ### Purchase free trial subscription
 Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
@@ -1124,6 +1170,38 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 7. Observe 2 buttons for 'Actions'. Click 'Renew now' button.
 8. Ensure you are landed to the checkout page and can complete the checkout.
 9. Navigate to 'My account -> Subscriptions -> View Subscription' and ensure the subscription is updated and a new order entry is attached under 'Related orders'.
+
+### Cancel an active subscription and re-subscribe
+
+* Navigate to `My account → Subscriptions`
+* Click a subscription ID to navigate to subscription detail page.![](subscriptions-testing-images/image55.png)
+* Click the `Cancel` button to cancel the subscription.![](subscriptions-testing-images/image7.png)
+
+✅ Confirm the subscription `Status` now reads `Pending Cancellation` and the end date is correct. ![](subscriptions-testing-images/image33.png)
+
+* Navigate to `My account → Subscriptions`
+* Click a subscription ID to navigate to its details pages.![](subscriptions-testing-images/image24.png)
+* Click the `Reactivate` button to resume the subscription.![](subscriptions-testing-images/image64.png)
+
+✅ Confirm the subscription `Status` now reads `Active` and the next payment date is correct.![](subscriptions-testing-images/image14.png)
+
+### Use a coupon when purchasing a subscription product
+
+This flow requires that the store has a coupon set up. Follow the steps in `Promote subscriptions with a discount coupon (signup, one-off, or recurring)` flow to set up a coupon; or use an existing coupon.
+
+* Navigate to a subscription product on the front end.
+* Click the `Sign up now` button.![](subscriptions-testing-images/image29.png)
+* Navigate to the cart.
+* Add a recurring coupon code to the coupon code field and click the `Apply coupon` button.
+* Ensure the cart totals are correct.
+
+✅ Confirm that the coupon discounts are correct.![](subscriptions-testing-images/image22.png)
+
+* Proceed to checkout.
+* Complete checkout with any testing card (e.g. 4242424242424242).
+* Navigate to `My account → Subscriptions`
+
+✅ Ensure the newly purchased subscription appears on this page and the details are correct.
 
 ## Multi-currency: Set up
 
