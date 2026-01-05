@@ -763,7 +763,7 @@ Perform all the steps as for the classic checkout described above (except the no
 ![K4vYGL.png](https://github.com/user-attachments/assets/7037634a-b290-4065-9f94-51fbc2f6e8ca)
 2. Choose "United States" as your business location (the region doesn't matter) and click on "Go to my store":
 ![ReHN2w.png](https://github.com/user-attachments/assets/e612c231-83de-4396-8531-d63d0054e2b5)
-3. Follow instructions in the docs (https://docs.woocommerce.com/document/payments/#section-2) to manually install and set up WooPayments.
+3. Follow instructions in the docs https://woocommerce.com/document/woopayments/startup-guide/#h-manually-installing-woopayments to manually install and set up WooPayments.
 4. After completing the onboarding wizard and KYC flow you should be redirected to Payments > Overview Page (with the menu 'Payments' active).
 5. Make sure there is success note.
 
