@@ -706,7 +706,7 @@ Perform all the steps as for the classic checkout described above (except the no
 1. Check that Get paid task is completed. Navigate to Payments menu item.
 ![home-get-paid-completed](https://github.com/user-attachments/assets/e90a32cd-4695-462f-9583-fe04f59d2bc7)
 1. You should be redirected to the Payments Overview page. Check that account is complete. Navigate to WooPayments settings. Check that all payment methods were enabled.
-![account-overview-complete](https://github.com/user-attachments/assets/0ac97d1c-f6aa-486a-8eaf-faa85949bd77)
+![overview-page](https://github.com/user-attachments/assets/09b3b10c-6b9a-41cd-8beb-1af6d56dcae4)
 ![image](https://github.com/user-attachments/assets/be37a9c6-2e0c-4217-a545-d782c53c1d3d)
 
 ## Onboard via Payments Connect
