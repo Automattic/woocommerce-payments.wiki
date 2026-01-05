@@ -669,7 +669,7 @@ Perform all the steps as for the classic checkout described above (except the no
 ![stripe-embedded-kyc](https://github.com/user-attachments/assets/fb603ec2-8092-4fea-a5fc-0d3555d48f31)
 1. In a few seconds you will see the final success step. Click "Go to Payments Overview" and you will be taken to the WooPayments Overview page.
 1. Confirm the account is created and its status displayed:
-![overview-page](https://github.com/user-attachments/assets/0fc80881-59da-40f6-87e5-578a5007b371)
+![overview-page](https://github.com/user-attachments/assets/09b3b10c-6b9a-41cd-8beb-1af6d56dcae4)
 1. Navigate to WooPayments settings. Check that selected payment methods were transferred to live account:
 ![pms-transferred-to-live-account](https://github.com/user-attachments/assets/826f9d1b-afdc-47bc-b990-aebaad13bd26)
 
