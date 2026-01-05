@@ -737,7 +737,7 @@ Perform all the steps as for the classic checkout described above (except the no
 ![connect page - finish verifications](https://github.com/user-attachments/assets/dcce9892-af16-464b-b032-bce8070653b7)
 1. Complete the Stripe KYC by providing all the details asked in multiple steps, such as full name, email, date of birth, full address, phone number, social security number, test bank account, etc. On the last step, wait for all verifications to finish (they have "Verifying" loading badges) and then click the "Agree and submit" button. In a few seconds you will get redirected to the **Payments > Overview** page.
 1. Check that both Payments and Payouts are enabled. Please note that it may take around 30 seconds to a minute for platform webhooks to arrive at your test store; in that case, you need to wait and refresh the page.
-![overview-page](https://github.com/user-attachments/assets/0fc80881-59da-40f6-87e5-578a5007b371)
+![overview-page](https://github.com/user-attachments/assets/09b3b10c-6b9a-41cd-8beb-1af6d56dcae4)
 
 ## Onboard via Payments Connect as a builder
 
