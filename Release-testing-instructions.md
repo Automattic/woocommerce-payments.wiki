@@ -83,3 +83,4 @@
 * [v10.2.0](https://github.com/Automattic/woocommerce-payments/wiki/Release-testing-instructions-for-WC-Payments-10.2.0)
 * [v10.3.0](https://github.com/Automattic/woocommerce-payments/wiki/Release-testing-instructions-for-WC-Payments-10.3.0)
 * [v10.4.0](https://github.com/Automattic/woocommerce-payments/wiki/Release-testing-instructions-for-WC-Payments-10.4.0)
+* [v10.5.0](https://github.com/Automattic/woocommerce-payments/wiki/Release-testing-instructions-for-WC-Payments-10.5.0)
