@@ -76,7 +76,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Change payment method to new card](#change-subscription-payment-method-to-a-new-card)
 * [Change payment method to saved card](#change-subscription-payment-method-to-saved-card)
 * [Set default payment method](#set-default-payment-method)
-* [Change default payment method](#change-default-payment-method)
+* [Change default payment method](#change-subscriptions-default-payment-method)
 
 ### WC Subscriptions integration: Merchant
 
