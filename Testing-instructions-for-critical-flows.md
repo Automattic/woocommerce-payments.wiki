@@ -70,7 +70,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### WC Subscriptions integration: Shopper
 
-* [Purchase free trial subscription](#purchaser-free-trial-subscription)
+* [Purchase free trial subscription](#purchase-free-trial-subscription)
 * [Purchase multiple subscriptions](#purchase-multiple-subscriptions)
 * [Renew subscription](#renew-subscription)
 * [Change payment method to new card](#change-subscription-payment-method-to-a-new-card)
