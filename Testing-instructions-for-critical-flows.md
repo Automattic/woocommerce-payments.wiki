@@ -486,8 +486,6 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 2. Ensure that the store is accessible via public HTTPS URL (e.g. with Jurassic Ninja).
 3. Add a real valid credit card to [Chrome Payment settings](chrome://settings/payments). Test card used to work but no longer. See https://github.com/Automattic/woocommerce-payments/issues/4092.
 
-> **Note:** "Payment Request" option ( Apple Pay, Google Pay, etc. ) will be disabled for subscriptions with free trial if the product isn't virtual or downloadable. This is a limitation of checkout flow and not an issue.
-
 ## Test add a new payment method to an existing subscription
 
 **Expected outcome:**
@@ -1078,8 +1076,6 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 5. Ensure the order items have 'Recurring totals' section with correct subscription price.
 6. Complete the checkout and navigate to 'My account -> Subscriptions'.
 7. Ensure the new subscription is listed.
-
-> **Note:** "Payment Request" option ( Apple Pay, Google Pay, etc. ) will be disabled for subscriptions with free trial if the product isn't virtual or downloadable. This is a limitation of checkout flow and not an issue.
 
 ### Purchase multiple subscriptions
 Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
