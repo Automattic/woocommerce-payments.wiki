@@ -1,3 +1,8 @@
+### Amazon Pay
+
+- When onboarding a new US-based store, ensure Amazon Pay is available
+- Ensure Amazon Pay is available in the settings
+
 ### resolve false block checkout incompatibility warnings
 
 #### Testing instructions
