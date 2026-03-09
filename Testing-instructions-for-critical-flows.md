@@ -535,32 +535,16 @@ Ability to save payment information to Stripe Link and use it for the checkout.
 * Save changes
 * Set store currency to USD (_Merchant site -> My account -> Account details -> Default currency_)
 * Add any product to the cart and proceed to the checkout
-* Before continuing with the next steps, ensure that the email input field on the checkout page is not filled out with the email that exists on the Stripe Link. Refresh the page if any changes were made to accomplish this
-* On the checkout page, confirm that the Stripe Link button is visible in the email input field
-
-![email-field](https://github.com/user-attachments/assets/6ababb5e-ffb8-4dd8-a82d-aab4e76643b6)
-
-
-* In case page loading ended up with the email input field being filled out with an email address, click the Stripe Link button and confirm, that there is an option to provide email and phone like this:
+* Fill in the billing/shipping/card information
+* Stripe Link should allow you to register. Fill in email, phone number (`2065555555` for US) and full name
 
 ![cards](https://github.com/user-attachments/assets/3e3f35cc-1633-41f0-ab73-af53a63054e8)
 
-* In case page loading ended up with the email input field being empty, type any email that doesn't exist in the Stripe Link system, also click the Stripe Link button, and confirm that the checkbox from the screenshot above is successfully displayed as part of the Stripe Payment Element.
-* After providing all the informations, click _Place order_ and confirm that the checkout finished successfully.
+* After providing all the information, click _Place order_ and confirm that the checkout finished successfully.
 
 * Add a new product to the cart and go to the checkout page
-* Type in the email address that was previously saved to the Stripe Link account
-* Confirm that the Stripe autofill authentication modal appeared
-  <img width="437" alt="image" src="https://user-images.githubusercontent.com/22319444/232052955-74fdfb1f-d152-4cb5-9db9-356c8467e906.png">
-
-
-* Enter `000000` and confirm, that the autofill modal now lists the address that was saved in the previous testing steps
-  <img width="433" alt="image" src="https://user-images.githubusercontent.com/22319444/232052752-48d3e0df-2aad-4503-8e95-43e816bb8fc5.png">
-
-
-* Confirm that all the billing fields (First Name, Last Name, Address Line 1, Address Line 2, City, State, Postcode and Country) are populated successfully from the saved Stripe Link account
-* Type in a phone number
-* When opening Card gateway, confirm that it's replaced with the Stripe Link element that refers to the card that was saved in the previous steps
+* Expand the Card payment method
+* Confirm that the Card inputs have been replaced by the Stripe Link UI
   <img width="231" alt="image" src="https://user-images.githubusercontent.com/22319444/232052005-540a71aa-86ca-40fd-8570-aba19549a02f.png">
 
 * Click _Place order_ and confirm that the checkout ended up with a success
