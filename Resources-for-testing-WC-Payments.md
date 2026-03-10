@@ -30,6 +30,7 @@ Some of the [Critical Flows](https://github.com/Automattic/woocommerce-payments/
 
 * US address (Automattic’s address): 60 29th Street #343 San Francisco, CA 94110
 * UK address (Automattic’s address): 100 New Bridge Street London, EC4V 6JA
+* Stripe test identities: https://docs.stripe.com/connect/testing?accounts-namespace=v2#identity-verification
 * Stripe test cards: https://stripe.com/docs/testing#cards 
 * Cards and mock data for testing disputes: https://stripe.com/docs/testing#disputes
 * Plugin page on WordPress.org: https://wordpress.org/plugins/woocommerce-payments/ 
