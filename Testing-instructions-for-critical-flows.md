@@ -24,14 +24,12 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with shortcode checkout
 * Test the ["Subscription checkout with Link & payment method change"](#subscription-checkout-with-link--payment-method-change) experience with blocks checkout
 * Test the ["Manage payment method with regular card"](#manage-payment-method-with-regular-card) experience
-* Test the ["Delete payment method"](#delete-payment-method) experience
 * Test the ["Manage payment method with 3DSv2 card"](#manage-payment-method-with-3dsv2-card) experience
 * Test the ["Manage payment method with declined 3DSv2 card"](#manage-payment-method-with-declined-3dsv2-card) experience
 * Test the ["$1M cart limit"](#1m-cart-limit) experience with shortcode checkout
 * Test the ["$1M cart limit"](#1m-cart-limit) experience with blocks checkout
 
 ### Merchant
-* [Open admin area as non-admin](#open-admin-area-as-non-admin)
 * [Onboard via WooCommerce Settings - NOX in-context](#onboard-via-woocommerce-settings---nox-in-context)
 * [Onboard via Launch Your Store (LYS) - NOX in-context](#onboard-via-launch-your-store-lys---nox-in-context)
 * [Onboard via Payments Connect - deprecated](#onboard-via-payments-connect)
@@ -39,9 +37,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Manual plugin installation and setup](#manual-plugin-installation)
 * [Plugin update (via plugins page)](#plugin-update-via-plugins-page)
 * [Manual capture](#manual-capture)
-* [Full refund](#full-refund)
 * [Partial refund](#partial-refund)
-* [Refund failure](#refund-failure)
 * [View account balances](#view-account-balances)
 * [View transactions](#view-transactions)
 * [Filter transactions](#filter-transactions)
@@ -62,11 +58,7 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### WC Subscriptions integration: Shopper
 
-* [Purchase free trial subscription](#purchase-free-trial-subscription)
-* [Purchase multiple subscriptions](#purchase-multiple-subscriptions)
 * [Renew subscription](#renew-subscription)
-* [Change payment method to new card](#change-subscription-payment-method-to-a-new-card)
-* [Change payment method to saved card](#change-subscription-payment-method-to-saved-card)
 * [Set default payment method](#set-subscriptions-default-payment-method)
 * [Change default payment method](#change-subscriptions-default-payment-method)
 
@@ -78,14 +70,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * [Promote subscriptions with a discount coupon (signup, one-off, or recurring)](#promote-subscriptions-with-a-discount-coupon-signup-one-off-or-recurring)
 * [Renew subscription automatically](#renew-subscription-automatically)
 * [Renew subscription manually](#renew-subscription-manually)
-
-### Multi-currency: Merchant
-
-* [Multi-currency: Set up](#multi-currency-set-up)
-* [Multi-currency: Edit](#multi-currency-edit)
-* [Multi-currency: Add widget](#multi-currency-set-up)
-* [Multi-currency: Onboarding](#multi-currency-onboarding)
-* [Multi-currency: Block Widget for Currency Switcher](#multi-currency-block-widget-for-currency-switcher)
 
 ### Multi-currency: Shopper
 
@@ -403,12 +387,6 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
 * Observe the payment method listed on the payment methods page: ![](![SuZZsx2JMH.png](https://user-images.githubusercontent.com/1527164/188526572-baeffaec-0a9b-45c6-86c8-428f75c97ac2.png))
 * Use the newly saved payment method to purchase a simple product
 
-### Delete payment method
-* After a payment method being added in 'Add new payment method', note the 'Delete' button located on the right side of the payment method entry.
-* Click the 'Delete' button.
-* Observe 'Payment method deleted.' success message.
-* Observe the payment method is not listed anymore: ![](![1ZfoqvNcFF.png](https://user-images.githubusercontent.com/1527164/188526574-88210f9e-7fcb-4fab-a710-de94bcd5b904.png))
-
 ### Manage payment method with 3DSv2 card
 * As a Shopper navigate to _My account -> Payment methods_ and click _Add payment method_ button.
 * Fill the form in with card number `4000000000003220`, future expiration date, and any CVC code
@@ -532,15 +510,6 @@ Perform all the steps as for the classic checkout described above (except the no
 2. Add a 3DS test card like 4000002500003155 to [Chrome Payment settings](chrome://settings/payments). Any cardholder name, valid expiration date and any CVV will work.
 3. Try to pay with that card using the Payment Request button.
 4. Order should be completed successfully.
-
-## Open admin area as non-admin
-
-1. Open an incognito window
-2. As a Merchant go to wp-admin > Users > Add new user
-3. Create a new user with the editor role
-4. Log to wp-admin using the newly created user credentials
-5. Make sure no error shows up
-6. Keep this tab open and execute again steps 3 and 4 while doing the [onboarding](#onboard-via-woocommerce-settings) as an admin on another tab/browser repeat again after onboarding
 
 ## Onboard via WooCommerce Settings - NOX in-context
 
@@ -711,16 +680,6 @@ Perform all the steps as for the classic checkout described above (except the no
 
 **Note:** when trying to change order status to "Cancelled" before capturing a payment, a modal should appear to indicate that authorization will be cancelled. If approved, order form will be submitted to process status change.
 
-## Full refund
-
-1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#regular-checkout).
-2. Click `Refund` button to activate refund UI.
-3. Update `Qty` and `Refund amount` fields to make sure all products and fees are refunded.
-4. Click `Refund [sum] via WooPayments (Card)` button to issue refund.
-5. After page reload check order status (`Refunded`) and notes in the right sidebar. Successful refund notes should be added.
-6. Go to transaction details page by clicking the link at one of the order notes (`pi_abcd...`).
-7. Check transaction summary and timeline details. It should reflect status `Refunded` and refunded amounts.
-
 ## Partial refund
 
 1. Go to the order page for the order purchased with WC Payments. You might need to create one using steps from [normal card checkout flow](#regular-checkout).
@@ -731,18 +690,6 @@ Perform all the steps as for the classic checkout described above (except the no
 6. Go to transaction details page by clicking the link at one of the order notes (`pi_abcd...`).
 7. Check transaction summary and timeline details. It should reflect status `Partial refund` and refunded amounts.
 8. Repeat steps 2-6. Make sure following partial refunds work well and reflected on `Payment details` page.
-
-## Refund failure
-
-1. As a Shopper make a purchase using this test card `4000000000005126` and make a note of order number.
-2. As a Merchant go to the order page for the created order.
-3. Click `Refund` button to activate refund UI.
-4. Update `Qty` and `Refund amount` fields to make sure all or part of the products and fees are refunded.
-5. Click `Refund [sum] via WooPayments (Card)` button to issue refund.
-6. After page reload check order status (`Refunded`) and notes in the right sidebar. **Successful refund notes should be added**.
-7. Reload the order page, check that refund failure notes added to the order.
-8. Go to **Payments > Transactions** page.
-9. Check transaction with `Refund failure` status is listed.
 
 ## View account balances
 
@@ -1001,26 +948,6 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 
 ✅ As a shopper, confirm the coupon code works and shows the correct discount. (See shopper flow below.)
 
-### Purchase free trial subscription
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
-
-1. As a Merchant create a subscription product (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
-2. Modify the subscription: set 'Free trial' to e.g. 14 days, click 'Update' button in the top-right block on the product edit page.
-3. As a Shopper add the product to the cart and start the checkout.
-4. Ensure the total is '$0.00' and the product price includes e.g. ' with a 14-day free trial'.
-5. Ensure the order items have 'Recurring totals' section with correct subscription price.
-6. Complete the checkout and navigate to 'My account -> Subscriptions'.
-7. Ensure the new subscription is listed.
-
-### Purchase multiple subscriptions
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
-
-1. As a Merchant create 2 subscription products (see [official documentation](https://docs.woocommerce.com/document/subscriptions/) for more details).
-2. As a Shopper add both products to the cart and complete checkout.
-3. Navigate to 'My account -> Subscriptions'.
-4. Ensure the listing contains only one new entry, click the 'View' button on the right side of the entry.
-5. Ensure 'Subscription totals' section lists the subscription products with the correct price.
-
 ### Renew subscription
 Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
@@ -1032,30 +959,6 @@ Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-
 5. You expected to land on the checkout page.
 6. Ensure the 'Complete checkout to renew now.' success message is shown up.
 7. Complete the checkout and ensure the 'Related orders' section in the subscription has a new entry.
-
-### Change subscription payment method to a new card
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
-
-1. Follow steps from 'Purchase subscription product'.
-2. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
-3. Observe 3 buttons for 'Actions'. Click 'Change payment' button.
-4. In the second block, select 'Use a new payment method' option.
-5. Provide 4242424242424242 as the test card number, future expiration date, and a CVC code.
-6. Click 'Change payment method' button.
-7. Observe the 'Payment method updated.' success message.
-8. Ensure the 'Payment' line in the very first block is reflecting the card data you have provided.
-
-### Change subscription payment method to saved card
-Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
-
-1. Follow steps from 'Add new payment method'.
-2. Follow steps from 'Purchase subscription product'.
-3. As a Shopper, navigate to 'My account -> Subscriptions' and open the newly created subscription entry.
-4. In the very first block, observe 3 buttons. Click 'Change payment' button.
-5. In the second block, select the method created at the first step.
-6. Click 'Change payment method' button.
-7. Observe the 'Payment method updated.' success message.
-8. Ensure the 'Payment' line in the very first block is reflecting the card data you have provided.
 
 ### Set subscriptions default payment method
 Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
@@ -1133,93 +1036,6 @@ This flow requires that the store has a coupon set up. Follow the steps in `Prom
 * Navigate to `My account → Subscriptions`
 
 ✅ Ensure the newly purchased subscription appears on this page and the details are correct.
-
-## Multi-currency: Set up
-
-1. Go to `WooCommerce -> Home`. You will see a generic inbox notification prompting the merchant to set up multi-currency. Clicking `Set up now ` will redirect the merchant to WP Admin on the "Multi-Currency" tab on the `WooCommerce > Settings` page.
-1. On the settings page, click the `Add Currencies` button. A modal should appear.
-1. Verify that the search box works as expected by searching for a currency and verifying that the currency list updates only the expected currency displays.
-1. Verify that all the flags are displaying correctly.
-1. Tick the `Danish Krone` option in the currency list then click `Update selected`. The UI should update and Danish Krone should now be in the list of enabled currencies.
-1. Verify that currency code isn’t being duplicated in the modal and in the list.
-1. Click the bin icon to the right of Danish Krone. Verify that Danish Krone gets removed from the list of enabled currencies.
-1. Make sure there is no way to edit/delete the default currency.
-
-## Multi-currency: Edit
-1. As a Merchant go to WooCommerce > Settings > Multi-Currency, and then click manage for one of the currencies (You may need to add more than one currency to see manage)
-1. Change any setting
-1. Save
-1. You should see no error or blank page in this process
-
-## Multi-currency: Add widget
-
-1. In WP Admin, click on `Appearance > Widgets`. Verify you can see "Currency Switcher" in the list of available widgets.
-1. Click on the currency switcher widget and add it to the sidebar of the site. Tick both the `Display currency symbols` and `Display flags` options.
-1. Go to Settings -> General and change the default currency of the store from USD to EUR.
-1. Go to Settings -> Multi-Currency. Check that the default currency is Euros, and the rates displayed for the other currencies are roughly in line with the current currency conversion rates between Euros and each currency.
-1. Go to Settings -> General and change the default currency of the store back to USD.
-1. Go back to the Settings -> Multi-Currency page and verify that USD is now the default currency, and the rates being displayed are now in line with the conversion rates between USD and each currency.
-
-## Multi-currency: onboarding
-
-### Expected outcome
-
-If the users didn't complete the MC onboarding, the action button on the note on `WooCommerce > Home` titled `Sell users in multiple currencies` should redirect the users to the Multi-currency onboarding screen. And users can complete the onboarding and set the Multi-currency parameters like enabled currencies, storefront breadcrumb switcher and auto currency switch feature from that screen.
-
-### Testing instructions
-
-#### Manual Testing:
-
-1. Open *WooCommerce > Home* page and click **Sell worldwide in multiple currencies** link in the **Things to do next** task list, or click the **Set up now** button in the **Sell worldwide in multiple currencies** titled note.
-1. Check the currency in the description matches the store currency.
-1. Follow the wizard tasks
-1. Check if the button shows the right amount
-1. Check if WooCommerce Multi-Currency tab settings match with the settings you've chosen in the onboarding wizard.
-1. Check if you can re-enter the onboarding wizard once you've completed the tasks.
-
-#### Upe manual testing
-
-1. Enable some UPE methods to pre-add currencies to the enabled currencies list
-1. Open the onboarding wizard
-1. Check if those pre-added currencies available for selection, they shouldn't be on the checkbox list, they should be displayed as text above the currency selection form.
-
-#### Status Reset
-
-Once you completed the onboarding wizard, you can delete the `wcpay_multi_currency_setup_completed` option to reset the onboarding status with this query:
-
-```sql
-DELETE FROM wp_options where option_name = 'wcpay_multi_currency_setup_completed'
-```
-
-If you want the whole multi-currency states reverted back, you can run this query:
-
-```sql
-DELETE FROM wp_options where option_name like '%multi_currency%'
-```
-
-## Multi-currency: Block Widget for Currency Switcher
-
-### Expected outcome
-
-Users will have a configurable currency switcher on their widget areas, which they can style and hide/show features as they want. They can have multiple widgets with different settings.
-
-ℹ️ **Known issue**: Flags icons (emojis) are not supported on every device. For example Windows will render the country code instead.
-
-### Testing instructions
-
-#### As a block widget:
-
-1. Go to Appearance -> Widgets in WP Admin, add a new block to the sidebar by clicking the plus icon at the bottom of the existing sidebar widgets, and selecting Currency Switcher.
-1. Click update on the top right corner of the page, then open a new tab on your site and verify that you can see the currency switcher in the sidebar.
-1. Go back to Appearance -> Widgets and open the settings pane on the right. Play with toggling the various settings on/off and verify that the preview of the widget updates accordingly
-1. After making some changes, click update, then go to a page on your site and verify the currency switcher style updated accordingly.
-1. Test changing the currency via the new widget that was added, and do a few quick smoke tests to make sure currency is converted as expected on the store and when purchasing a product.
-
-#### As a block via the editor:
-
-1. Go to Pages -> Add New and add a test page to your site. Open the block editor for the new page. Add a new block to this page and select Currency Switcher.
-1. Switch to Preview mode (or save the change then go to the page on your store) and verify that you can see the currency switcher on the page where you added it.
-1. Repeat the tests above (changing the options and ensuring the changes get applied) to make sure all is working as expected when the widget is added as a block on a page.
 
 ## Multi-currency: Check out as a guest shopper
 
