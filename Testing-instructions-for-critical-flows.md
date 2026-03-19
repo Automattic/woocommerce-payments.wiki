@@ -7,10 +7,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### Shopper
 * Ensure you went through the ["Merchant store setup" section](#merchant-store-setup)
-* Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with shortcode checkout
-* Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with blocks checkout
-* Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with shortcode checkout
-* Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with blocks checkout
 * Test the ["WooPay checkout"](#woopay-checkout) experience with shortcode checkout
 * Test the ["WooPay checkout"](#woopay-checkout) experience with blocks checkout
 * Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
@@ -166,41 +162,6 @@ Testing Instructions
 - Fill the other gateway Credit Card details
 - Try to submit
 - The error "Your card number is incomplete" should not show up
-
-### Checkout failures (with various cards)
-
-**Note:** When testing card failures, make sure you keep the errors under 10 failures in a lapse of 5 minutes. Passing this threshold results in the Card Testing Prevention flag being enabled for your account, which will prevent you from using test cards when testing other flows. This flag can be lifted, but it's simpler to avoid it.
-
-Follow the steps for checkout with a normal card but using the following test cards:
-
-| Card number      | Expected error message                                                          |
-|------------------|---------------------------------------------------------------------------------|
-| 4000000000000002 | Error: Your card was declined.                                                  |
-| 4000000000009995 | Error: Your card has insufficient funds.                                        |
-| 4000000000009987 | Error: Your card was declined.                                                  |
-| 4000000000000069 | Error: Your card has expired.                                                   |
-| 4000000000000127 | Error: Your card's security code is incorrect.                                  |
-| 4000000000000119 | Error: An error occurred while processing your card. Try again in a little bit. |
-| 4242424242424241 | Your card number is invalid.                                                    |
-
-All the cards from the previous table except the last one (4242424242424241) should generate a failed order when checkout is submitted. To validate it:
-
-* As a merchant, under _WooCommerce > Orders_, confirm that the latest order was created successfully, but has a `Failed` status.
-* Open the order, confirm that in the _Order Notes_ there is a message that indicates that the payment failed and the reason for the failure (which should be the same that was displayed to the shopper during checkout).
-
-### Checkout & save payment method
-* As a merchant, go to the _Payments > Settings_ page, and make sure the "Enable payments via saved cards" setting is enabled. Make sure the WooPay payment method is not enabled for this test.
-* Add regular product to cart and go to checkout as a logged in user.
-* Confirm that card fields are displayed.
-* Fill the form with card number `4242424242424242`, future expiration date, and any CVC code.
-* Check the "save payment method" option and checkout.
-* Confirm order complete page is shown.
-* As a merchant, under _WooCommerce > Orders_, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
-* Back as a customer, add another item to cart and go to checkout to confirm that the saved payment method is displayed.
-* Confirm you can successfully checkout with that saved payment method.
-
-Repeat the instructions, but use a 3DS test card instead (please ensure to use the 3DS card for the saved payment method as well): `4000002500003155`.
 
 ### Pay for Order
 * Add a product and go to the checkout page
