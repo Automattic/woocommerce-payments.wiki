@@ -7,8 +7,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### Shopper
 * Ensure you went through the ["Merchant store setup" section](#merchant-store-setup)
-* Test the ["Regular checkout"](#regular-checkout) experience with shortcode checkout
-* Test the ["Regular checkout"](#regular-checkout) experience with blocks checkout
 * Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with shortcode checkout
 * Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with blocks checkout
 * Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with shortcode checkout
@@ -125,7 +123,13 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 - Go to WooPayments pages and confirm that they are loading as expected.
 
 #### Checkout with a normal credit card
-- Follow the ["Regular checkout"](#regular-checkout) listed for the single site flow.
+- Add regular product to cart and go to checkout as a guest.
+- Confirm that card fields are displayed.
+- Fill the form with missing credit card fields, submit form, confirm errors are displayed.
+- Fill the form with card number 4242424242424242, future expiration date, and any CVC code, submit the form.
+- Confirm order complete page is shown.
+- As a merchant, under WooCommerce > Orders, confirm that the latest order was created successfully.
+- Under transactions, confirm that the transaction details are recorded successfully.
 
 ## Test checkout versions
 ### Merchant store setup
@@ -165,17 +169,14 @@ Testing Instructions
 - Try to submit
 - The error "Your card number is incomplete" should not show up
 
-### Regular Checkout
+### Checkout with SCA card
 * Add regular product to cart and go to checkout as a guest.
 * Confirm that card fields are displayed.
-* Fill the form with missing credit card fields, submit form, confirm errors are displayed.
-* Fill the form with card number `4242424242424242`, future expiration date, and any CVC code, submit the form.
+* Use one of the SCA cards ( https://stripe.com/docs/testing#regulatory-cards ), future expiration date, and any CVC code, submit the form
+* An additional modal should be displayed to confirm card authorisation
 * Confirm order complete page is shown.
 * As a merchant, under _WooCommerce > Orders_, confirm that the latest order was created successfully.
 * Under transactions, confirm that the transaction details are recorded successfully.
-
-### Checkout with SCA card
-Follow the steps for regular checkout (above) but use one of the SCA cards: https://stripe.com/docs/testing#regulatory-cards. When placing the order an additional modal should be displayed to confirm card authorisation.
 
 ### Checkout failures (with various cards)
 
