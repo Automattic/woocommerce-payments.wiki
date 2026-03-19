@@ -7,8 +7,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 
 ### Shopper
 * Ensure you went through the ["Merchant store setup" section](#merchant-store-setup)
-* Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with shortcode checkout
-* Test the ["Checkout with SCA card"](#checkout-with-sca-card) experience with blocks checkout
 * Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with shortcode checkout
 * Test the ["Checkout failures (with various cards)"](#checkout-failures-with-various-cards) experience with blocks checkout
 * Test the ["Checkout & save payment method"](#checkout--save-payment-method) experience with shortcode checkout
@@ -168,15 +166,6 @@ Testing Instructions
 - Fill the other gateway Credit Card details
 - Try to submit
 - The error "Your card number is incomplete" should not show up
-
-### Checkout with SCA card
-* Add regular product to cart and go to checkout as a guest.
-* Confirm that card fields are displayed.
-* Use one of the SCA cards ( https://stripe.com/docs/testing#regulatory-cards ), future expiration date, and any CVC code, submit the form
-* An additional modal should be displayed to confirm card authorisation
-* Confirm order complete page is shown.
-* As a merchant, under _WooCommerce > Orders_, confirm that the latest order was created successfully.
-* Under transactions, confirm that the transaction details are recorded successfully.
 
 ### Checkout failures (with various cards)
 
