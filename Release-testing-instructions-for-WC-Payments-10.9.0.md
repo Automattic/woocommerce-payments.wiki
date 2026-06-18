@@ -64,10 +64,11 @@ To return to the default (disabled) state: `wp option delete _wcpay_feature_repo
 3. Select a range with **no balance activity** (e.g. the previous year on a newer account), or click **Reset** to clear the date filter entirely.
    - ✅ The summary is replaced by an empty state: heading **"No balance activity"** + *"Your Balance summary will appear here once there's enough data to display."*
    - ✅ **Print** and **Export** become **disabled**.
-4. The Export/Print buttons live in the page header (above the tabs). When disabled, hovering/focusing surfaces a reason that matches the cause:
-   - No date range applied → *"Select a date range to enable Print and Export."*
-   - Still loading → *"Print and Export are available once the Balance report finishes loading."*
-   - Selected range has no activity (empty result) → *"Print and Export are unavailable when the selected range has no Balance activity."*
+4. The Export/Print buttons sit in the page header (above the tabs). When there's no usable data they are **visibly disabled** (greyed out), and the report body shows the **"No balance activity"** empty state (or a loading state while fetching).
+   - Note: the *specific reason* is **announced to screen readers only** — exposed via `aria-describedby` to a visually-hidden (`screen-reader-text`) element, **not** a hover tooltip. To verify the exact wording, use a screen reader (e.g. VoiceOver) or inspect the button's `aria-describedby` target in DevTools. The three messages are:
+     - No date range applied → *"Select a date range to enable Print and Export."*
+     - Still loading → *"Print and Export are available once the Balance report finishes loading."*
+     - Selected range has no activity (empty result) → *"Print and Export are unavailable when the selected range has no Balance activity."*
 
 ### 4. Fees tab
 
