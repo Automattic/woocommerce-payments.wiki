@@ -12,8 +12,6 @@ Subscriptions-related tests are now part of the WooCommerce Subscriptions integr
 | User type | Area               | Flow Name                               | Testing instructions |
 |-----------|--------------------|-----------------------------------------|----------------------|
 | Merchant  | Admin              | [Open admin area as non-admin](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#open-admin-area-as-non-admin)               | :white_check_mark:   |
-| Merchant  | Onboarding         | [Onboard via Payments Connect](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-payments-connect)   | :white_check_mark:   |
-| Merchant  | Onboarding         | [Onboard via Payments Connect as a builder](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-payments-connect-as-a-builder)   | :white_check_mark:   |
 | Merchant  | Onboarding         | [Onboard via WooCommerce Payments Settings](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-woocommerce-settings---nox-in-context)  | :white_check_mark:  |
 | Merchant  | Onboarding         | [Onboard via Launch Your Store](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#onboard-via-launch-your-store-lys---nox-in-context) | :white_check_mark: |
 | Merchant  | Onboarding         | [Manual plugin installation and setup](https://github.com/Automattic/woocommerce-payments/wiki/Testing-instructions-for-critical-flows#manual-plugin-installation)       | :white_check_mark:   |
