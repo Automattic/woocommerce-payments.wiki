@@ -44,7 +44,7 @@ To return to the default (disabled) state: `wp option delete _wcpay_feature_repo
 
 ### 3. Balance tab
 
-<img width="1563" height="822" alt="image" src="https://github.com/user-attachments/assets/c9861adb-67fb-4d88-a4c2-8a282a4d139f" />
+![image](https://github.com/user-attachments/assets/c9861adb-67fb-4d88-a4c2-8a282a4d139f)
 
 1. On the **Balance** tab, observe the date control.
    - ✅ The **date range filter is open/expanded by default** (it's the report's only control — this is intentional and differs from the Fees tab).
@@ -71,7 +71,7 @@ To return to the default (disabled) state: `wp option delete _wcpay_feature_repo
 
 ### 4. Fees tab
 
-<img width="3124" height="1696" alt="image" src="https://github.com/user-attachments/assets/912eaf83-b6e8-4259-a5e4-0871b1c3683a" />
+![image](https://github.com/user-attachments/assets/912eaf83-b6e8-4259-a5e4-0871b1c3683a)
 
 1. On the **Fees** tab, observe the toolbar.
    - ✅ **No filters are applied by default** — the report shows **all-time** fees (unlike Balance, which defaults to the previous month). Only an **Add filter** button (collapsed) and a **Search fees** box are shown.
@@ -96,7 +96,7 @@ To return to the default (disabled) state: `wp option delete _wcpay_feature_repo
 
 ### 5. Date presets (shared by both tabs — same DataViews date filter)
 
-<img width="456" height="601" alt="image" src="https://github.com/user-attachments/assets/819bc3cb-d9f0-49fb-8b9e-1b45b9e8bf58" />
+![image](https://github.com/user-attachments/assets/819bc3cb-d9f0-49fb-8b9e-1b45b9e8bf58)
 
 The presets shown depend on the selected **Condition**:
 - **Between (inc)** → **Previous month, Previous year, Last 7 days, Last 30 days, Month to date, Last year, Year to date, Custom**.
@@ -113,7 +113,7 @@ The presets shown depend on the selected **Condition**:
 
 ### 6. Feedback survey (Balance tab)
 
-<img width="1531" height="337" alt="image" src="https://github.com/user-attachments/assets/bd152d02-2ea4-4a81-8b00-87535094fd1f" />
+![image](https://github.com/user-attachments/assets/bd152d02-2ea4-4a81-8b00-87535094fd1f)
 
 1. On the **Balance** tab, locate the inline feedback prompt: *“Did this report give you the information you needed?”* with thumbs up/down.
 2. Click **thumbs up** → optional comment (*“What did you use this report for?”*); click **thumbs down** → optional comment (*“What's missing?”*).
@@ -125,7 +125,7 @@ The presets shown depend on the selected **Condition**:
 
 ### 7. CSV export & Print
 
-<img width="3456" height="1774" alt="image" src="https://github.com/user-attachments/assets/b33494ce-a71c-483b-a103-8b3606dcfd9a" />
+![image](https://github.com/user-attachments/assets/b33494ce-a71c-483b-a103-8b3606dcfd9a)
 
 **Fees export**
 1. On the Fees tab, click **Export** (primary button in the page header — the Fees tab has no Print button).
