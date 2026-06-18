@@ -125,7 +125,7 @@ The presets shown depend on the selected **Condition**:
 
 ### 7. CSV export & Print
 
-![image](https://github.com/user-attachments/assets/b33494ce-a71c-483b-a103-8b3606dcfd9a)
+![image](https://github.com/user-attachments/assets/0ba33d37-da15-4bf6-84c7-7d0a5afe6e95)
 
 **Fees export**
 1. On the Fees tab, click **Export** (primary button in the page header — the Fees tab has no Print button).
