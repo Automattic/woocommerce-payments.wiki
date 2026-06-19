@@ -335,6 +335,7 @@ If you onboarded on Stripe with a US-based account, you can follow the instructi
   ![2023-08-18 14 10 31](https://github.com/Automattic/woocommerce-payments/assets/273592/c071d9b1-cace-473c-8483-110c0523a361)
 - WooPay must be enabled on the product page (Via _WooCommerce > WooPayments Settings > Express checkouts > WooPay > "Customize"_)
   ![Screenshot 2023-08-18 at 2 13 48 PM](https://github.com/Automattic/woocommerce-payments/assets/273592/3e33f25f-dfcc-472a-8127-925b0842691a)
+- Shoppers have a US phone number. Use the company testing number. See 3b9eb-pb
 
 #### Create an account via WooPay login form
 - As a customer, navigate to a product page for a product (any kind of product should work: simple, variable, virtual, subscription)
