@@ -153,9 +153,8 @@ Testing Instructions
 * Click on 'Pay for Order', check that you see the errors displayed.
 * Fill out the form, check the box 'Save payment information to my account for future purchases.', click on 'Pay for Order', verify the order is placed.
 * Check that the payment method has been saved, for example from _My Account > Payment Methods_.
-* Set the order again to "Pending Payment" and test with a card that requires confirmation (`4000002500003155`).
-* Test without saving the payment method.
-* Repeat steps 1-6 but this time, pay with any non-card payment method (e.g.P24, EPS)
+* Repeat steps above, but this time, test with a card that requires confirmation (`4000002500003155`), AND without saving the payment method.
+* Repeat steps above, but this time, pay with any non-card payment method (e.g.P24, EPS)
 
 ### Toggle terms when saving payment methods
 * As a customer, add a subscription product to the cart and proceed the checkout page.
