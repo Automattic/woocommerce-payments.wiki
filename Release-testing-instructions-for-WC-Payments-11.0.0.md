@@ -80,4 +80,19 @@ Needs a store with at least one dispute (create one with test card `4000 0000 00
 - [ ] Redirects to the **Payments → Disputes** list — not an error or broken page.
 - [ ] The old "Error retrieving dispute" screen never appears.
 
+## 12. Multi-Currency — page-caching auto-detection ([#11859](https://github.com/Automattic/woocommerce-payments/pull/11859))
+
+New default-on behavior: when page caching is detected, WooPayments auto-enables the cache-optimized rendering mode (never-configured sites) or recommends it (configured sites). Affects every store behind page caching — including WP.com/Atomic — on update.
+
+Setup: Multi-Currency enabled with at least one non-default currency. Simulate detected caching with `add_filter( 'wcpay_multi_currency_page_caching_active', '__return_true' );`
+
+1. On a site where the rendering mode was never saved, load any wp-admin page, then open **Payments → Multi-Currency → Store Settings**.
+- [ ] "Price rendering mode" now reads **Optimized for caching** (delete the `wcpay_multi_currency_cache_autodetect_done` option to re-test — auto-enable runs once).
+2. On a site with the mode previously saved (save Store Settings once first):
+- [ ] An info notice recommends caching mode; **Use caching mode** switches the radio and persists; dismissing the notice (X) sticks across reloads.
+3. Remove the filter.
+- [ ] No auto-switch, no notice.
+4. Storefront sanity in both modes:
+- [ ] Prices render in the selected currency and the currency switcher still works.
+
 
