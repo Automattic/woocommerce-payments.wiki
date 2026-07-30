@@ -117,3 +117,7 @@ Setup: WooPayments in test mode.
 2. Open the order in wp-admin and find the note "A test payment of $X was processed using WooPayments in test mode…".
 - [ ] Clicking the payment intent ID link opens the transaction details page correctly (not a broken URL).
 
+## Explicitly out of scope
+
+- **[#11992](https://github.com/Automattic/woocommerce-payments/pull/11992) — subscription renewal "Invalid IP address" under CLI cron.** The failure only reproduces in a genuine no-HTTP-request context (real system cron, or a standalone PHP script invoking `woocommerce_scheduled_subscription_payment` directly) — `wp eval`/WP-CLI sets a loopback `REMOTE_ADDR` that passes validation, and clicking "Process renewal" in wp-admin is itself an HTTP request, so neither reproduces the bug. That leaves no way to trigger it through the WP Admin or front end, and reproducing it needs server file-system access, which third-party testers don't have. Verified instead via automated unit tests covering the mandate payload's `ip_address` resolution (order-preferred, request-fallback, empty-under-cron) and the author's manual testing against a live off-session renewal.
+
