@@ -58,11 +58,13 @@ Open **WooCommerce → Settings → Payments → WooPayments**:
 - [ ] giropay and sofort are absent from the payment-method list; no "incompatible with block-based checkout" warning in the block editor.
 - [ ] Storefront checkout (block + classic) logos render plain, no frames.
 
-## 9. Subscriptions — renewal payment token ([#11897](https://github.com/Automattic/woocommerce-payments/pull/11897))
+## 9. Subscriptions — renewal payment token ([#11897](https://github.com/Automattic/woocommerce-payments/pull/11897), [#12001](https://github.com/Automattic/woocommerce-payments/pull/12001))
 
 1. Guest-purchase a subscription product with 3DS card `4000 0000 0000 3220`, completing the challenge.
 - [ ] The subscription's parent order has a WooCommerce payment token attached (order meta / Payment methods on the subscription), so future renewals can charge it.
 - [ ] Full webhook-race repro and the token-recovery path are described in PR #11897 if this check fails.
+2. Sibling-subscription isolation ([#12001](https://github.com/Automattic/woocommerce-payments/pull/12001)): as a customer, save two cards under **My account → Payment methods**. Buy two subscription products on **different billing schedules** (e.g. one monthly, one yearly) in a single checkout, paying with the first card — both subscriptions now share one parent order. Under **My account → Subscriptions**, point each subscription at a different saved card (untick "Use this payment method for all of my current subscriptions" on both first). Delete the card backing one subscription, then as the merchant open that subscription (**WooCommerce → Subscriptions**) and run **Process renewal** from the sidebar.
+- [ ] Only the renewing subscription recovers the parent order's original card (and gets a note naming it); the other subscription keeps its own card and gets no note.
 
 ## 10. Transaction timeline — site timezone & locale ([#11895](https://github.com/Automattic/woocommerce-payments/pull/11895))
 
@@ -95,4 +97,23 @@ Setup: Multi-Currency enabled with at least one non-default currency. Simulate d
 4. Storefront sanity in both modes:
 - [ ] Prices render in the selected currency and the currency switcher still works.
 
+## 13. Multi-dispute order notes & consolidated warning ([#11991](https://github.com/Automattic/woocommerce-payments/pull/11991), [#11993](https://github.com/Automattic/woocommerce-payments/pull/11993))
+
+Covers a charge that generates more than one dispute (e.g. AmEx/Klarna-style partial disputes) — order notes, the order-edit dispute warning, and the "Dispute N of M" label previously only reflected the first one.
+
+Setup: WooPayments in test mode.
+
+1. As a customer, place an order with test card `4000000404000079` — it auto-creates multiple disputes on the resulting charge.
+2. As merchant, open the order.
+- [ ] The dispute warning banner is a single consolidated message (not repeated per dispute), worded correctly for the dispute type (reads as inquiries only if every awaiting item is an inquiry).
+3. Open **Payments → Transactions** for that charge.
+- [ ] The "Dispute N of M" label lines up with the "Dispute details" heading below it.
+4. Challenge each dispute in turn; replace the cover letter text with `losing_evidence` to force a quick loss.
+- [ ] Once both disputes resolve, the order shows **two** separate "dispute lost" notes — one per dispute, not collapsed into one.
+
+## 14. Test-mode payment note link ([#11989](https://github.com/Automattic/woocommerce-payments/pull/11989))
+
+1. Enable test mode, place an order with `4242 4242 4242 4242`.
+2. Open the order in wp-admin and find the note "A test payment of $X was processed using WooPayments in test mode…".
+- [ ] Clicking the payment intent ID link opens the transaction details page correctly (not a broken URL).
 
