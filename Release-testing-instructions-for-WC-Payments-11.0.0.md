@@ -75,6 +75,8 @@ Open **WooCommerce → Settings → Payments → WooPayments**:
 2. Sibling-subscription isolation ([#12001](https://github.com/Automattic/woocommerce-payments/pull/12001)): as a customer, save two cards under **My account → Payment methods**. Buy two subscription products on **different billing schedules** (e.g. one monthly, one yearly) in a single checkout, paying with the first card — both subscriptions now share one parent order. Under **My account → Subscriptions**, point each subscription at a different saved card (untick "Use this payment method for all of my current subscriptions" on both first). Delete the card backing one subscription, then as the merchant open that subscription (**WooCommerce → Subscriptions**) and run **Process renewal** from the sidebar.
 - [ ] Only the renewing subscription recovers the parent order's original card (and gets a note naming it); the other subscription keeps its own card and gets no note.
 
+> The webhook-side guard added after test-2 is covered separately in flow 16.
+
 ## 10. Transaction timeline — site timezone & locale ([#11895](https://github.com/Automattic/woocommerce-payments/pull/11895))
 
 1. Set the WP site timezone to differ from your browser's; open a transaction details screen.
@@ -126,7 +128,61 @@ Setup: WooPayments in test mode.
 2. Open the order in wp-admin and find the note "A test payment of $X was processed using WooPayments in test mode…".
 - [ ] Clicking the payment intent ID link opens the transaction details page correctly (not a broken URL).
 
+## 15. Express checkout on `[product_page]` shortcode pages ([#12014](https://github.com/Automattic/woocommerce-payments/pull/12014))
+
+Express checkout buttons (Apple Pay / Google Pay / WooPay) were missing from pages that embed a product with the `[product_page]` shortcode, unless the shortcode used exactly `id="123"` with double quotes. All the common syntaxes now work.
+
+**Setup.** A store with at least one express checkout method enabled and *already working on a normal product page* — check that first, because if buttons don't show there, this flow can't tell you anything. Apple Pay needs Safari on macOS/iOS with a card in Wallet; Google Pay needs Chrome with a saved card.
+
+1. Pick a simple, in-stock product that has a price. Note two things about it:
+   - its **ID** — in **Products**, hover the product; the Edit link ends in `post=<ID>`
+   - its **SKU** — open the product, **Inventory** tab, set the SKU to `express-test-sku` if it's empty, and Update.
+2. Create six pages (**Pages → Add New**). In each, add a **Shortcode** block and paste one of the following, replacing `<ID>` with the product's ID. Publish each.
+
+   | # | Shortcode |
+   |---|---|
+   | 1 | `[product_page id="<ID>"]` |
+   | 2 | `[product_page id='<ID>']` |
+   | 3 | `[product_page id=<ID>]` |
+   | 4 | `[product_page id="<ID>" show_title="false"]` |
+   | 5 | `[product_page show_title="false" id="<ID>"]` |
+   | 6 | `[product_page sku="express-test-sku"]` |
+
+3. Visit each of the six pages as a shopper (log out or use a private window).
+- [ ] The express checkout button(s) appear under the Add to cart button on **all six**. Before this fix only page 1 showed them.
+4. On any one of them, click an express button.
+- [ ] The wallet sheet opens with the correct product, price and quantity, and completing it creates a paid order.
+5. Regression sweep — nothing else should have moved:
+- [ ] A normal product page still shows the buttons.
+- [ ] Cart and Checkout still show them.
+- [ ] A plain page with no shortcode shows none.
+- [ ] All these pages load at their usual speed.
+
+**Two intentional changes — please don't report these as bugs:**
+
+- [ ] `[product_page sku="<SKU of a single variation>"]` shows buttons for the **parent** variable product. That's the product the page actually renders.
+- [ ] An escaped `[[product_page id="<ID>"]]` (note the double square brackets) displays the shortcode as literal text with **no** product and **no** express buttons — which is how WordPress itself renders an escaped shortcode.
+
+## 16. Subscriptions — token save guard on paid orders ([#12018](https://github.com/Automattic/woocommerce-payments/pull/12018))
+
+Follow-up to the webhook token save in flow 9. That save now runs only while the order is still unpaid, which stops a repeated payment webhook from re-attaching the original checkout card to a subscription the customer has since moved to a different card.
+
+The risk worth testing is the opposite direction — the new guard skipping a save it should still make, leaving a subscription with no card to renew against. This flow re-verifies that the card always gets attached.
+
+**Setup.** WooCommerce Subscriptions active, WooPayments in test mode, and a subscription product (any billing period).
+
+1. As a **guest**, buy the subscription product with `4242 4242 4242 4242`.
+2. As merchant, open **WooCommerce → Subscriptions** and click into the new subscription.
+- [ ] It has a payment method attached (shown in the *Payment method* column of the list, and on the subscription's own screen) — not "Manual renewal" or blank.
+3. Repeat the purchase as a **logged-in customer**, this time with the 3DS card `4000 0000 0000 3220`, completing the "Complete authentication" challenge.
+- [ ] That subscription also has a payment method attached.
+4. On one of these subscriptions, run **Process renewal** from the merchant sidebar.
+- [ ] A renewal order is created and paid automatically with the attached card.
+5. As the customer, go to **My account → Subscriptions**, open the subscription and use **Change payment** to switch it to a different saved card. Then as merchant run **Process renewal** again.
+- [ ] The renewal is paid with the **new** card, and the subscription's card does not revert to the original one afterwards.
+
 ## Explicitly out of scope
 
 - **[#11992](https://github.com/Automattic/woocommerce-payments/pull/11992) — subscription renewal "Invalid IP address" under CLI cron.** The failure only reproduces in a genuine no-HTTP-request context (real system cron, or a standalone PHP script invoking `woocommerce_scheduled_subscription_payment` directly) — `wp eval`/WP-CLI sets a loopback `REMOTE_ADDR` that passes validation, and clicking "Process renewal" in wp-admin is itself an HTTP request, so neither reproduces the bug. That leaves no way to trigger it through the WP Admin or front end, and reproducing it needs server file-system access, which third-party testers don't have. Verified instead via automated unit tests covering the mandate payload's `ip_address` resolution (order-preferred, request-fallback, empty-under-cron) and the author's manual testing against a live off-session renewal.
+- **[#12018](https://github.com/Automattic/woocommerce-payments/pull/12018) — the redelivered-webhook half.** The regression this guards against only appears when the payment platform delivers the same `payment_intent.succeeded` event a second time (a retry or an outage replay). There's no way to make that happen from the WP admin or the storefront — reproducing it means replaying the event through WP-CLI with the order's intent and payment-method IDs, which needs server access third party testers don't have. The forward-facing behavior is covered manually by flow 16, and the redelivery case itself by unit tests (`test_payment_intent_successful_skips_token_save_when_order_already_paid` and `..._when_order_paid_without_token`) plus the author's manual replay documented in the PR.
 
