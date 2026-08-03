@@ -149,7 +149,9 @@ Express checkout buttons (Apple Pay / Google Pay / WooPay) were missing from pag
    | 6 | `[product_page sku="express-test-sku"]` |
 
 3. Visit each of the six pages as a shopper (log out or use a private window).
-- [ ] The express checkout button(s) appear under the Add to cart button on **all six**. Before this fix only page 1 showed them.
+- [ ] The express checkout button(s) appear under the Add to cart button on **all six**, and each one is fully rendered — not an empty gap where a button should be.
+
+   For reference, before this fix: page 1 worked; pages 2–5 rendered an empty button area; page 6 rendered nothing at all.
 4. On any one of them, click an express button.
 - [ ] The wallet sheet opens with the correct product, price and quantity, and completing it creates a paid order.
 5. Regression sweep — nothing else should have moved:
