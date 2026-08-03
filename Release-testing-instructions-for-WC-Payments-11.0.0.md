@@ -13,12 +13,21 @@ Covers the load-time refactors (#11920, #11922), checkout style extraction (#118
 5. Open **Payments → Overview, Transactions, Payouts**.
 - [ ] All three load data with no console errors.
 
-## 2. Stripe.js origin assertion — no false positives ([#11853](https://github.com/Automattic/woocommerce-payments/pull/11853), [#11870](https://github.com/Automattic/woocommerce-payments/pull/11870))
+## 2. Stripe.js origin assertion — reverted ([#12002](https://github.com/Automattic/woocommerce-payments/pull/12002))
 
-A new client-side assertion blocks payment if Stripe.js loads from an unexpected origin. Verify it stays silent on a healthy store:
+The client-side origin assertion that shipped in test-1 and test-2 has been **removed** from this release. There is no new behavior to verify — the check is simply gone. This flow confirms the removal is clean and checkout is unaffected.
 
-- [ ] On block checkout, classic checkout, **Pay for Order**, and **Add payment method** pages: card fields render, payment proceeds, and there is **no** origin warning in the console.
-- [ ] Optional (attack simulation): repoint the `stripe` script handle via `script_loader_src` to another domain — checkout should be blocked with a generic notice and a console-only diagnostic. See PR #11853 for the snippet.
+1. Place an order with `4242 4242 4242 4242` on the **block checkout**.
+- [ ] Payment succeeds.
+2. Repeat on the **classic (shortcode) checkout**.
+- [ ] Payment succeeds.
+3. Open a **Pay for Order** page (create an order in wp-admin, then open its "Customer payment page" link) and pay it.
+- [ ] Payment succeeds.
+4. Go to **My account → Payment methods → Add payment method** and save a card.
+- [ ] The card saves.
+- [ ] Across all four: card fields render normally and the browser console shows no errors from the checkout scripts — in particular no leftover origin or Stripe-related warnings.
+
+> **If you tested test-1 or test-2:** the "attack simulation" step in the earlier version of this flow no longer applies. Repointing the Stripe.js script handle is now **expected** not to block checkout. Please don't report that as a bug.
 
 ## 3. Express checkout — product page gating ([#11881](https://github.com/Automattic/woocommerce-payments/pull/11881))
 
