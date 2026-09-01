@@ -29,12 +29,16 @@ Setup: enable a few rules in **Payments → Settings → Fraud protection**; set
 
 ## 3. Early fraud warnings ([#11915](https://github.com/Automattic/woocommerce-payments/pull/11915), [#11967](https://github.com/Automattic/woocommerce-payments/pull/11967))
 
-1. Place an order with Stripe's early-fraud-warning test card `4000 0000 0000 5126`.
-- [ ] Within a few minutes (webhook delivery) the order gets a note about the early fraud warning.
-- [ ] The **Fraud & Risk** meta box shows the warning details.
-- [ ] The transaction timeline on the payment details page shows the early fraud warning event.
-2. If the order note offers a refund link, follow it.
-- [ ] It lands on the expected refund path (payment details when the quick refund is unavailable).
+Stripe does not emit `radar.early_fraud_warning.created` in test mode, not even for the documented test card `4000 0000 0000 5126`, and the Stripe CLI has no trigger fixture for it. This flow cannot be triggered from checkout; test it by injecting a synthetic event for an existing charge into the site's webhook endpoint (or the webhook processing service directly).
+
+1. Process a synthetic `radar.early_fraud_warning.created` event (`actionable: true`) for an existing order's charge.
+- [ ] The order gets a note about the early fraud warning.
+- [ ] The **Fraud & Risk** meta box shows the warning details, with the fraud type and a link to refund the payment.
+2. Process a follow-up `radar.early_fraud_warning.updated` event with `actionable: false`.
+- [ ] The order gets a note about the warning no longer being actionable.
+- [ ] The meta box switches to the resolved state.
+
+The early fraud warning entry in the transaction timeline is populated by the platform and cannot be verified with synthetic events.
 
 ## 4. No second charge on an already-paid order ([#11994](https://github.com/Automattic/woocommerce-payments/pull/11994))
 
