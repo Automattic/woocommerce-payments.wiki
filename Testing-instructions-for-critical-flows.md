@@ -10,7 +10,6 @@ See also [Critical flows](https://github.com/Automattic/woocommerce-payments/wik
 * Test the ["WooPay checkout"](#woopay-checkout) experience with shortcode checkout
 * Test the ["WooPay checkout"](#woopay-checkout) experience with blocks checkout
 * Test the ["Pay for order"](#pay-for-order) experience with blocks checkout
-* Test the ["P24 checkout"](#p24-checkout) experience with blocks checkout
 * Test the ["Bancontact checkout"](#bancontact-checkout) experience with blocks checkout
 * Test the ["iDeal checkout"](#ideal-checkout) experience with shortcode checkout
 * Test the ["Klarna checkout"](#klarna-checkout) experience with shortcode checkout
@@ -134,13 +133,13 @@ Testing Instructions
 
 - Have WooPayments installed and configured
 - Have some other Credit Card Payment method installed and configured (e.g.: WC Stripe)
-- Enable additional payment method in the WooPayments settings (e.g.: Klarna, or Afterpay, or Affirm, or P24, or any of the above)
+- Enable additional payment method in the WooPayments settings (e.g.: Klarna, or Afterpay, or Affirm, or any of the above)
 - Log in as a customer
 - Go to My account > Payment Methods
 - Click on Add Payment Method
 - Observe that "Credit card / debit card" should be the only WooPayments payment method displayed
   - Payment methods from other plugins (e.g.: WC Stripe) should still be available
-  - Klarna, or Afterpay, or Affirm, or P24, or any of the WooPayments payment methods should not be displayed
+  - Klarna, or Afterpay, or Affirm, or any of the WooPayments payment methods should not be displayed
 - Fill the other gateway Credit Card details
 - Try to submit
 - The error "Your card number is incomplete" should not show up
@@ -154,7 +153,7 @@ Testing Instructions
 * Fill out the form, check the box 'Save payment information to my account for future purchases.', click on 'Pay for Order', verify the order is placed.
 * Check that the payment method has been saved, for example from _My Account > Payment Methods_.
 * Repeat steps above, but this time, test with a card that requires confirmation (`4000002500003155`), AND without saving the payment method.
-* Repeat steps above, but this time, pay with any non-card payment method (e.g.P24, EPS)
+* Repeat steps above, but this time, pay with any non-card payment method (e.g. EPS, iDEAL)
 
 ### Toggle terms when saving payment methods
 * As a customer, add a subscription product to the cart and proceed the checkout page.
@@ -207,29 +206,7 @@ Testing Instructions
 * Verify Bancontact is no longer in the list of _Payment methods_.
 
 ### P24 checkout
-* Change store billing country to Poland
-* If Polish zloty is an enabled currency in your store, navigate to WooCommerce > Settings > Multi-Currency and remove PLN as a currency.
-* Navigate to _Payments > Settings_.
-* Click _Add payment method_, verify P24 is in the modal, along with its icon.
-* Select P24, a notice should appear stating that PLN are being added to your store. Click _Add selected_, then scroll to the bottom and click _Save changes_.
-* Verify PLN and its logo are now in the _Payment methods_ area.
-* Navigate to WooCommerce > Settings > Multi-Currency and verify PLN is now an enabled currency in your store.
-* On the frontend, add an item to your cart, and go to checkout.
-* Verify your currency *is not* EUR or PLN, payment method should show as _Credit card / debit card_ and when selecting _Use a new payment method_, P24 should not appear.
-* Switch your currency to EUR, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, P24 should appear.
-* Switch your currency to PLN, payment method should show as _Popular payment methods_ and when selecting _Use a new payment method_, P24 should appear.
-* Select P24.
-* Complete checkout/place order.
-* You will be taken to a Stripe test confirmation page, choose _Authorize test payment_.
-* Once order is received, navigate to WooCommerce > Orders in the admin.
-* Find your order and select it.
-* Click _Refund_, and then increase a line item in your order to 1.
-* Click _Refund via WooPayments_, verify your refund completed.
-* Navigate to Payments > Transactions, you should see your _Payment_ and _Payment refund_ listed for your order, verify both have the P24 logo.
-* Click on the Payment, then verify the _Payment method_ both at the top and bottom are correctly formatting (they will have default test info).
-* Do the same for the Payment refund.
-* Navigate to _Payments > Settings_, then click the trash can icon to delete P24. Verify the name and the logo in the modal are correct, then click _Remove_, scroll to the bottom and _Save changes_.
-* Verify P24 is no longer in the list of _Payment methods_.
+Removed. Stripe deprecated P24 for new merchants on August 17, 2026, so it can no longer be enabled on a test account. Merchants that already had the `p24_payments` capability active keep using it, but there is no way to set it up on a fresh account. Use the ["Bancontact checkout"](#bancontact-checkout) or ["iDeal checkout"](#ideal-checkout) flows to cover redirect-based payment methods instead.
 
 ### iDeal checkout
 * Change store billing country to the Netherlands
