@@ -165,7 +165,7 @@ Testing Instructions
 
 ### Subscription checkout with Link & payment method change
 * Install and enable the Subscriptions plugin.
-* Create a subscription product.
+* [Create a subscription product](#create-a-subscription-product).
 * Enable "Stripe Link" as a payment method
 * Add the subscription product to the cart and continue with checkout.
 * Purchase a subscription (using a different customer account as the test before) with Stripe Link.
@@ -810,9 +810,12 @@ Please refer to the "Call for testing" post for the test site and its credential
 ## WooCommerce Subscriptions integration test flows
 All of the flows in this section require [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) installed and active.
 
+Since WooCommerce Subscriptions 9.0.0, the `Simple subscription` and `Variable subscription` product types are off by default. Before creating a subscription product, enable them as described in [Create a subscription product](#create-a-subscription-product).
+
 ### Create a subscription product
 Ensure [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) is installed and active.
 
+* Go to `WooCommerce → Settings → Subscriptions`. Under **Subscription product creation**, check `Simple subscription` in **Enable subscription product types** (also `Variable subscription` if you need it) and save. Without this, the product type is missing from the dropdown.
 * Navigate to `Products → Add new`.
 * Change the product type to `Simple subscription`.
 * Add a product name and description.
